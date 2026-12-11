@@ -41,6 +41,7 @@ import math
 import timeit
 import traceback
 import cProfile
+import ctypes
 import signal
 import struct
 
@@ -649,6 +650,67 @@ def generate_row_mysql_pg(when, rand_data_buf, use_prepared):
   else:
     return (when,cashregisterid,customerid,productid,price,data)
 
+def get_message_format_firebird(meta, num_cols, col_fmts):
+  # Return the struct format for a message. Each column has a value and then a 2-byte null indicator.
+  fmt = '='
+  for x in range(num_cols):
+    for off, f in ((meta.get_offset(x), col_fmts[x]), (meta.get_null_offset(x), 'h')):
+      # Use pad bytes for alignment
+      pad = off - struct.calcsize(fmt)
+      assert pad >= 0
+      fmt += '%dx%s' % (pad, f)
+  return fmt
+
+class PreparedQueryFirebird:
+  # The cursor from firebird-driver uses much more CPU per row than the server does. This calls the same
+  # functions in libfbclient and uses struct to decode rows. Timestamps are not converted to datetime.
+
+  def __init__(self, cursor, sql):
+    self.trx = cursor.transaction
+    self.stmt = cursor.prepare(sql)
+    istmt = self.stmt._istmt
+    dt = fbdriver.types.SQLDataType
+    fmts = {dt.LONG: 'i', dt.INT64: 'q', dt.TIMESTAMP: 'iI', dt.VARYING: 'H%ds'}
+
+    def make_struct(meta, num_cols):
+      col_fmts = []
+      for x in range(num_cols):
+        # The low bit is set for nullable columns
+        col_type = meta.get_type(x) & ~1
+        f = fmts[col_type]
+        col_fmts.append(f % meta.get_length(x) if col_type == dt.VARYING else f)
+      return struct.Struct(get_message_format_firebird(meta, num_cols, col_fmts))
+
+    self.in_meta = self.stmt._in_meta
+    self.num_params = self.in_meta.get_count()
+    self.in_struct = make_struct(self.in_meta, self.num_params)
+    self.in_buf = ctypes.create_string_buffer(self.in_meta.get_message_length())
+
+    self.out_meta = self.stmt._out_meta
+    self.out_struct = make_struct(self.out_meta, self.out_meta.get_count())
+    self.out_buf = ctypes.create_string_buffer(self.out_meta.get_message_length())
+
+  def fetchall(self, params):
+    if not self.trx.is_active(): self.trx.begin()
+    args = [0] * (2 * self.num_params)
+    args[::2] = params
+    self.in_struct.pack_into(self.in_buf, 0, *args)
+
+    result = self.stmt._istmt.open_cursor(self.trx._tra, self.in_meta, self.in_buf, self.out_meta,
+                                          fbdriver.types.CursorFlag.NONE)
+    fetch_next = result.vtable.fetchNext
+    status = result.status
+    unpack_from = self.out_struct.unpack_from
+    buf = self.out_buf
+    rows = []
+    # fetchNext returns 0 for a row, 1 at the end and -1 on error
+    while fetch_next(result, status, buf) == 0:
+      rows.append(unpack_from(buf))
+    # Raises if there was an error
+    result._check()
+    result.close()
+    return rows
+
 # (iMessageMetadata, struct.Struct) that describe one row for the Batch API
 batch_format_fb = None
 
@@ -666,13 +728,7 @@ def get_batch_format_firebird():
       builder.set_length(x, length)
     meta = builder.get_metadata()
 
-    # Each column has a value and then a 2-byte null indicator. Use pad bytes for alignment.
-    fmt = '='
-    for x, (_, _, col_fmt) in enumerate(cols):
-      for off, f in ((meta.get_offset(x), col_fmt), (meta.get_null_offset(x), 'h')):
-        pad = off - struct.calcsize(fmt)
-        assert pad >= 0
-        fmt += '%dx%s' % (pad, f)
+    fmt = get_message_format_firebird(meta, len(cols), [c[2] for c in cols])
     fmt += '%dx' % (meta.get_aligned_length() - struct.calcsize(fmt))
     batch_format_fb = (meta, struct.Struct(fmt))
 
@@ -750,7 +806,7 @@ def generate_range_query_firebird(cursor, columns, op, val, table_name):
         'ROWS %d' % (','.join(columns), table_name, columns[0], op, '?' if val is None else val,
                      ','.join(columns), FLAGS.rows_per_query)
   if val is None:
-    return cursor.prepare(sql)
+    return PreparedQueryFirebird(cursor, sql)
   else:
     return sql
 
@@ -939,7 +995,7 @@ def generate_pk_query(cursor, table_name, session, give_me_ps, vals_only, min_id
     return generate_pk_query_mysql_pg(cursor, ids, table_name)
   else:
     if give_me_ps and FLAGS.dbms == 'firebird':
-      return cursor.prepare(generate_pk_query_mysql_pg(cursor, ['?'] * FLAGS.rows_per_query, table_name))
+      return PreparedQueryFirebird(cursor, generate_pk_query_mysql_pg(cursor, ['?'] * FLAGS.rows_per_query, table_name))
     elif give_me_ps:
       return generate_pk_query_ps_pg(cursor, table_name, FLAGS.rows_per_query)
     elif vals_only:
@@ -1294,11 +1350,11 @@ def Query(query_generators, shared_var, done_flag, barrier, result_q, shared_min
           query = query_func(db_thing, FLAGS.table_name, None, False, False, min_trxid, max_trxid)
           # print("Query is:", query)
           db_thing.execute(query)
+          count = len(db_thing.fetchall())
         else:
           query_args = query_func(db_thing, FLAGS.table_name, None, False, True, min_trxid, max_trxid)
-          db_thing.execute(ps_names[query_id], query_args)
+          count = len(ps_names[query_id].fetchall(query_args))
 
-        count = len(db_thing.fetchall())
         total_count += count
       except fbdriver.Error as e:
         print("Query error: %s\n" % e)

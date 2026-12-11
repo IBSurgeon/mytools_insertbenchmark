@@ -31,8 +31,9 @@ Inserts:
 
 Things to know when results are compared with other DBMS:
   The Batch API doesn't parse SQL text for the rows. MySQL, MariaDB and Postgres do that.
-  firebird-driver is written in Python, psycopg2 and mysqlclient are written in C. For the range queries the
-  driver uses more CPU than the server, so QPS is limited by the client. Check "CPU seconds" in o.res.*
+  With --use_prepared_query (np.sh sets it) iibench.py calls libfbclient directly to fetch rows, because the
+  cursor in firebird-driver uses more CPU than the server. Without that option QPS is limited by the driver.
+  Check "CPU seconds" in o.res.*
   The max value of the PK column is read from the generator because Firebird doesn't use an ascending
   index for max().
   np.sh sets LINGER for the database. Without that SuperServer drops the page cache after each step.
