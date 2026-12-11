@@ -29,8 +29,10 @@ elif [[ $dbms == "mariadb" ]] ; then
 echo Use mariadb 
 elif [[ $dbms == "postgres" ]] ; then 
 echo Use postgres
+elif [[ $dbms == "firebird" ]] ; then
+echo Use firebird
 else
-echo "dbms must be one of: mongo, mysql, mariadb, postgres but was $dbms"
+echo "dbms must be one of: mongo, mysql, mariadb, postgres, firebird but was $dbms"
 exit -1
 fi
 
@@ -95,6 +97,43 @@ function vac_pg {
   now_secs=$( date +%s )
   diff_secs=$(( now_secs - start_secs ))
   echo "vac_pg done after $diff_secs at $( date )" >> o.pgvac
+}
+
+function vac_fb {
+  my_nr=$1
+  my_ntabs=$2
+
+  # Sleep for 60s + 1s per 1M rows, with a max of 1200s
+  sleep_secs=$( echo $my_nr | awk '{ nsecs = ($1 / 1000000) + 60; if (nsecs > 1200) nsecs = 1200; printf "%.0f", nsecs }' )
+  echo "vac_fb starts at $( date ) with sleep_secs = $sleep_secs" > o.fbvac
+  echo nr is :: $my_nr :: and ntabs is :: $my_ntabs :: >> o.fbvac
+  start_secs=$( date +%s )
+  done_secs=$(( start_secs + sleep_secs ))
+
+  fba=( -user root -password pw inet://127.0.0.1/ib )
+  fbdir=$( dirname $( dirname $client ) )
+
+  # Sweep is for the database, there is no per-table vacuum
+  echo "Sweep started at $( date )" >> o.fbvac
+  $fbdir/bin/gfix -sweep "${fba[@]}" >> o.fbvac 2>&1
+  echo "Sweep done at $( date )" >> o.fbvac
+
+  for n in $( seq 1 $my_ntabs ) ; do
+    echo "select 'set statistics index ' || trim(rdb\$index_name) || ';' from rdb\$indices where rdb\$relation_name = 'PI${n}';"
+  done | $client -q "${fba[@]}" | grep "set statistics" > o.fbvac.sql
+  $client -q -e "${fba[@]}" -i o.fbvac.sql >> o.fbvac 2>&1
+  echo "Index statistics done at $( date )" >> o.fbvac
+
+  now_secs=$( date +%s )
+  if [[ now_secs -lt done_secs ]]; then
+    diff_secs=$(( done_secs - now_secs ))
+    echo Sleep $diff_secs >> o.fbvac
+    sleep $diff_secs
+  fi
+
+  now_secs=$( date +%s )
+  diff_secs=$(( now_secs - start_secs ))
+  echo "vac_fb done after $diff_secs at $( date )" >> o.fbvac
 }
 
 function vac_my {
@@ -215,6 +254,7 @@ function vac_my {
 # no longer supported -- if > 1 then also clean up prior to each read-write step
 # "clean up" means
 #   if Postgres then do vacuum analyze and sleep for 1s per 1M rows
+#   if Firebird then do sweep, update index statistics and sleep for 1s per 1M rows
 #   if MySQL with InnoDB then do analyze, reconfigure to trigger writeback, sleep for 1s per 1M rows
 #   if MySQL with MyRocks then do analyze, reconfigure to trigger flush and compaction, sleep for 1s per 1M rows
 vac=1
@@ -255,6 +295,9 @@ if [[ vac -ge 1 ]] ; then
   if [[ $dbms == "postgres" ]] ; then
     # Vaccum after load & index. Wait for vacuum to finish before starting read-write tests
     vac_pg $nr1 $ntabs
+    mv o.* l.i2
+  elif [[ $dbms == "firebird" ]] ; then
+    vac_fb $nr1 $ntabs
     mv o.* l.i2
   elif [[ $dbms == "mysql" || $dbms == "mariadb" ]]; then
     vac_my $nr1 $ntabs
@@ -304,6 +347,11 @@ mv o.pgsi end
 echo "pi1" > o.pgst
 PGPASSWORD="pw" $client $pga -x -c "select * from pgstattuple('pi1')" >> o.pgst
 mv o.pgst end
+fi
+
+if [[ $dbms == "firebird" ]] ; then
+# Space usage, record versions and index depth for pi1. This scans the table.
+$( dirname $client )/gstat -a -r -t PI1 -user root -password pw 127.0.0.1:ib > end/o.fb.gstat.pi1 2>&1
 fi
 
 rm -f o.linux o.mount o.sysblock.$dname o.sysvm

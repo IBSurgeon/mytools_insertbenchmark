@@ -90,8 +90,19 @@ elif [[ $dbms == "postgres" ]]; then
   walpid=$!
 
   idbms="postgres"
+elif [[ $dbms == "firebird" ]]; then
+  # The client is $fbdir/bin/isql
+  fbdir=$( dirname $( dirname $client ) )
+  fbauth="-user root -password pw"
+  # ib is an alias in databases.conf
+  fbdb="inet://$host/ib"
+  dbid=ib
+  while :; do ps aux | grep "bin/firebird" | grep -v fbguard | grep -v python | grep -v grep; sleep 30; done >& o.ps.$sfx &
+  spid=$!
+
+  idbms="firebird"
 else
-  echo "dbms must be one of mongodb, mysql, mariadb, postgres but was $dbms"
+  echo "dbms must be one of mongodb, mysql, mariadb, postgres, firebird but was $dbms"
   exit -1
 fi
 
@@ -105,6 +116,20 @@ if [[ $setup == "yes" ]] ; then
     $client -uroot -ppw -A -h$host -e 'drop database ib'
     sleep 5
     $client -uroot -ppw -A -h$host -e 'create database ib'
+  elif [[ $dbms == "firebird" ]]; then
+    # These are set per database, not in firebird.conf. The file can override them.
+    page_size=16384
+    forced_writes=sync
+    sweep_interval=20000
+    if [ -f $fbdir/db.diff ]; then . $fbdir/db.diff ; fi
+
+    echo "drop database;" | $client -q $fbauth $fbdb
+    sleep 5
+    echo "create database '$fbdb' page_size $page_size default character set none;" | $client -q $fbauth
+    $fbdir/bin/gfix -write $forced_writes $fbauth $fbdb
+    $fbdir/bin/gfix -housekeeping $sweep_interval $fbauth $fbdb
+    # Without this SuperServer drops the page cache when the last client disconnects, which is after each step
+    echo "alter database set linger to 86400;" | $client -q $fbauth $fbdb
   else
     $client me -c 'drop database ib' $pgauth
     sleep 5
@@ -178,6 +203,8 @@ while :; do
   elif [[ $dbms == "mysql" ]]; then
     # mysql
     dbpid=$( ps aux  | grep -v mysqld_safe | grep mysqld | grep -v grep | awk '{ print $2 }' )
+  elif [[ $dbms == "firebird" ]]; then
+    dbpid=$( ps aux | grep "bin/firebird" | grep -v fbguard | grep -v python | grep -v grep | awk '{ print $2 }' )
   elif [[ $dbms == "mariadb" ]]; then
     dbpid=$( ps aux | grep mariadbd | grep -v mariadbd-safe | grep -v \/usr\/bin\/time | grep -v timeout | grep -v grep | awk '{ print $2 }' )
     if [ -z $dbpid ]; then
@@ -277,13 +304,19 @@ for n in $( seq 1 $realdop ) ; do
     db_args="--mongo_w=1 --db_user=root --db_password=pw"
   elif [[ $dbms == "mysql" || $dbms == "mariadb" ]]; then
     db_args="--db_user=root --db_password=pw --engine=$e --engine_options=$eo --unique_checks=${unique} --bulk_load=${bulk} ${socket_arg}"
+  elif [[ $dbms == "firebird" ]]; then
+    db_args="--db_user=root --db_password=pw --fb_client_library=$fbdir/lib/libfbclient.so"
+    # The default is the Batch API which needs Firebird 4.0+. Use dbopt=execute_block for SQL text and 3.0.
+    if [[ $dbopt != "execute_block" ]]; then
+      db_args+=" --use_prepared_insert"
+    fi
   else
     #db_args="--db_user=root --db_password=pw --engine=pg --engine_options=$eo --unique_checks=${unique} --bulk_load=${bulk}"
     db_args="--db_user=root --db_password=pw --engine=pg --unique_checks=${unique} --bulk_load=${bulk}"
   fi
 
   upq=""
-  if [ $dbms == "postgres" ] ; then
+  if [[ $dbms == "postgres" || $dbms == "firebird" ]] ; then
     upq="--use_prepared_query"
   fi
 
@@ -550,6 +583,23 @@ $client ib -c '\d+ pi1' > o.pg.dplus
 if [[ $npart -gt 0 ]]; then
   $client ib -c '\d pi1_p0' > o.pg.d
 fi
+
+elif [[ $dbms == "firebird" ]]; then
+cp $fbdir/firebird.conf o.fb.conf
+$fbdir/bin/gstat -h $fbauth $host:ib > o.fb.gstat.h
+
+# Values for the database are cumulative since the database was opened, linger keeps it open between steps
+function fb_mon {
+  echo "set list on; $1;" | $client -q $fbauth $fbdb
+}
+fb_mon 'select * from mon$database' > o.fb.db
+fb_mon 'select i.* from mon$database d join mon$io_stats i on i.mon$stat_id = d.mon$stat_id' > o.fb.io
+fb_mon 'select r.* from mon$database d join mon$record_stats r on r.mon$stat_id = d.mon$stat_id' > o.fb.rec
+fb_mon 'select m.* from mon$database d join mon$memory_usage m on m.mon$stat_id = d.mon$stat_id' > o.fb.mem
+fb_mon 'select t.mon$table_name, r.* from mon$database d join mon$table_stats t on t.mon$stat_id = d.mon$stat_id join mon$record_stats r on r.mon$stat_id = t.mon$record_stat_id' > o.fb.tabs
+fb_mon 'select rdb$relation_name, rdb$index_name, rdb$statistics from rdb$indices where rdb$system_flag = 0 order by 1, 2' > o.fb.idxs
+# This table was added in 4.0
+fb_mon 'select * from rdb$config' > o.fb.rdbconfig 2>&1
 
 else
   echo "dbms unknown: $dbms"

@@ -32,6 +32,8 @@ elif [[ $dbms == "mysql" || $dbms == "mariadb" ]]; then
   fi
 elif [[ $dbms == "postgres" ]]; then
   $client $pgauth -x -c "SELECT pg_database_size('${dbid}') / (1024*1024*1024.0) as gb" | grep "^gb" | awk '{ print $3 }' > $outname
+elif [[ $dbms == "firebird" ]]; then
+  echo "set list on; select mon\$pages * mon\$page_size as nbytes from mon\$database;" | $client -q -user root -password pw inet://$host/$dbid | grep "^NBYTES" | awk '{ printf "%.3f\n", $2 / (1024*1024*1024) }' > $outname
 else
   echo $dbms not supported
   exit -1

@@ -48,6 +48,9 @@ dpg15=${dbms_pfx}/pg15
 dpg16=${dbms_pfx}/pg16
 dpg17=${dbms_pfx}/pg17
 dpg18=${dbms_pfx}/pg18
+dfb30=${dbms_pfx}/fb30
+dfb40=${dbms_pfx}/fb40
+dfb50=${dbms_pfx}/fb50
 dmy80=${dbms_pfx}/my80
 dmy84=${dbms_pfx}/my84
 dmy94=${dbms_pfx}/my94
@@ -338,6 +341,31 @@ function do_ma10old {
   mkdir -p $rdir
   mv $dma10old/o.ini.* l.i0 l.i1 l.i2 l.x end qr*.L* qp*.L* a.$sfx $rdir
   cp $dma10old/etc/my.cnf $rdir
+}
+
+function do_fb {
+  # one of: fb30, fb40, fb50
+  ver=$1
+  dfb=$2
+  shift 2
+
+  dop=$1
+  cnf=$2
+  rmemt=$3
+  rmem1=$4
+  rmem2=$5
+  shift 5
+
+  echo "firebird $rmemt, dop $dop, conf $cnf at $( date )"
+  sfx=fb.$rmemt.dop$dop.c$cnf
+  rdir=${brdir}/${dop}u.1t${only1t}/$rmemt.${ver}.c${cnf}${ps}
+  mkdir -p $rdir
+  cd $dfb; bash ini.sh $cnf >& o.ini.$sfx; sleep 10
+  cd $dgit; bash iq.sh fb "" $dfb/bin/isql /data/m/fb $dev 1 $dop firebird no $only1t 0 $rmem1 $rmem2 $qsecs $dbopt $npart $perpart $delete_per_insert $@ >& a.$sfx; sleep 10
+  cp $dfb/firebird.log $rdir
+  cd $dfb; bash down.sh; cd $dgit
+  mv $dfb/o.ini.* l.i0 l.i1 l.i2 l.x end qr*.L* qp*.L* a.$sfx $rdir
+  cp $dfb/conf.diff $dfb/db.diff $rdir
 }
 
 function do_pg9 {
@@ -648,6 +676,12 @@ elif [[ $dbms == "pg18" ]]; then
   do_pg18 $dop $cnf $nrt $nr1 $nr2 $@
 elif [[ $dbms == "pgo17" ]]; then
   do_pgo17 $dop $cnf $nrt $nr1 $nr2 $@
+elif [[ $dbms == "fb30" ]]; then
+  do_fb fb30 $dfb30 $dop $cnf $nrt $nr1 $nr2 $@
+elif [[ $dbms == "fb40" ]]; then
+  do_fb fb40 $dfb40 $dop $cnf $nrt $nr1 $nr2 $@
+elif [[ $dbms == "fb50" ]]; then
+  do_fb fb50 $dfb50 $dop $cnf $nrt $nr1 $nr2 $@
 elif [[ $dbms == "in97" ]]; then
   do_in97 $dop $cnf $nrt $nr1 $nr2 $@
 elif [[ $dbms == "in96" ]]; then
