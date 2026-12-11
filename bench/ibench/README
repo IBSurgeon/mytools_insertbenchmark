@@ -1,1 +1,38 @@
 To generate perf reports run report.sh
+
+Firebird
+--------
+
+Supported: Firebird 3.0, 4.0 and 5.0 on Linux. Not supported: partitions.
+
+Install:
+  pip install firebird-driver==2.0.3
+  Install Firebird in $pfx/fb50 (or fb40, fb30). The user that runs the tests must own the directory.
+  mkdir -p /data/m/fb
+  cp bench/conf/fb50/* $pfx/fb50
+
+The version of firebird-driver matters. The Batch API isn't public in the driver, so iibench.py uses
+internal methods.
+
+Config files are in bench/conf/fb50. ini.sh copies these to the Firebird install directory:
+  conf.diff.c$cnf -> firebird.conf
+  db.diff.c$cnf   -> page size, forced writes and sweep interval, np.sh uses them to create the database
+  x1a_* has forced_writes=sync, commits are durable
+  x1b_* has forced_writes=async, a crash of the OS can corrupt the database as there is no WAL
+
+Run all steps with 1 client, 10M rows in the load, 4M random inserts and 1800 seconds per query step:
+  bash rall1.sh fb50.x1a_c8r32 1 1800 $result_dir 10000000 4000000 10m nvme0n1 no $pfx none 0 yes \
+    100:range 100:point 500:range 500:point 1000:range 1000:point
+
+Inserts:
+  Firebird 3.0 to 5.0 don't support INSERT with multi-row VALUES
+  dbopt=none uses the Batch API (--use_prepared_insert), needs Firebird 4.0+
+  dbopt=execute_block uses EXECUTE BLOCK with SQL text, this is required for Firebird 3.0
+
+Things to know when results are compared with other DBMS:
+  The Batch API doesn't parse SQL text for the rows. MySQL, MariaDB and Postgres do that.
+  firebird-driver is written in Python, psycopg2 and mysqlclient are written in C. For the range queries the
+  driver uses more CPU than the server, so QPS is limited by the client. Check "CPU seconds" in o.res.*
+  The max value of the PK column is read from the generator because Firebird doesn't use an ascending
+  index for max().
+  np.sh sets LINGER for the database. Without that SuperServer drops the page cache after each step.
