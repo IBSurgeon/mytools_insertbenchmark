@@ -1564,6 +1564,8 @@ def run_benchmark():
           print(delete_stmt_result.get())
 
         sys.stdout.flush()
+        # Get this before terminate, otherwise the result can be lost and get() blocks forever
+        stmt_maker_result = stmt_maker_return_q.get()
         request_gen.terminate()
         sys.stdout.flush()
 
@@ -1597,7 +1599,7 @@ def run_benchmark():
     print('Created secondary indexes in %.1f seconds' % (x_end - x_start))
 
   if not FLAGS.no_inserts:
-    print(stmt_maker_return_q.get())
+    print(stmt_maker_result)
 
   test_end = time.time()
   max_q, sum_q, retry_q, retry_i, retry_d = sum_queries(shared_vars, inserted)
