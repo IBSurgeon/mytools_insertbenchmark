@@ -41,6 +41,8 @@ import math
 import timeit
 import traceback
 import cProfile
+import signal
+import struct
 
 #
 # flags module, on loan from gmt module by Chip Turner.
@@ -95,8 +97,12 @@ def ParseArgs(argv):
     globals()['MySQLdb'] = __import__('MySQLdb')
   elif FLAGS.dbms == 'postgres':
     globals()['psycopg2'] = __import__('psycopg2')
+  elif FLAGS.dbms == 'firebird':
+    globals()['fbdriver'] = __import__('firebird.driver', fromlist=['driver'])
+    if FLAGS.fb_client_library:
+      fbdriver.driver_config.fb_client_library.value = FLAGS.fb_client_library
   else:
-    print('dbms must be one of: mysql, mongodb, postgres')
+    print('dbms must be one of: mysql, mongodb, postgres, firebird')
     sys.exit(-1)
 
   return new_argv
@@ -149,12 +155,13 @@ DEFINE_integer('seed', 3221223452, 'RNG seed')
 # Can override other options, see get_conn
 DEFINE_string('dbopt', 'none', 'Per DBMS options, comma separated')
 
-DEFINE_string('dbms', 'mysql', 'one of: mysql, mongodb, postgres')
+DEFINE_string('dbms', 'mysql', 'one of: mysql, mongodb, postgres, firebird')
 
 DEFINE_boolean('use_prepared_query', False,
-               'Use prepared statements for queries, only supported for Postgres today')
+               'Use prepared statements for queries, only supported for Postgres and Firebird today')
 DEFINE_boolean('use_prepared_insert', False,
-               'Use prepared statements for inserts, only supported for Postgres today')
+               'Use prepared statements for inserts, only supported for Postgres and Firebird today. '
+               'For Firebird this uses the Batch API and needs version 4.0 or more recent.')
 
 DEFINE_integer('htap_transaction_seconds', 0,
                'Number of seconds for which HTAP transactions are open. '
@@ -182,6 +189,9 @@ DEFINE_integer('bulk_load', 1, 'Enable bulk load optimizations - only RocksDB to
 DEFINE_integer('num_partitions', 0, 'Use range partitioning when not 0')
 DEFINE_integer('rows_per_partition', 0,
               'Number of rows per partition. If 0 this is computed as max_rows/num_partitions')
+
+# Firebird flags
+DEFINE_string('fb_client_library', '', 'Path to libfbclient.so, when empty the loader default is used')
 
 # MongoDB flags
 DEFINE_integer('mongo_w', 1, 'Value for MongoDB write concern: w')
@@ -276,7 +286,7 @@ def fixup_options():
           FLAGS.mongo_w = w
     print('Using Mongo w=%s, r=%s, j=%d, trx=%s' % (FLAGS.mongo_w, FLAGS.mongo_r, FLAGS.mongo_j, FLAGS.mongo_trx))
 
-def get_conn(autocommit_trx=True):
+def get_conn(autocommit_trx=True, read_only=False):
   if FLAGS.dbms == 'mongo':
     assert autocommit_trx
     return pymongo.MongoClient("mongodb://%s:%s@%s:27017" % (FLAGS.db_user, FLAGS.db_password, FLAGS.db_host))
@@ -292,12 +302,39 @@ def get_conn(autocommit_trx=True):
                              read_default_file=FLAGS.db_config_file,
                              autocommit=autocommit_trx)
 
+  elif FLAGS.dbms == 'firebird':
+    return get_conn_firebird(autocommit_trx, read_only)
+
   else:
     # TODO user, passwd, etc
     conn = psycopg2.connect(dbname=FLAGS.db_name, host=FLAGS.db_host,
                             user=FLAGS.db_user, password=FLAGS.db_password)
     conn.set_session(autocommit=autocommit_trx)
     return conn
+
+def get_conn_firebird(autocommit_trx, read_only):
+  conn = fbdriver.connect('inet://%s/%s' % (FLAGS.db_host, FLAGS.db_name),
+                          user=FLAGS.db_user, password=FLAGS.db_password)
+
+  # libfbclient installs a SIGTERM handler that doesn't end the process, but Process.terminate() needs that
+  signal.signal(signal.SIGTERM, signal.SIG_DFL)
+
+  # The driver has no autocommit. The first statement starts a transaction, and
+  #   writers call commit after each insert or delete
+  #   readers use one read-only, read-committed transaction because that doesn't block garbage collection
+  #   HTAP (autocommit_trx=False) uses snapshot because that does block garbage collection
+  if autocommit_trx:
+    isolation = fbdriver.Isolation.READ_COMMITTED_RECORD_VERSION
+  else:
+    isolation = fbdriver.Isolation.SNAPSHOT
+
+  if read_only:
+    access_mode = fbdriver.TraAccessMode.READ
+  else:
+    access_mode = fbdriver.TraAccessMode.WRITE
+
+  conn.main_transaction.default_tpb = fbdriver.tpb(isolation, access_mode=access_mode)
+  return conn
 
 def get_mongo_session(db, db_conn):
   if FLAGS.mongo_trx:
@@ -514,11 +551,62 @@ def create_table_postgres():
   cursor.close()
   conn.close()
 
+def ddl_firebird(conn, ddl_sql):
+  # Concurrent DDL from several clients gets update conflicts on the system tables
+  # isc_deadlock, isc_lock_conflict, isc_update_conflict, isc_obj_in_use
+  retry_codes = (335544336, 335544345, 335544451, 335544453)
+  max_tries = 100
+
+  for x in range(max_tries):
+    try:
+      conn.execute_immediate(ddl_sql)
+      conn.commit()
+      return
+    except fbdriver.DatabaseError as e:
+      if conn.main_transaction.is_active(): conn.rollback()
+      if x == (max_tries - 1) or not set(e.gds_codes or ()).intersection(retry_codes):
+        print("DDL error: %s\n%s\n" % (e, ddl_sql))
+        raise e
+      time.sleep(random.uniform(0.1, 0.5))
+
+def create_index_firebird():
+  if FLAGS.num_secondary_indexes >= 1:
+    conn = get_conn()
+
+    ddl_firebird(conn, "create index %s_marketsegment on %s (productid, customerid, price) " % (
+                 FLAGS.table_name, FLAGS.table_name))
+
+    if FLAGS.num_secondary_indexes >= 2:
+      ddl_firebird(conn, "create index %s_registersegment on %s (cashregisterid, customerid, price) " % (
+                   FLAGS.table_name, FLAGS.table_name))
+
+    if FLAGS.num_secondary_indexes >= 3:
+      ddl_firebird(conn, "create index %s_pdc on %s (price, dateandtime, customerid) " % (
+                   FLAGS.table_name, FLAGS.table_name))
+
+    conn.close()
+
+def create_table_firebird():
+  conn = get_conn()
+
+  # This drops the table if it exists
+  ddl_firebird(conn, 'recreate table %s ( '\
+                     'transactionid bigint generated by default as identity primary key, '\
+                     'dateandtime timestamp, '\
+                     'cashregisterid int not null, '\
+                     'customerid int not null, '\
+                     'productid int not null, '\
+                     'price int not null, '\
+                     'data varchar(4000) )' % FLAGS.table_name)
+  conn.close()
+
 def create_table():
   if FLAGS.dbms == 'mongo':
     create_table_mongo()
   elif FLAGS.dbms == 'mysql':
     create_table_mysql()
+  elif FLAGS.dbms == 'firebird':
+    create_table_firebird()
   else:
     create_table_postgres()
 
@@ -527,6 +615,8 @@ def create_index():
     create_index_mongo()
   elif FLAGS.dbms == 'mysql':
     create_index_mysql()
+  elif FLAGS.dbms == 'firebird':
+    create_index_firebird()
   else:
     create_index_postgres()
 
@@ -559,6 +649,41 @@ def generate_row_mysql_pg(when, rand_data_buf, use_prepared):
   else:
     return (when,cashregisterid,customerid,productid,price,data)
 
+# (iMessageMetadata, struct.Struct) that describe one row for the Batch API
+batch_format_fb = None
+
+def get_batch_format_firebird():
+  global batch_format_fb
+
+  if batch_format_fb is None:
+    # The driver (2.0.x) has no public method for the Batch API, so this uses the interfaces below it
+    builder = fbdriver.core._master.get_metadata_builder(6)
+    dt = fbdriver.types.SQLDataType
+    cols = [(dt.TIMESTAMP, 8, 'iI')] + [(dt.LONG, 4, 'i')] * 4 + \
+           [(dt.VARYING, FLAGS.data_length_max, 'H%ds' % FLAGS.data_length_max)]
+    for x, (sql_type, length, _) in enumerate(cols):
+      builder.set_type(x, sql_type)
+      builder.set_length(x, length)
+    meta = builder.get_metadata()
+
+    # Each column has a value and then a 2-byte null indicator. Use pad bytes for alignment.
+    fmt = '='
+    for x, (_, _, col_fmt) in enumerate(cols):
+      for off, f in ((meta.get_offset(x), col_fmt), (meta.get_null_offset(x), 'h')):
+        pad = off - struct.calcsize(fmt)
+        assert pad >= 0
+        fmt += '%dx%s' % (pad, f)
+    fmt += '%dx' % (meta.get_aligned_length() - struct.calcsize(fmt))
+    batch_format_fb = (meta, struct.Struct(fmt))
+
+  return batch_format_fb
+
+def generate_row_batch_firebird(when, rand_data_buf):
+  cashregisterid, productid, customerid, price, data = generate_cols(rand_data_buf)
+  _, row_struct = get_batch_format_firebird()
+  return row_struct.pack(when[0], when[1], 0, cashregisterid, 0, customerid, 0, productid, 0, price, 0,
+                         len(data), data.encode('ascii'), 0)
+
 def generate_row(when, rand_data_buf, use_prepared):
   if FLAGS.dbms == 'mongo':
     assert not use_prepared
@@ -568,6 +693,11 @@ def generate_row(when, rand_data_buf, use_prepared):
     return generate_row_mysql_pg(when, rand_data_buf, False)
   elif FLAGS.dbms == 'postgres':
     return generate_row_mysql_pg(when, rand_data_buf, use_prepared)
+  elif FLAGS.dbms == 'firebird':
+    if use_prepared:
+      return generate_row_batch_firebird(when, rand_data_buf)
+    else:
+      return generate_row_mysql_pg(when, rand_data_buf, False)
   else:
     assert False
 
@@ -611,6 +741,19 @@ def generate_pdc_query_ps_pg(cursor, table_name):
     raise e
   return 'execute pdc_query_ps (%s)'
 
+def generate_range_query_firebird(cursor, columns, op, val, table_name):
+  # columns has the index columns, the first one is used by the range predicate. This gets PLAN ORDER.
+  # When val is None this returns a prepared statement, otherwise SQL text.
+  sql = 'SELECT %s FROM %s WHERE '\
+        '(%s %s %s) '\
+        'ORDER BY %s '\
+        'ROWS %d' % (','.join(columns), table_name, columns[0], op, '?' if val is None else val,
+                     ','.join(columns), FLAGS.rows_per_query)
+  if val is None:
+    return cursor.prepare(sql)
+  else:
+    return sql
+
 def generate_pdc_query(cursor, table_name, session, give_me_ps, vals_only, min_id, max_id):
   price = random.randrange(0, FLAGS.max_price)
 
@@ -620,6 +763,12 @@ def generate_pdc_query(cursor, table_name, session, give_me_ps, vals_only, min_i
   elif FLAGS.dbms == 'mysql':
     assert not give_me_ps and not vals_only
     return generate_pdc_query_mysql_pg(cursor, price, True, table_name)
+  elif FLAGS.dbms == 'firebird':
+    if vals_only:
+      return [price]
+    else:
+      return generate_range_query_firebird(cursor, ['price', 'dateandtime', 'customerid'], '>=',
+                                           None if give_me_ps else price, table_name)
   else:
     if give_me_ps:
       return generate_pdc_query_ps_pg(cursor, table_name)
@@ -677,6 +826,12 @@ def generate_market_query(cursor, table_name, session, give_me_ps, vals_only, mi
   elif FLAGS.dbms == 'mysql':
     assert not give_me_ps and not vals_only
     return generate_market_query_mysql_pg(cursor, productid, True, table_name)
+  elif FLAGS.dbms == 'firebird':
+    if vals_only:
+      return [productid]
+    else:
+      return generate_range_query_firebird(cursor, ['productid', 'customerid', 'price'], '>=',
+                                           None if give_me_ps else productid, table_name)
   else:
     if give_me_ps:
       return generate_market_query_ps_pg(cursor, table_name)
@@ -734,6 +889,12 @@ def generate_register_query(cursor, table_name, session, give_me_ps, vals_only, 
   elif FLAGS.dbms == 'mysql':
     assert not give_me_ps and not vals_only
     return generate_register_query_mysql_pg(cursor, cashregisterid, True, table_name)
+  elif FLAGS.dbms == 'firebird':
+    if vals_only:
+      return [cashregisterid]
+    else:
+      return generate_range_query_firebird(cursor, ['cashregisterid', 'customerid', 'price'], '>',
+                                           None if give_me_ps else cashregisterid, table_name)
   else:
     if give_me_ps:
       return generate_register_query_ps_pg(cursor, table_name)
@@ -777,7 +938,9 @@ def generate_pk_query(cursor, table_name, session, give_me_ps, vals_only, min_id
     ids = [str(random.randrange(min_id, max_id)) for x in range(FLAGS.rows_per_query)]
     return generate_pk_query_mysql_pg(cursor, ids, table_name)
   else:
-    if give_me_ps:
+    if give_me_ps and FLAGS.dbms == 'firebird':
+      return cursor.prepare(generate_pk_query_mysql_pg(cursor, ['?'] * FLAGS.rows_per_query, table_name))
+    elif give_me_ps:
       return generate_pk_query_ps_pg(cursor, table_name, FLAGS.rows_per_query)
     elif vals_only:
       return [random.randrange(min_id, max_id) for x in range(FLAGS.rows_per_query)]
@@ -790,6 +953,13 @@ def generate_insert_rows(rand_data_buf, use_prepared):
     when = datetime.utcnow()
   elif FLAGS.dbms in ['mysql', 'postgres']:
     when = time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(time.time()))
+  elif FLAGS.dbms == 'firebird':
+    now = datetime.now()
+    if use_prepared:
+      # ISC_DATE is days since 1858-11-17, ISC_TIME is 1/10000 seconds since midnight
+      when = (now.toordinal() - 678576, (now.hour * 3600 + now.minute * 60 + now.second) * 10000)
+    else:
+      when = now.strftime('%Y-%m-%d %H:%M:%S')
   else:
     assert False
 
@@ -808,6 +978,20 @@ def generate_insert_rows(rand_data_buf, use_prepared):
     else:
       flat_list = [x for xs in rows for x in xs]
       return flat_list
+  elif FLAGS.dbms == 'firebird':
+    if use_prepared:
+      return (len(rows), b''.join(rows))
+    else:
+      # Firebird doesn't support multi-row VALUES and can have at most 256 inserts per EXECUTE BLOCK.
+      # All of the blocks in the list are run by one transaction.
+      insert_sql = 'insert into %s '\
+                   '(dateandtime,cashregisterid,customerid,productid,price,data) '\
+                   'values ' % FLAGS.table_name
+      blocks = []
+      for x in range(0, len(rows), 200):
+        blocks.append('execute block as begin\n%s\nend' % '\n'.join(
+            [insert_sql + row + ';' for row in rows[x:x+200]]))
+      return blocks
   else:
     assert False
 
@@ -824,6 +1008,13 @@ def dump_pg_backend_id(cursor, output_file_name):
   except psycopg2.Error as e:
     print("select pg_backend_id() fails: %s\n%s\n%s\n" % (e.pgerror, e.pgcode, e.diag))
     sys.exit(-1)
+
+def get_max_sql_firebird(db_cursor):
+  # Firebird doesn't use an ascending index for max(), and that would be a full table scan.
+  # So get the last value from the generator that is used by the identity column.
+  db_cursor.execute("select trim(rdb$generator_name) from rdb$relation_fields "\
+                    "where rdb$relation_name = upper('%s') and rdb$field_name = 'TRANSACTIONID'" % FLAGS.table_name)
+  return 'select gen_id(%s, 0) from rdb$database' % db_cursor.fetchone()[0]
 
 def get_min_or_max_trxid(get_min, db_conn=None):
   #st = time.time()
@@ -866,6 +1057,17 @@ def get_min_or_max_trxid(get_min, db_conn=None):
     except psycopg2.Error as e:
       print("Query error: %s\n%s\n%s\n" % (e.pgerror, e.pgcode, e.diag))
       raise e
+
+  elif FLAGS.dbms == 'firebird':
+    try:
+      if not get_min: sql = get_max_sql_firebird(db_cursor)
+      db_cursor.execute(sql)
+      row = db_cursor.fetchone()
+      val = row[0]
+
+    except fbdriver.Error as e:
+      print("Query error: %s\n" % e)
+      raise e
   else:
     assert False
 
@@ -898,7 +1100,7 @@ def HtapTrx(done_flag, barrier):
     # mongo_session, mongo_collection = get_mongo_session(db, db_conn)
     print('HtapTrx not supported for MongoDB')
     assert False
-  elif FLAGS.dbms in ['mysql', 'postgres']:
+  elif FLAGS.dbms in ['mysql', 'postgres', 'firebird']:
     db_thing = db_conn.cursor()
   else:
     assert False
@@ -946,6 +1148,21 @@ def HtapTrx(done_flag, barrier):
         print("Query error: %s\n%s\n%s\n" % (e.pgerror, e.pgcode, e.diag))
         raise e
 
+    elif FLAGS.dbms == 'firebird':
+      try:
+        query = 'select * from %s rows 1' % FLAGS.table_name;
+        db_thing.execute(query)
+        count = len(db_thing.fetchall())
+        for x in range(FLAGS.htap_transaction_seconds):
+          if done_flag.value == 1:
+            break
+          time.sleep(1)
+        db_conn.commit()
+
+      except fbdriver.Error as e:
+        print("Query error: %s\n" % e)
+        raise e
+
     else:
       assert False
 
@@ -954,7 +1171,7 @@ def HtapTrx(done_flag, barrier):
 
   if FLAGS.dbms == 'mongo':
     pass
-  elif FLAGS.dbms in ['mysql', 'postgres']:
+  elif FLAGS.dbms in ['mysql', 'postgres', 'firebird']:
     db_thing.close()
   else:
     assert False
@@ -968,7 +1185,7 @@ def Query(query_generators, shared_var, done_flag, barrier, result_q, shared_min
   barrier.wait()
 
   # print('Query thread running')
-  db_conn = get_conn()
+  db_conn = get_conn(read_only=True)
 
   start_time = time.time()
   loops = 0
@@ -977,7 +1194,7 @@ def Query(query_generators, shared_var, done_flag, barrier, result_q, shared_min
     db = db_conn[FLAGS.db_name]
     db_thing = db[FLAGS.table_name]
     mongo_session, mongo_collection = get_mongo_session(db, db_conn)
-  elif FLAGS.dbms in ['mysql', 'postgres']:
+  elif FLAGS.dbms in ['mysql', 'postgres', 'firebird']:
     db_thing = db_conn.cursor()
     mongo_session = None
     if FLAGS.dbms == 'postgres':
@@ -1000,7 +1217,7 @@ def Query(query_generators, shared_var, done_flag, barrier, result_q, shared_min
   
   ps_names = []
   if FLAGS.use_prepared_query:
-    assert FLAGS.dbms == 'postgres'
+    assert FLAGS.dbms in ['postgres', 'firebird']
     for q in query_generators:
       ps_names.append(q(db_thing, FLAGS.table_name, None, True, False, min_trxid, max_trxid))
 
@@ -1071,6 +1288,22 @@ def Query(query_generators, shared_var, done_flag, barrier, result_q, shared_min
         print("Query error: %s\n%s\n%s\n" % (e.pgerror, e.pgcode, e.diag))
         raise e
 
+    elif FLAGS.dbms == 'firebird':
+      try:
+        if not FLAGS.use_prepared_query:
+          query = query_func(db_thing, FLAGS.table_name, None, False, False, min_trxid, max_trxid)
+          # print("Query is:", query)
+          db_thing.execute(query)
+        else:
+          query_args = query_func(db_thing, FLAGS.table_name, None, False, True, min_trxid, max_trxid)
+          db_thing.execute(ps_names[query_id], query_args)
+
+        count = len(db_thing.fetchall())
+        total_count += count
+      except fbdriver.Error as e:
+        print("Query error: %s\n" % e)
+        raise e
+
     else:
       assert False
 
@@ -1095,7 +1328,7 @@ def Query(query_generators, shared_var, done_flag, barrier, result_q, shared_min
 
   if FLAGS.dbms == 'mongo':
     pass
-  elif FLAGS.dbms in ['mysql', 'postgres']:
+  elif FLAGS.dbms in ['mysql', 'postgres', 'firebird']:
     db_thing.close()
   else:
     assert False
@@ -1130,7 +1363,8 @@ def statement_maker(rounds, insert_stmt_q, delete_stmt_q, done_flag, barrier, sh
   resync = FLAGS.resync_get_min
   get_min_queried = False
 
-  db_conn = get_conn()
+  # Only used to get the min value of the PK column
+  db_conn = get_conn(read_only=True)
 
   # For anyone, including me, trying to figure out whether inserts and deletes happen at the same rate,
   # the queues (insert_stmt_q, delete_stmt_q) have a small fixed size (currently 8) so the inserter or
@@ -1181,6 +1415,10 @@ def statement_maker(rounds, insert_stmt_q, delete_stmt_q, done_flag, barrier, sh
       elif FLAGS.dbms == 'postgres':
         delete_sql = ('delete from %s where transactionid in (select transactionid from %s where transactionid >= %d order by transactionid asc limit %d)'
                       % (FLAGS.table_name, FLAGS.table_name, min_trxid, FLAGS.rows_per_commit))
+      elif FLAGS.dbms == 'firebird':
+        # The subquery used for Postgres gets a full scan of the outer table here
+        delete_sql = ('delete from %s where transactionid >= %d order by transactionid rows %d'
+                      % (FLAGS.table_name, min_trxid, FLAGS.rows_per_commit))
       else:
         assert False
 
@@ -1255,6 +1493,39 @@ def insert_ps_pg(cursor, table_name):
   params = '%s,' * ((6 * FLAGS.rows_per_commit) - 1) + '%s'
   return 'execute insert_ps (%s)' % (params)
 
+class BatchInsertFirebird:
+  # The Batch API sends all rows for a transaction in a few messages without SQL text
+
+  def __init__(self, conn):
+    self.trx = conn.main_transaction
+    self.trx.begin()
+    meta, _ = get_batch_format_firebird()
+    sql = 'insert into %s '\
+          '(dateandtime,cashregisterid,customerid,productid,price,data) '\
+          'values (?,?,?,?,?,?)' % FLAGS.table_name
+    self.batch = conn._att.create_batch(self.trx._tra, sql, conn.sql_dialect, meta, b'')
+    self.trx.commit()
+
+  def insert(self, num_rows, buf):
+    if not self.trx.is_active(): self.trx.begin()
+    self.batch.add(num_rows, buf)
+    state = self.batch.execute(self.trx._tra)
+    try:
+      # execute doesn't raise when a row fails
+      pos = state.find_error(0)
+      if pos != state.NO_MORE_ERRORS:
+        raise fbdriver.DatabaseError('Batch insert failed at row %d: %s' % (
+            pos, fbdriver.core._util.format_status(state.get_status(pos))))
+    finally:
+      state.dispose()
+
+def insert_rows_firebird(conn, cursor, batch, rows):
+  if batch:
+    batch.insert(*rows)
+  else:
+    for block in rows: cursor.execute(block)
+  conn.commit()
+
 def statement_executor(stmt_q, shared_var, done_flag, barrier, result_q, is_inserter):
   # print("statement_exec(inserter=%s): pre-lock at %s\n" % (is_inserter, time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(time.time()))), flush=True)
   # block on this until main thread wants all processes to run
@@ -1282,7 +1553,7 @@ def statement_executor(stmt_q, shared_var, done_flag, barrier, result_q, is_inse
     assert is_inserter
     db = db_conn[FLAGS.db_name]
     mongo_session, mongo_collection = get_mongo_session(db, db_conn)
-  elif FLAGS.dbms in ['mysql', 'postgres']:
+  elif FLAGS.dbms in ['mysql', 'postgres', 'firebird']:
     cursor = db_conn.cursor()
     if FLAGS.dbms == 'postgres':
       s = 'insert'
@@ -1292,9 +1563,13 @@ def statement_executor(stmt_q, shared_var, done_flag, barrier, result_q, is_inse
   else:
     assert False
 
+  batch_fb = None
   if is_inserter and FLAGS.use_prepared_insert:
-    assert FLAGS.dbms == 'postgres'
-    insert_ps = insert_ps_pg(cursor, FLAGS.table_name)
+    assert FLAGS.dbms in ['postgres', 'firebird']
+    if FLAGS.dbms == 'postgres':
+      insert_ps = insert_ps_pg(cursor, FLAGS.table_name)
+    else:
+      batch_fb = BatchInsertFirebird(db_conn)
 
   rthist = rthist_new()
 
@@ -1351,6 +1626,18 @@ def statement_executor(stmt_q, shared_var, done_flag, barrier, result_q, is_inse
       except psycopg2.Error as e:
         print("SQL error: %s\n%s\n%s\n" % (e.pgerror, e.pgcode, e.diag))
         sys.exit(-1)
+    elif FLAGS.dbms == 'firebird':
+      try:
+        if is_inserter:
+          insert_rows_firebird(db_conn, cursor, batch_fb, stmt)
+        else:
+          cursor.execute(stmt)
+          if cursor.affected_rows != FLAGS.rows_per_commit: print('delete: %s : %s' % (cursor.affected_rows, stmt))
+          db_conn.commit()
+
+      except fbdriver.Error as e:
+        print("SQL error: %s\n" % e)
+        sys.exit(-1)
     else:
       assert False
     
@@ -1362,6 +1649,8 @@ def statement_executor(stmt_q, shared_var, done_flag, barrier, result_q, is_inse
 
   done_flag.value = 1
   stmt_q.close()
+  # Release this before the connection is closed
+  batch_fb = None
   db_conn.close()
   if is_inserter:
     result_q.put(rthist_result(rthist, 'Insert rt:'))
@@ -1437,6 +1726,14 @@ def run_benchmark():
     if FLAGS.delete_per_insert:
       n_parties += 1
 
+  if FLAGS.dbms == 'firebird' and FLAGS.use_prepared_insert:
+    conn = get_conn()
+    engine_version = conn.info.engine_version
+    conn.close()
+    if engine_version < 4:
+      print('Not supported: use_prepared_insert needs Firebird 4.0 or more recent')
+      sys.exit(-1)
+
   if FLAGS.setup:
     create_table()
     if FLAGS.secondary_at_start:
@@ -1450,10 +1747,16 @@ def run_benchmark():
   if FLAGS.initial_size > 0:
       conn = get_conn()
       cursor = conn.cursor()
+      batch_fb = None
+      if FLAGS.dbms == 'firebird' and FLAGS.use_prepared_insert:
+        batch_fb = BatchInsertFirebird(conn)
       print("Inserting initial tuples...")
       for i in range(int(FLAGS.initial_size/FLAGS.rows_per_commit)):
         rows = generate_insert_rows(rand_data_buf, FLAGS.use_prepared_insert)
-        cursor.execute(rows)
+        if FLAGS.dbms == 'firebird':
+          insert_rows_firebird(conn, cursor, batch_fb, rows)
+        else:
+          cursor.execute(rows)
       print("Done")
 
   # Used to get all threads running at the same point in time
@@ -1612,6 +1915,10 @@ def run_benchmark():
 def main(argv):
   if FLAGS.delete_per_insert and FLAGS.dbms == 'mongo':
     print('Not supported: delete_per_insert')
+    sys.exit(-1)
+
+  if FLAGS.num_partitions and FLAGS.dbms == 'firebird':
+    print('Not supported: num_partitions')
     sys.exit(-1)
 
   if FLAGS.max_seconds and FLAGS.no_inserts:
