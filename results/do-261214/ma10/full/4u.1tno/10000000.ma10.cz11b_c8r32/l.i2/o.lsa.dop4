@@ -1,0 +1,54 @@
+513 ibdata1
+ 12 ibtmp1
+ 11 undo032
+ 11 undo031
+ 11 undo029
+ 11 undo028
+ 11 undo027
+ 11 undo026
+ 11 undo025
+ 11 undo024
+ 11 undo023
+ 11 undo022
+ 11 undo021
+ 11 undo020
+ 11 undo019
+ 11 undo018
+ 11 undo017
+ 11 undo016
+ 11 undo015
+ 11 undo014
+ 11 undo013
+ 11 undo012
+ 11 undo011
+ 11 undo010
+ 11 undo009
+ 11 undo008
+ 11 undo007
+ 11 undo006
+ 11 undo005
+ 11 undo004
+ 11 undo003
+ 11 undo002
+ 11 undo001
+ 10 undo030
+1 txlogs
+1 data
+1 binlogs
+1 ..
+1 .
+  1 test
+  1 sys
+  1 performance_schema
+  1 mysql_upgrade_info
+  1 mysql
+  1 ib-maria-261214.pid
+  1 ib-maria-261214.err
+  1 ib-maria-261214-slow.log
+  1 ib
+  1 ddl_recovery.log
+  1 aria_log_control
+  1 aria_log.00000001
+  1 ..
+  1 .
+  0 multi-master.info

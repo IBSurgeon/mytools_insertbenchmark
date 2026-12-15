@@ -1,0 +1,17 @@
+python3 iibench.py --dbms=firebird --db_name=ib --secs_per_report=1 --db_host=127.0.0.1 --db_user=root --db_password=pw --fb_client_library=/opt/fb50/lib/libfbclient.so --use_prepared_insert --delete_per_insert --max_rows=20000 --table_name=pi4 --num_secondary_indexes=3 --data_length_min=10 --data_length_max=20 --rows_per_commit=50 --inserts_per_second=0 --query_threads=0 --seed=1797248054 --dbopt=none --my_id=4 --use_prepared_query
+i_sec	t_sec	i_ips	t_ips	i_dps	t_dps	i_qps	t_qps	max_i	max_d	max_q	t_ins	t_del	t_query	retry_i	retry_d	retry_q
+get_min_trxid = 1 in 0.006 seconds
+
+1.0	1.0	3550	3550	3950	3950	0	0	38763	4946	0	3550	3950	0	0	0	0
+1.0	2.0	4499	4024	4499	4224	0	0	16402	4588	0	8050	8450	0	0	0	0
+1.0	3.0	4848	4299	4898	4449	0	0	13476	5790	0	12900	13350	0	0	0	0
+1.0	4.0	5799	4674	5799	4786	0	0	11107	3758	0	18700	19150	0	0	0	0
+1.0	5.0	1300	3999	850	3999	0	0	9874	1586	0	20000	20000	0	0	0	0
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0         0       394         6         0         0         0         0         0    0.038764
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         0       391         9         0         0         0         0         0         0    0.005791
+getmin 1 queries, 0.006 total secs, 0.005629 secs/query
+
+Totals: 5.0 secs, 3998.9 rows/sec, 20000 rows, 0 0 0 insert-delete-query retry
+Done

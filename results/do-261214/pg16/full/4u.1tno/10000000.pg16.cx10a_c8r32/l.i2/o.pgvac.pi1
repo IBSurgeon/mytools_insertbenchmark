@@ -1,0 +1,33 @@
+INFO:  vacuuming "ib.public.pi1"
+INFO:  launched 0 parallel vacuum workers for index vacuuming (planned: 2)
+INFO:  finished vacuuming "ib.public.pi1": index scans: 1
+pages: 0 removed, 27414 remain, 1647 scanned (6.01% of total)
+tuples: 61981 removed, 2433998 remain, 0 are dead but not yet removable
+removable cutoff: 660805, which was 0 XIDs old when operation ended
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+index scan needed: 823 pages from table (3.00% of total) had 83851 dead item identifiers removed
+index "pi1_pkey": pages: 7604 in total, 229 newly deleted, 745 currently deleted, 516 reusable
+index "pi1_marketsegment": pages: 15567 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+index "pi1_registersegment": pages: 15810 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+index "pi1_pdc": pages: 18447 in total, 640 newly deleted, 640 currently deleted, 0 reusable
+I/O timings: read: 13.466 ms, write: 1.850 ms
+avg read rate: 117.672 MB/s, avg write rate: 23.140 MB/s
+buffer usage: 62365 hits, 6555 misses, 1289 dirtied
+WAL usage: 37904 records, 0 full page images, 2935653 bytes
+system usage: CPU: user: 0.27 s, system: 0.14 s, elapsed: 0.43 s
+INFO:  vacuuming "ib.pg_toast.pg_toast_16406"
+INFO:  finished vacuuming "ib.pg_toast.pg_toast_16406": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total)
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 660805, which was 0 XIDs old when operation ended
+new relfrozenxid: 660805, which is 660056 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+I/O timings: read: 0.024 ms, write: 0.000 ms
+avg read rate: 59.637 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 27 hits, 1 misses, 0 dirtied
+WAL usage: 1 records, 0 full page images, 188 bytes
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "public.pi1"
+INFO:  "pi1": scanned 27414 of 27414 pages, containing 2500100 live rows and 0 dead rows; 30000 rows in sample, 2500100 estimated total rows
+VACUUM

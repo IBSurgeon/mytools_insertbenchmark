@@ -1,0 +1,3 @@
+Mon Dec 14 11:34:07 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+62	root	localhost:46514	NULL	Query	0	starting	show processlist	0.000

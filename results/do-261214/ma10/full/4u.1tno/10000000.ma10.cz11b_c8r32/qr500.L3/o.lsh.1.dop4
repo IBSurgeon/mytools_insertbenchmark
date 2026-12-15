@@ -1,0 +1,50 @@
+total 845M
+513M ibdata1
+ 12M ibtmp1
+ 11M undo001
+ 11M undo002
+ 11M undo003
+ 11M undo004
+ 11M undo005
+ 11M undo006
+ 11M undo007
+ 11M undo008
+ 11M undo009
+ 11M undo010
+ 11M undo011
+ 11M undo012
+ 11M undo013
+ 11M undo014
+ 11M undo015
+ 11M undo016
+ 11M undo017
+ 11M undo018
+ 11M undo019
+ 11M undo020
+ 11M undo021
+ 11M undo022
+ 11M undo023
+ 11M undo024
+ 11M undo025
+ 11M undo026
+ 11M undo027
+ 11M undo028
+ 11M undo029
+ 10M undo030
+ 11M undo031
+ 11M undo032
+412K aria_log.00000001
+ 56K ddl_recovery.log
+ 12K sys
+8.0K ib-maria-261214.err
+4.0K .
+4.0K ..
+4.0K ib
+4.0K mysql
+4.0K performance_schema
+4.0K test
+4.0K ib-maria-261214-slow.log
+4.0K aria_log_control
+4.0K mysql_upgrade_info
+4.0K ib-maria-261214.pid
+   0 multi-master.info

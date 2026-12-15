@@ -1,0 +1,22 @@
+
+ib-fboff-261214	Mon Dec 14 14:22:53 2026
+	bin/fbguard: guardian starting /opt/fb50/bin/firebird
+
+
+
+ib-fboff-261214	Mon Dec 14 14:22:53 2026
+	setsockopt: error setting IPV6_V6ONLY to 0
+
+
+ib-fboff-261214	Mon Dec 14 14:32:38 2026
+	Sweep is started by ROOT
+	Database "ib" 
+	OIT 660114, OAT 660115, OST 660115, Next 660116
+
+
+ib-fboff-261214	Mon Dec 14 14:33:01 2026
+	Sweep is finished
+	Database "ib" 
+	1 workers, time 23.501 sec 
+	OIT 660116, OAT 660115, OST 660115, Next 660117
+

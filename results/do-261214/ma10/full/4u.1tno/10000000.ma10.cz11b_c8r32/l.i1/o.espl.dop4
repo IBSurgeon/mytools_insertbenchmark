@@ -1,0 +1,49 @@
+Mon Dec 14 14:24:24 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+109	root	localhost:39548	NULL	Query	0	starting	show processlist	0.000
+110	bench	localhost	NULL	Sleep	0		NULL	0.000
+Mon Dec 14 14:24:44 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+112	root	localhost	ib	Sleep	0		NULL	0.000
+113	root	localhost	ib	Query	0	Updating	delete from pi1 where transactionid >= 211101 order by transactionid asc limit 50	0.000
+114	root	localhost	ib	Query	0	Update	insert into pi1 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+116	root	localhost	ib	Query	0	Update	insert into pi2 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+117	root	localhost	ib	Sleep	3		NULL	0.000
+118	root	localhost	ib	Query	0	Updating	delete from pi2 where transactionid >= 196851 order by transactionid asc limit 50	0.000
+120	root	localhost	ib	Sleep	1		NULL	0.000
+121	root	localhost	ib	Query	0	Updating	delete from pi3 where transactionid >= 171251 order by transactionid asc limit 50	0.000
+122	root	localhost	ib	Query	0	Update	insert into pi3 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+124	root	localhost	ib	Sleep	1		NULL	0.000
+125	root	localhost	ib	Query	0	Update	insert into pi4 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+126	root	localhost	ib	Sleep	0		NULL	0.000
+127	root	localhost:56574	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:25:04 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+112	root	localhost	ib	Sleep	1		NULL	0.000
+113	root	localhost	ib	Query	0	Updating	delete from pi1 where transactionid >= 528951 order by transactionid asc limit 50	0.000
+114	root	localhost	ib	Query	0	Update	insert into pi1 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+116	root	localhost	ib	Query	0	Update	insert into pi2 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+117	root	localhost	ib	Sleep	0		NULL	0.000
+118	root	localhost	ib	Query	0	Updating	delete from pi2 where transactionid >= 511451 order by transactionid asc limit 50	0.000
+120	root	localhost	ib	Sleep	2		NULL	0.000
+121	root	localhost	ib	Query	0	Commit	delete from pi3 where transactionid >= 495051 order by transactionid asc limit 50	0.000
+122	root	localhost	ib	Query	0	Update	insert into pi3 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+124	root	localhost	ib	Sleep	1		NULL	0.000
+125	root	localhost	ib	Query	0	Update	insert into pi4 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+126	root	localhost	ib	Sleep	0		NULL	0.000
+129	root	localhost:47844	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:25:24 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+112	root	localhost	ib	Sleep	0		NULL	0.000
+113	root	localhost	ib	Sleep	0		NULL	0.000
+114	root	localhost	ib	Query	0	Update	insert into pi1 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+116	root	localhost	ib	Query	0	Update	insert into pi2 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+117	root	localhost	ib	Sleep	1		NULL	0.000
+118	root	localhost	ib	Query	0	Updating	delete from pi2 where transactionid >= 829901 order by transactionid asc limit 50	0.000
+120	root	localhost	ib	Sleep	1		NULL	0.000
+121	root	localhost	ib	Query	0	Updating	delete from pi3 where transactionid >= 831851 order by transactionid asc limit 50	0.000
+122	root	localhost	ib	Query	0	Update	insert into pi3 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+124	root	localhost	ib	Sleep	1		NULL	0.000
+125	root	localhost	ib	Query	0	Commit	insert into pi4 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+126	root	localhost	ib	Sleep	0		NULL	0.000
+131	root	localhost:45710	NULL	Query	0	starting	show processlist	0.000

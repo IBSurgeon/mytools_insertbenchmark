@@ -1,0 +1,90 @@
+vmstat: no process found
+iostat: no process found
+top: no process found
+Before perf loops
+After perf loops
+Fork loops 1 of 4
+Fork loops 2 of 4
+Fork loops 3 of 4
+Fork loops 4 of 4
+rates
+per interval
+awk: cmd. line:1: (FILENAME=- FNR=75) fatal: division by zero attempted
+awk: cmd. line:1: (FILENAME=- FNR=80) fatal: division by zero attempted
+4 processes, 1000000 rows-per-process, 376 seconds, 10638.2 rows-per-second, 2659.5 rows-per-second-per-user, 0 queries, 0 queries-per-second, yes deletes
+
+iostat, vmstat normalized by insert rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/i	rKB/i	w/i	wKB/i	ips
+75	0.1	0.0	67472.7	529.2	0.000	0.000	6.342	50.938	10638.2
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+79	190081	23.0	17.868	0.002162
+
+iostat, vmstat normalized by query rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/q	rKB/q	w/q	wKB/q	qps
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+
+average values from iostat for vda
+r/s	rkB/s	rrqm/s	%rrqm	r_await	rareq-s	w/s	wkB/s	wrqm/s	%wrqm	w_await	wareq-s	d/s	dkB/s	drqm/s	%drqm	d_await	dareq-s	f/s	f_await	aqu-sz	%util	
+0.000	0.000	0.000	0.000	0.000	0.000	67746.2	543516	15.32	0.024	0.040	8.024	0.024	33.46	0.000	0.000	0.027	42.03	33869.7	0.030	3.728	70.68	
+
+dbGB	2.178
+dbdirGB	2.178	/data/m/fb
+
+bench      11886  146  8.7 25831000 2864808 ?    Sl   14:22  11:58 /opt/fb50/bin/firebird
+
+Max insert
+0.055
+0.047
+0.046
+Max delete
+0.030
+0.019
+0.019
+Max query
+
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0         0      1936     18064         0         0         0         0         0    0.044178
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0         0      1968     18032         0         0         0         0         0    0.046964
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0         0      2076     17924         0         0         0         0         0    0.045920
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0         0      2109     17891         0         0         0         0         0    0.055366
+
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         0     19397       602         1         0         0         0         0         0    0.018816
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         0     19437       562         1         0         0         0         0         0    0.018911
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         0     19418       581         1         0         0         0         0         0    0.016264
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         0     19455       544         1         0         0         0         0         0    0.030437
+
+
+insert, delete and query rate at nth percentile
+50th, 186 / 373 = 2700 insert, 2700 delete, 0 query
+75th, 280 / 373 = 2600 insert, 2647 delete, 0 query
+90th, 336 / 373 = 2550 insert, 2550 delete, 0 query
+95th, 354 / 373 = 2500 insert, 2500 delete, 0 query
+99th, 369 / 373 = 2150 insert, 2150 delete, 0 query
+50th, 186 / 373 = 2700 insert, 2700 delete, 0 query
+75th, 280 / 373 = 2649 insert, 2649 delete, 0 query
+90th, 336 / 373 = 2598 insert, 2550 delete, 0 query
+95th, 354 / 373 = 2500 insert, 2500 delete, 0 query
+99th, 369 / 373 = 2247 insert, 2198 delete, 0 query
+50th, 186 / 372 = 2700 insert, 2700 delete, 0 query
+75th, 279 / 372 = 2650 insert, 2650 delete, 0 query
+90th, 335 / 372 = 2599 insert, 2599 delete, 0 query
+95th, 353 / 372 = 2500 insert, 2549 delete, 0 query
+99th, 368 / 372 = 2300 insert, 2050 delete, 0 query
+50th, 186 / 372 = 2700 insert, 2700 delete, 0 query
+75th, 279 / 372 = 2650 insert, 2650 delete, 0 query
+90th, 335 / 372 = 2598 insert, 2550 delete, 0 query
+95th, 353 / 372 = 2550 insert, 2500 delete, 0 query
+99th, 368 / 372 = 2100 insert, 2150 delete, 0 query
+
+CPU seconds
+client: 28.48 user, 6.96 system, 35.4 total
+dbms: 525.0

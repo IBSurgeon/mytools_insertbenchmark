@@ -1,0 +1,66 @@
+4 processes, 5000 rows-per-process, 4 seconds, 5000.0 rows-per-second, 1250.0 rows-per-second-per-user, 0 queries, 0 queries-per-second, yes deletes
+Cannot parse: 
+
+average values from iostat for vda
+
+
+
+dbGB	0.094
+dbdirGB	30.922	/data/m/my
+
+bench       5718 13.2  2.5 25543716 823544 ?     Sl   11:33   0:06 /usr/sbin/mariadbd --defaults-file=/opt/ma10/etc/my.cnf --basedir=/usr --datadir=/data/m/my/data --plugin-dir=/usr/lib/mysql/plugin --log-error=/data/m/my/data/ib-maria-261214.err --pid-file=ib-maria-261214.pid
+
+Max insert
+0.006
+0.002
+0.002
+Max delete
+0.005
+0.001
+0.001
+Max query
+
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:       622       376         1         1         0         0         0         0         0         0    0.005962
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:       568       432         0         0         0         0         0         0         0         0    0.000635
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:       826       173         1         0         0         0         0         0         0         0    0.001766
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:       792       207         1         0         0         0         0         0         0         0    0.002103
+
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:       884       114         1         1         0         0         0         0         0         0    0.005094
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:       906        92         2         0         0         0         0         0         0         0    0.001312
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:       774       226         0         0         0         0         0         0         0         0    0.000952
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:       961        38         1         0         0         0         0         0         0         0    0.001478
+
+
+insert, delete and query rate at nth percentile
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+
+CPU seconds
+client: 0.24 user, 0.12 system, 0.4 total
+dbms: 0.0

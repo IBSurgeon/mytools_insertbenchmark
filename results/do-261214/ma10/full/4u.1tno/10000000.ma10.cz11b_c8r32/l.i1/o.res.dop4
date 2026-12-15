@@ -1,0 +1,77 @@
+4 processes, 1000000 rows-per-process, 71 seconds, 56338.0 rows-per-second, 14084.5 rows-per-second-per-user, 0 queries, 0 queries-per-second, yes deletes
+
+iostat, vmstat normalized by insert rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/i	rKB/i	w/i	wKB/i	ips
+14	0.0	0.0	1463.8	95.7	0.000	0.000	0.026	1.739	56338.0
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+15	37537	78.5	0.666	0.001393
+
+iostat, vmstat normalized by query rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/q	rKB/q	w/q	wKB/q	qps
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+
+average values from iostat for vda
+r/s	rkB/s	rrqm/s	%rrqm	r_await	rareq-s	w/s	wkB/s	wrqm/s	%wrqm	w_await	wareq-s	d/s	dkB/s	drqm/s	%drqm	d_await	dareq-s	f/s	f_await	aqu-sz	%util	
+0.000	0.000	0.000	0.000	0.000	0.000	1493.6	95718.3	98.62	10.10	8.434	369.8	0.831	3777.2	0.000	0.000	0.062	946.2	41.58	0.197	3.082	4.612	
+
+dbGB	2.172
+dbdirGB	33.000	/data/m/my
+
+bench      13132  352  9.1 25677792 3009316 ?    Sl   14:22   8:50 /usr/sbin/mariadbd --defaults-file=/opt/ma10/etc/my.cnf --basedir=/usr --datadir=/data/m/my/data --plugin-dir=/usr/lib/mysql/plugin --log-error=/data/m/my/data/ib-maria-261214.err --pid-file=ib-maria-261214.pid
+
+Max insert
+0.208
+0.206
+0.205
+Max delete
+0.207
+0.207
+0.207
+Max query
+
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0     14554      5422        20         4         0         0         0         0    0.207517
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0     14856      5118        22         4         0         0         0         0    0.205481
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0     15217      4743        34         6         0         0         0         0    0.206101
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0     15444      4511        38         7         0         0         0         0    0.205046
+
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0        25     15295      4668         9         3         0         0         0         0    0.207490
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0        26     15389      4566        16         3         0         0         0         0    0.206654
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0        52     15833      4102        10         3         0         0         0         0    0.205762
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0        35     16013      3938        10         4         0         0         0         0    0.207280
+
+
+insert, delete and query rate at nth percentile
+50th, 35 / 70 = 15148 insert, 15293 delete, 0 query
+75th, 52 / 70 = 12898 insert, 12984 delete, 0 query
+90th, 63 / 70 = 9294 insert, 9344 delete, 0 query
+95th, 66 / 70 = 7898 insert, 7898 delete, 0 query
+99th, 69 / 70 = 7148 insert, 7098 delete, 0 query
+50th, 34 / 69 = 15348 insert, 15348 delete, 0 query
+75th, 52 / 69 = 13829 insert, 13748 delete, 0 query
+90th, 62 / 69 = 9298 insert, 9448 delete, 0 query
+95th, 66 / 69 = 7149 insert, 7149 delete, 0 query
+99th, 68 / 69 = 5847 insert, 5947 delete, 0 query
+50th, 34 / 68 = 16038 insert, 16180 delete, 0 query
+75th, 51 / 68 = 12446 insert, 12296 delete, 0 query
+90th, 61 / 68 = 9447 insert, 9447 delete, 0 query
+95th, 65 / 68 = 6399 insert, 6349 delete, 0 query
+99th, 67 / 68 = 4749 insert, 4749 delete, 0 query
+50th, 34 / 67 = 16292 insert, 16087 delete, 0 query
+75th, 50 / 67 = 12697 insert, 12684 delete, 0 query
+90th, 60 / 67 = 8849 insert, 8848 delete, 0 query
+95th, 64 / 67 = 6397 insert, 6397 delete, 0 query
+99th, 66 / 67 = 4296 insert, 4348 delete, 0 query
+
+CPU seconds
+client: 12.85 user, 2.33 system, 15.2 total
+dbms: 346.0

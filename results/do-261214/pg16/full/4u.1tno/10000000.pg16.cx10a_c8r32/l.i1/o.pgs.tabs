@@ -1,0 +1,109 @@
+-[ RECORD 1 ]-------+------------------------------
+relid               | 16426
+schemaname          | public
+relname             | pi3
+seq_scan            | 4
+last_seq_scan       | 2026-12-14 14:24:02.178764+00
+seq_tup_read        | 7500300
+idx_scan            | 1061481
+last_idx_scan       | 2026-12-14 14:24:44.13634+00
+idx_tup_fetch       | 1791240
+n_tup_ins           | 3500100
+n_tup_upd           | 0
+n_tup_del           | 1000000
+n_tup_hot_upd       | 0
+n_tup_newpage_upd   | 0
+n_live_tup          | 2500150
+n_dead_tup          | 56416
+n_mod_since_analyze | 63800
+n_ins_since_vacuum  | 66850
+last_vacuum         | 
+last_autovacuum     | 2026-12-14 14:24:43.285229+00
+last_analyze        | 
+last_autoanalyze    | 2026-12-14 14:24:43.527665+00
+vacuum_count        | 0
+autovacuum_count    | 7
+analyze_count       | 0
+autoanalyze_count   | 7
+-[ RECORD 2 ]-------+------------------------------
+relid               | 16416
+schemaname          | public
+relname             | pi2
+seq_scan            | 4
+last_seq_scan       | 2026-12-14 14:24:01.652436+00
+seq_tup_read        | 7500300
+idx_scan            | 1061323
+last_idx_scan       | 2026-12-14 14:24:40.772349+00
+idx_tup_fetch       | 1791727
+n_tup_ins           | 3500100
+n_tup_upd           | 0
+n_tup_del           | 1000000
+n_tup_hot_upd       | 0
+n_tup_newpage_upd   | 0
+n_live_tup          | 2500100
+n_dead_tup          | 0
+n_mod_since_analyze | 0
+n_ins_since_vacuum  | 0
+last_vacuum         | 
+last_autovacuum     | 2026-12-14 14:24:42.283784+00
+last_analyze        | 
+last_autoanalyze    | 2026-12-14 14:24:42.611429+00
+vacuum_count        | 0
+autovacuum_count    | 8
+analyze_count       | 0
+autoanalyze_count   | 8
+-[ RECORD 3 ]-------+------------------------------
+relid               | 16406
+schemaname          | public
+relname             | pi1
+seq_scan            | 4
+last_seq_scan       | 2026-12-14 14:24:00.543949+00
+seq_tup_read        | 7500300
+idx_scan            | 1061335
+last_idx_scan       | 2026-12-14 14:24:40.093904+00
+idx_tup_fetch       | 1791092
+n_tup_ins           | 3500100
+n_tup_upd           | 0
+n_tup_del           | 1000000
+n_tup_hot_upd       | 0
+n_tup_newpage_upd   | 0
+n_live_tup          | 2500100
+n_dead_tup          | 0
+n_mod_since_analyze | 0
+n_ins_since_vacuum  | 0
+last_vacuum         | 
+last_autovacuum     | 2026-12-14 14:24:41.39601+00
+last_analyze        | 
+last_autoanalyze    | 2026-12-14 14:24:41.647874+00
+vacuum_count        | 0
+autovacuum_count    | 8
+analyze_count       | 0
+autoanalyze_count   | 7
+-[ RECORD 4 ]-------+------------------------------
+relid               | 16436
+schemaname          | public
+relname             | pi4
+seq_scan            | 4
+last_seq_scan       | 2026-12-14 14:24:03.373012+00
+seq_tup_read        | 7500300
+idx_scan            | 1061260
+last_idx_scan       | 2026-12-14 14:24:44.502144+00
+idx_tup_fetch       | 1790722
+n_tup_ins           | 3500100
+n_tup_upd           | 0
+n_tup_del           | 1000000
+n_tup_hot_upd       | 0
+n_tup_newpage_upd   | 0
+n_live_tup          | 2499900
+n_dead_tup          | 68597
+n_mod_since_analyze | 89250
+n_ins_since_vacuum  | 44850
+last_vacuum         | 
+last_autovacuum     | 2026-12-14 14:24:44.136734+00
+last_analyze        | 
+last_autoanalyze    | 2026-12-14 14:24:44.384179+00
+vacuum_count        | 0
+autovacuum_count    | 6
+analyze_count       | 0
+autoanalyze_count   | 6
+

@@ -1,0 +1,25 @@
+-[ RECORD 1 ]---------------------
+relid      | 16405
+schemaname | public
+relname    | pi1_transactionid_seq
+blks_read  | 0
+blks_hit   | 82
+-[ RECORD 2 ]---------------------
+relid      | 16415
+schemaname | public
+relname    | pi2_transactionid_seq
+blks_read  | 0
+blks_hit   | 82
+-[ RECORD 3 ]---------------------
+relid      | 16425
+schemaname | public
+relname    | pi3_transactionid_seq
+blks_read  | 0
+blks_hit   | 82
+-[ RECORD 4 ]---------------------
+relid      | 16435
+schemaname | public
+relname    | pi4_transactionid_seq
+blks_read  | 0
+blks_hit   | 82
+

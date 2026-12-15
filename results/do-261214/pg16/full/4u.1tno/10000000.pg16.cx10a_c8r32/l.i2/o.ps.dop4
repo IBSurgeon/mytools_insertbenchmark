@@ -1,0 +1,24 @@
+bench      14579  0.3  1.5 24737656 497472 ?     Ss   14:22   0:00 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.0  0.6 24738100 219112 ?     Ss   14:22   0:00 postgres: checkpointer 
+bench      14581  0.1  0.5 24737788 193424 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583 10.3  0.0 24737788 22884 ?      Ss   14:22   0:12 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9292 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8428 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      14579  0.2  1.5 24737656 497472 ?     Ss   14:22   0:00 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.0  0.6 24738100 219112 ?     Ss   14:22   0:00 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 195480 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583 10.3  0.0 24737788 22884 ?      Rs   14:22   0:15 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9296 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8428 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      18453 38.4  2.3 24739792 773796 ?     Rs   14:24   0:11 postgres: root ib 127.0.0.1(44754) INSERT
+bench      18454 85.0  0.3 24740048 118164 ?     Rs   14:24   0:25 postgres: root ib 127.0.0.1(44756) DELETE
+bench      18455  0.0  0.2 24739808 69756 ?      Ss   14:24   0:00 postgres: root ib 127.0.0.1(44758) idle
+bench      18465 83.1  0.7 24740048 235472 ?     Rs   14:24   0:24 postgres: root ib 127.0.0.1(44772) DELETE
+bench      18466 37.7  2.6 24739792 885592 ?     Rs   14:24   0:10 postgres: root ib 127.0.0.1(44786) INSERT
+bench      18467  0.0  0.2 24739808 92192 ?      Ss   14:24   0:00 postgres: root ib 127.0.0.1(44790) idle
+bench      18478  0.1  0.3 24739808 103520 ?     Ss   14:24   0:00 postgres: root ib 127.0.0.1(44800) idle
+bench      18479 82.9  0.7 24740048 232016 ?     Rs   14:24   0:23 postgres: root ib 127.0.0.1(44814) DELETE
+bench      18480 36.9  2.9 24739792 974296 ?     Rs   14:24   0:10 postgres: root ib 127.0.0.1(44816) INSERT
+bench      18490 84.7  0.6 24740048 222160 ?     Rs   14:24   0:22 postgres: root ib 127.0.0.1(44838) DELETE
+bench      18491  0.0  0.3 24739808 98916 ?      Ss   14:24   0:00 postgres: root ib 127.0.0.1(44844) idle
+bench      18492 38.9  2.9 24739792 976524 ?     Rs   14:24   0:10 postgres: root ib 127.0.0.1(44860) INSERT

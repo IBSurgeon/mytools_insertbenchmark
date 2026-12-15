@@ -1,0 +1,12 @@
+pg_vac starts at Mon Dec 14 11:34:09 UTC 2026 with sleep_secs = 60
+nr is :: 200000 :: and ntabs is :: 4 ::
+vac_args is (verbose, analyze, index_cleanup ON)
+After load: wait for vacuum 0
+After load: wait for vacuum 1
+After load: wait for vacuum 2
+After load: wait for vacuum 3
+Checkpoint started at Mon Dec 14 11:34:09 UTC 2026
+CHECKPOINT
+Checkpoint done at Mon Dec 14 11:34:09 UTC 2026
+Sleep 60
+vac_pg done after 60 at Mon Dec 14 11:35:09 UTC 2026

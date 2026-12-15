@@ -1,0 +1,8 @@
+Mon Dec 14 14:22:48 UTC 2026
+Run for dbms=ma10 and cnf=z11b_c8r32
+innodb 10000000, dop 4, conf z11b_c8r32 at Mon Dec 14 14:22:48 UTC 2026
+Start shutdown at Mon Dec 14 15:28:09 UTC 2026
+shutdown finished at Mon Dec 14 15:28:10 UTC 2026
+Done
+Mon Dec 14 15:28:17 UTC 2026
+FINISHED

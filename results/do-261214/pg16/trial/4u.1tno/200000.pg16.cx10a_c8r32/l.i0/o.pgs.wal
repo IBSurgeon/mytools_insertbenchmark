@@ -1,0 +1,11 @@
+-[ RECORD 1 ]----+------------------------------
+wal_records      | 435278
+wal_fpi          | 4628
+wal_bytes        | 60338414
+wal_buffers_full | 0
+wal_write        | 2754
+wal_sync         | 75
+wal_write_time   | 0
+wal_sync_time    | 0
+stats_reset      | 2026-12-14 11:33:19.528412+00
+

@@ -1,0 +1,11 @@
+Linux 6.8.0-149-generic (ib-fbon-261214) 	12/14/26 	_x86_64_	(8 CPU)
+
+
+avg-cpu:  %user   %nice %system %iowait  %steal   %idle
+          10.75    0.00    9.09   15.45    0.05   64.66
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+loop0            0.00      0.00     0.00   0.00    0.00     0.00    0.00      0.00     0.00   0.00    0.00     0.00    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    0.00   0.00
+vda              8.00     80.00     0.00   0.00    0.80    10.00 50203.00 404125.60    41.60   0.08    0.03     8.05    0.00      0.00     0.00   0.00    0.00     0.00 25102.20    0.02    2.26  65.90
+vdb              0.00      0.00     0.00   0.00    0.00     0.00    0.00      0.00     0.00   0.00    0.00     0.00    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    0.00   0.00
+

@@ -1,0 +1,203 @@
+TODO: reset Postgres replication
+DROP DATABASE
+CREATE DATABASE
+vmstat: no process found
+iostat: no process found
+top: no process found
+Before perf loops
+After perf loops
+Fork loops 1 of 4
+Fork loops 2 of 4
+Fork loops 3 of 4
+Fork loops 4 of 4
+rates
+per interval
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+awk: cmd. line:1: fatal: division by zero attempted
+TODO reset replication state
+awk: cmd. line:1: (FILENAME=- FNR=2) fatal: division by zero attempted
+awk: cmd. line:1: (FILENAME=- FNR=4) fatal: division by zero attempted
+4 processes, 50000 rows-per-process, 13 seconds, 15384.6 rows-per-second, 3846.1 rows-per-second-per-user, 0 queries, 0 queries-per-second, no deletes
+
+iostat, vmstat normalized by insert rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/i	rKB/i	w/i	wKB/i	ips
+2	1.0	0.0	7.7	0.9	0.000	0.001	0.001	0.062	15384.6
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+3	501	1.3	0.033	0.000087
+
+iostat, vmstat normalized by query rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/q	rKB/q	w/q	wKB/q	qps
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+
+average values from iostat for vda
+r/s	rkB/s	rrqm/s	%rrqm	r_await	rareq-s	w/s	wkB/s	wrqm/s	%wrqm	w_await	wareq-s	d/s	dkB/s	drqm/s	%drqm	d_await	dareq-s	f/s	f_await	aqu-sz	%util	
+0.000	0.000	0.000	0.000	0.000	0.000	2.600	80.00	1.600	38.10	0.460	30.77	0.000	0.000	0.000	0.000	0.000	0.000	0.600	0.330	0.000	0.060	
+
+dbGB	0.027
+dbdirGB	0.110	/data/m/pg
+
+bench       7045  0.0  0.0 24739260 9160 ?       Ss   11:33   0:00 postgres: autovacuum launcher 
+
+Max insert
+0.002
+0.002
+0.002
+Max delete
+Max query
+
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0       498         2         0         0         0         0         0         0         0    0.001563
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0       497         3         0         0         0         0         0         0         0    0.001613
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0       321       179         0         0         0         0         0         0         0    0.001840
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0       497         3         0         0         0         0         0         0         0    0.001644
+
+
+
+insert, delete and query rate at nth percentile
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+
+CPU seconds
+client: 0.29 user, 0.08 system, 0.4 total
+dbms: 0.0

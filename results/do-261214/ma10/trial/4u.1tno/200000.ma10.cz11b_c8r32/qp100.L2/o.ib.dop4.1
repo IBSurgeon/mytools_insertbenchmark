@@ -1,0 +1,35 @@
+python3 iibench.py --dbms=mysql --db_name=ib --secs_per_report=1 --db_host=127.0.0.1 --db_user=root --db_password=pw --engine=innodb --engine_options= --unique_checks=1 --bulk_load=0 --db_socket=/run/mysqld/mysqld.sock --delete_per_insert --query_pk_only --max_rows=2000 --table_name=pi1 --num_secondary_indexes=3 --data_length_min=10 --data_length_max=20 --rows_per_commit=50 --inserts_per_second=100 --query_threads=1 --seed=1797248150 --dbopt=none --my_id=1
+i_sec	t_sec	i_ips	t_ips	i_dps	t_dps	i_qps	t_qps	max_i	max_d	max_q	t_ins	t_del	t_query	retry_i	retry_d	retry_q
+get_min_trxid = 27001 in 0.000 seconds
+
+1.0	1.0	50	50	50	50	7599	7599	1749	1076	1119	50	50	7600	0	0	0
+1.0	2.0	100	75	100	75	7630	7614	1642	2370	882	150	150	15232	0	0	0
+1.0	3.0	100	83	100	83	5999	7076	3222	2052	1688	250	250	21232	0	0	0
+1.0	4.0	100	87	100	87	4687	6479	2398	2140	2233	350	350	25920	0	0	0
+1.0	5.0	100	90	100	90	4831	6149	2671	1184	1608	450	450	30752	0	0	0
+1.0	6.0	100	92	100	92	4751	5916	4100	1632	1068	550	550	35504	0	0	0
+1.0	7.0	100	93	100	93	4911	5772	2332	2248	1557	650	650	40416	0	0	0
+1.0	8.0	100	94	100	94	5263	5709	1871	1965	1956	750	750	45680	0	0	0
+1.0	9.0	100	94	100	94	4975	5627	2277	2418	2148	850	850	50656	0	0	0
+1.0	10.0	100	95	100	95	4830	5548	3021	2886	2386	950	950	55488	0	0	0
+1.0	11.0	100	95	100	95	4639	5465	2110	2063	3572	1050	1050	60128	0	0	0
+1.0	12.0	100	96	100	96	5310	5452	1830	1939	2015	1150	1150	65440	0	0	0
+1.0	13.0	100	96	100	96	5055	5422	1956	1918	1608	1250	1250	70496	0	0	0
+1.0	14.0	150	100	100	96	5507	5428	2198	3021	3080	1400	1350	76016	0	0	0
+1.0	15.0	50	97	150	100	4959	5396	2903	2911	1335	1450	1500	80976	0	0	0
+1.0	16.0	100	97	50	97	4735	5355	1824	4206	806	1550	1550	85712	0	0	0
+1.0	17.0	100	97	150	100	4847	5325	4118	3931	2754	1650	1700	90560	0	0	0
+1.0	18.0	150	100	100	100	5711	5347	3272	1997	3269	1800	1800	96272	0	0	0
+1.0	19.0	100	100	100	100	4815	5319	3013	1835	2477	1900	1900	101088	0	0	0
+1.0	20.0	100	100	100	100	5023	5304	2138	1834	3121	2000	2000	106112	0	0	0
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         1        37         2         0         0         0         0         0         0    0.004118
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         4        35         1         0         0         0         0         0         0    0.004207
+ Query rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+ Query rt:    104693      1386        49         0         0         0         0         0         0         0    0.003573
+Query thread: 106128 queries, fetched/query(expected, actual) = ( 10 , 9.999 )
+getmin 1 queries, 0.000 total secs, 0.000317 secs/query
+
+Totals: 20.0 secs, 99.9 rows/sec, 2000 rows, 0 0 0 insert-delete-query retry
+Done

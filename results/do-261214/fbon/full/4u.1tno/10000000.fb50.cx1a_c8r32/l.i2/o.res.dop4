@@ -1,0 +1,77 @@
+4 processes, 250000 rows-per-process, 196 seconds, 5102.0 rows-per-second, 1275.5 rows-per-second-per-user, 0 queries, 0 queries-per-second, yes deletes
+
+iostat, vmstat normalized by insert rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/i	rKB/i	w/i	wKB/i	ips
+39	0.2	0.0	50201.4	392.3	0.000	0.000	9.840	78.728	5102.0
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+41	189323	44.3	37.108	0.008686
+
+iostat, vmstat normalized by query rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/q	rKB/q	w/q	wKB/q	qps
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+
+average values from iostat for vda
+r/s	rkB/s	rrqm/s	%rrqm	r_await	rareq-s	w/s	wkB/s	wrqm/s	%wrqm	w_await	wareq-s	d/s	dkB/s	drqm/s	%drqm	d_await	dareq-s	f/s	f_await	aqu-sz	%util	
+0.000	0.000	0.000	0.000	0.000	0.000	51478.1	411884	0.995	0.002	0.039	8.001	0.074	65.56	0.000	0.000	0.007	82.10	25729.4	0.029	2.717	64.37	
+
+dbGB	2.178
+dbdirGB	2.178	/data/m/fb
+
+bench      11886  160  8.7 25844256 2890548 ?    Rl   14:22  14:20 /opt/fb50/bin/firebird
+
+Max insert
+0.727
+0.629
+0.009
+Max delete
+0.719
+0.610
+0.393
+Max query
+
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0     46211      3789         0         0         0         0         0         0    0.007786
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0     46335      3652         1         0        12         0         0         0    0.727284
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0     46581      3414         0         1         4         0         0         0    0.629471
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0     46816      3184         0         0         0         0         0         0    0.008927
+
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0       142     49811        45         1         1         0         0         0         0    0.175126
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         3     49913        67         3         0        14         0         0         0    0.719346
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         0     49960        37         2         0         1         0         0         0    0.609632
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         0     49959        37         2         0         2         0         0         0    0.392990
+
+
+insert, delete and query rate at nth percentile
+50th, 98 / 196 = 1485 insert, 1485 delete, 0 query
+75th, 147 / 196 = 1425 insert, 1425 delete, 0 query
+90th, 176 / 196 = 0 insert, 0 delete, 0 query
+95th, 186 / 196 = 0 insert, 0 delete, 0 query
+99th, 194 / 196 = 0 insert, 0 delete, 0 query
+50th, 97 / 194 = 1490 insert, 1490 delete, 0 query
+75th, 146 / 194 = 1430 insert, 1430 delete, 0 query
+90th, 175 / 194 = 35 insert, 25 delete, 0 query
+95th, 184 / 194 = 0 insert, 0 delete, 0 query
+99th, 192 / 194 = 0 insert, 0 delete, 0 query
+50th, 96 / 193 = 1495 insert, 1495 delete, 0 query
+75th, 145 / 193 = 1455 insert, 1455 delete, 0 query
+90th, 174 / 193 = 0 insert, 0 delete, 0 query
+95th, 183 / 193 = 0 insert, 0 delete, 0 query
+99th, 191 / 193 = 0 insert, 0 delete, 0 query
+50th, 96 / 191 = 1500 insert, 1505 delete, 0 query
+75th, 143 / 191 = 1465 insert, 1460 delete, 0 query
+90th, 172 / 191 = 0 insert, 0 delete, 0 query
+95th, 181 / 191 = 0 insert, 0 delete, 0 query
+99th, 189 / 191 = 0 insert, 0 delete, 0 query
+
+CPU seconds
+client: 42.45 user, 13.92 system, 56.4 total
+dbms: 430.0

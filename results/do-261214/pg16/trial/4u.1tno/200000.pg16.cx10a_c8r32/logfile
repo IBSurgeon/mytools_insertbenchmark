@@ -1,0 +1,357 @@
+2026-12-14 11:33:20.505 UTC [7040] LOG:  starting PostgreSQL 16.16 (Ubuntu 16.16-0ubuntu0.24.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit
+2026-12-14 11:33:20.505 UTC [7040] LOG:  listening on IPv6 address "::1", port 5432
+2026-12-14 11:33:20.505 UTC [7040] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-12-14 11:33:20.506 UTC [7040] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-14 11:33:20.508 UTC [7043] LOG:  database system was shut down at 2026-12-14 11:33:19 UTC
+2026-12-14 11:33:20.513 UTC [7040] LOG:  database system is ready to accept connections
+2026-12-14 11:33:35.915 UTC [7041] LOG:  checkpoint starting: immediate force wait
+2026-12-14 11:33:36.011 UTC [7041] LOG:  checkpoint complete: wrote 1907 buffers (0.1%); 0 WAL file(s) added, 0 removed, 1 recycled; write=0.086 s, sync=0.009 s, total=0.097 s; sync files=621, longest=0.001 s, average=0.001 s; distance=13294 kB, estimate=13294 kB; lsn=0/243FED0, redo lsn=0/243FE98
+2026-12-14 11:33:37.197 UTC [7087] LOG:  automatic analyze of table "template1.pg_catalog.pg_type"
+	I/O timings: read: 0.031 ms, write: 0.037 ms
+	avg read rate: 3.125 MB/s, avg write rate: 15.625 MB/s
+	buffer usage: 1078 hits, 2 misses, 10 dirtied
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:37.197 UTC [7087] LOG:  automatic aggressive vacuum of table "template1.pg_catalog.pg_attribute": index scans: 0
+	pages: 0 removed, 66 remain, 1 scanned (1.52% of total)
+	tuples: 0 removed, 3108 remain, 0 are dead but not yet removable
+	removable cutoff: 738, which was 0 XIDs old when operation ended
+	new relfrozenxid: 738, which is 16 XIDs ahead of previous value
+	frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+	index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 35.034 MB/s
+	buffer usage: 17 hits, 0 misses, 1 dirtied
+	WAL usage: 1 records, 1 full page images, 3097 bytes
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:37.207 UTC [7087] LOG:  automatic analyze of table "template1.pg_catalog.pg_attribute"
+	I/O timings: read: 0.000 ms, write: 0.046 ms
+	avg read rate: 0.000 MB/s, avg write rate: 6.392 MB/s
+	buffer usage: 538 hits, 0 misses, 9 dirtied
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s
+2026-12-14 11:33:37.207 UTC [7087] LOG:  automatic aggressive vacuum of table "template1.pg_catalog.pg_class": index scans: 0
+	pages: 0 removed, 14 remain, 14 scanned (100.00% of total)
+	tuples: 0 removed, 413 remain, 0 are dead but not yet removable
+	removable cutoff: 739, which was 0 XIDs old when operation ended
+	new relfrozenxid: 739, which is 17 XIDs ahead of previous value
+	frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+	index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+	buffer usage: 59 hits, 0 misses, 0 dirtied
+	WAL usage: 1 records, 0 full page images, 241 bytes
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:37.209 UTC [7087] LOG:  automatic analyze of table "template1.pg_catalog.pg_class"
+	I/O timings: read: 0.000 ms, write: 0.021 ms
+	avg read rate: 0.000 MB/s, avg write rate: 15.625 MB/s
+	buffer usage: 538 hits, 0 misses, 4 dirtied
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:37.210 UTC [7087] LOG:  automatic analyze of table "template1.pg_catalog.pg_constraint"
+	I/O timings: read: 0.000 ms, write: 0.012 ms
+	avg read rate: 0.000 MB/s, avg write rate: 7.812 MB/s
+	buffer usage: 554 hits, 0 misses, 2 dirtied
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:37.211 UTC [7087] LOG:  automatic analyze of table "template1.pg_catalog.pg_rewrite"
+	I/O timings: read: 0.000 ms, write: 0.014 ms
+	avg read rate: 0.000 MB/s, avg write rate: 31.250 MB/s
+	buffer usage: 132 hits, 0 misses, 4 dirtied
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:37.211 UTC [7087] LOG:  automatic aggressive vacuum of table "template1.pg_catalog.pg_description": index scans: 0
+	pages: 0 removed, 45 remain, 1 scanned (2.22% of total)
+	tuples: 0 removed, 5234 remain, 0 are dead but not yet removable
+	removable cutoff: 742, which was 0 XIDs old when operation ended
+	new relfrozenxid: 742, which is 20 XIDs ahead of previous value
+	frozen: 1 pages from table (2.22% of total) had 1 tuples frozen
+	index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 407.609 MB/s
+	buffer usage: 36 hits, 0 misses, 6 dirtied
+	WAL usage: 7 records, 6 full page images, 44736 bytes
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:37.215 UTC [7087] LOG:  automatic analyze of table "template1.pg_catalog.pg_description"
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 4.688 MB/s
+	buffer usage: 124 hits, 0 misses, 3 dirtied
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:37.216 UTC [7087] LOG:  automatic aggressive vacuum of table "template1.pg_catalog.pg_depend": index scans: 1
+	pages: 0 removed, 13 remain, 13 scanned (100.00% of total)
+	tuples: 8 removed, 1723 remain, 0 are dead but not yet removable
+	removable cutoff: 743, which was 0 XIDs old when operation ended
+	new relfrozenxid: 743, which is 21 XIDs ahead of previous value
+	frozen: 3 pages from table (23.08% of total) had 19 tuples frozen
+	index scan needed: 1 pages from table (7.69% of total) had 8 dead item identifiers removed
+	index "pg_depend_depender_index": pages: 9 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pg_depend_reference_index": pages: 8 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 197.507 MB/s
+	buffer usage: 108 hits, 0 misses, 9 dirtied
+	WAL usage: 19 records, 9 full page images, 69327 bytes
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:37.217 UTC [7087] LOG:  automatic analyze of table "template1.pg_catalog.pg_depend"
+	I/O timings: read: 0.000 ms, write: 0.014 ms
+	avg read rate: 0.000 MB/s, avg write rate: 7.812 MB/s
+	buffer usage: 122 hits, 0 misses, 2 dirtied
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:37.218 UTC [7087] LOG:  automatic analyze of table "template1.pg_catalog.pg_ts_config_map"
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 7.812 MB/s
+	buffer usage: 61 hits, 0 misses, 1 dirtied
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:37.218 UTC [7087] LOG:  automatic analyze of table "template1.pg_catalog.pg_init_privs"
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 31.250 MB/s
+	buffer usage: 98 hits, 0 misses, 4 dirtied
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:37.219 UTC [7087] LOG:  automatic analyze of table "template1.pg_catalog.pg_collation"
+	I/O timings: read: 0.000 ms, write: 0.012 ms
+	avg read rate: 0.000 MB/s, avg write rate: 3.906 MB/s
+	buffer usage: 157 hits, 0 misses, 1 dirtied
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:37.221 UTC [7087] LOG:  automatic analyze of table "template1.information_schema.sql_features"
+	I/O timings: read: 0.000 ms, write: 0.014 ms
+	avg read rate: 0.000 MB/s, avg write rate: 3.906 MB/s
+	buffer usage: 176 hits, 0 misses, 1 dirtied
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:40.800 UTC [7091] FATAL:  database "ib" does not exist
+2026-12-14 11:33:43.871 UTC [7114] LOG:  automatic vacuum of table "ib.public.pi1": index scans: 0
+	pages: 0 removed, 490 remain, 490 scanned (100.00% of total)
+	tuples: 0 removed, 50000 remain, 0 are dead but not yet removable
+	removable cutoff: 1251, which was 0 XIDs old when operation ended
+	new relfrozenxid: 751, which is 2 XIDs ahead of previous value
+	frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+	index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+	I/O timings: read: 0.000 ms, write: 0.028 ms
+	avg read rate: 0.000 MB/s, avg write rate: 4.495 MB/s
+	buffer usage: 1028 hits, 0 misses, 3 dirtied
+	WAL usage: 493 records, 3 full page images, 53777 bytes
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:43.934 UTC [7114] LOG:  automatic analyze of table "ib.public.pi1"
+	I/O timings: read: 0.000 ms, write: 0.045 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.122 MB/s
+	buffer usage: 854 hits, 0 misses, 1 dirtied
+	system usage: CPU: user: 0.05 s, system: 0.00 s, elapsed: 0.06 s
+2026-12-14 11:33:48.871 UTC [7120] LOG:  automatic aggressive vacuum of table "template1.pg_catalog.pg_statistic": index scans: 1
+	pages: 0 removed, 26 remain, 26 scanned (100.00% of total)
+	tuples: 129 removed, 409 remain, 0 are dead but not yet removable
+	removable cutoff: 1252, which was 0 XIDs old when operation ended
+	new relfrozenxid: 1252, which is 530 XIDs ahead of previous value
+	frozen: 12 pages from table (46.15% of total) had 164 tuples frozen
+	index scan needed: 13 pages from table (50.00% of total) had 153 dead item identifiers removed
+	index "pg_statistic_relid_att_inh_index": pages: 5 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 27.174 MB/s
+	buffer usage: 106 hits, 0 misses, 2 dirtied
+	WAL usage: 63 records, 3 full page images, 21948 bytes
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:53.873 UTC [7159] LOG:  automatic vacuum of table "ib.public.pi2": index scans: 0
+	pages: 0 removed, 490 remain, 490 scanned (100.00% of total)
+	tuples: 0 removed, 50000 remain, 0 are dead but not yet removable
+	removable cutoff: 2758, which was 0 XIDs old when operation ended
+	new relfrozenxid: 1254, which is 2 XIDs ahead of previous value
+	frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+	index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+	I/O timings: read: 0.000 ms, write: 0.041 ms
+	avg read rate: 0.000 MB/s, avg write rate: 4.440 MB/s
+	buffer usage: 1026 hits, 0 misses, 3 dirtied
+	WAL usage: 493 records, 3 full page images, 53777 bytes
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:53.934 UTC [7159] LOG:  automatic analyze of table "ib.public.pi2"
+	I/O timings: read: 0.000 ms, write: 0.038 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.128 MB/s
+	buffer usage: 854 hits, 0 misses, 1 dirtied
+	system usage: CPU: user: 0.05 s, system: 0.00 s, elapsed: 0.06 s
+2026-12-14 11:33:53.939 UTC [7159] LOG:  automatic vacuum of table "ib.public.pi3": index scans: 0
+	pages: 0 removed, 490 remain, 490 scanned (100.00% of total)
+	tuples: 0 removed, 50000 remain, 0 are dead but not yet removable
+	removable cutoff: 2759, which was 0 XIDs old when operation ended
+	new relfrozenxid: 1756, which is 2 XIDs ahead of previous value
+	frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+	index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+	I/O timings: read: 0.000 ms, write: 0.018 ms
+	avg read rate: 0.000 MB/s, avg write rate: 4.973 MB/s
+	buffer usage: 1009 hits, 0 misses, 3 dirtied
+	WAL usage: 493 records, 3 full page images, 53777 bytes
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:53.998 UTC [7159] LOG:  automatic analyze of table "ib.public.pi3"
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+	buffer usage: 562 hits, 0 misses, 0 dirtied
+	system usage: CPU: user: 0.05 s, system: 0.00 s, elapsed: 0.05 s
+2026-12-14 11:33:54.003 UTC [7159] LOG:  automatic vacuum of table "ib.public.pi4": index scans: 0
+	pages: 0 removed, 490 remain, 490 scanned (100.00% of total)
+	tuples: 0 removed, 50000 remain, 0 are dead but not yet removable
+	removable cutoff: 2760, which was 0 XIDs old when operation ended
+	new relfrozenxid: 2258, which is 2 XIDs ahead of previous value
+	frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+	index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+	I/O timings: read: 0.000 ms, write: 0.033 ms
+	avg read rate: 0.000 MB/s, avg write rate: 5.165 MB/s
+	buffer usage: 1010 hits, 0 misses, 3 dirtied
+	WAL usage: 486 records, 3 full page images, 53364 bytes
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-14 11:33:54.062 UTC [7159] LOG:  automatic analyze of table "ib.public.pi4"
+	I/O timings: read: 0.000 ms, write: 0.038 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.132 MB/s
+	buffer usage: 564 hits, 0 misses, 1 dirtied
+	system usage: CPU: user: 0.05 s, system: 0.00 s, elapsed: 0.05 s
+2026-12-14 11:34:03.889 UTC [8863] LOG:  automatic vacuum of table "ib.public.pi1": index scans: 1
+	pages: 0 removed, 687 remain, 394 scanned (57.35% of total)
+	tuples: 12710 removed, 50076 remain, 0 are dead but not yet removable
+	removable cutoff: 5977, which was 0 XIDs old when operation ended
+	frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+	index scan needed: 196 pages from table (28.53% of total) had 20000 dead item identifiers removed
+	index "pi1_pkey": pages: 194 in total, 54 newly deleted, 54 currently deleted, 0 reusable
+	index "pi1_marketsegment": pages: 387 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi1_registersegment": pages: 388 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi1_pdc": pages: 498 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+	buffer usage: 2857 hits, 0 misses, 0 dirtied
+	WAL usage: 2215 records, 0 full page images, 344490 bytes
+	system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.01 s
+2026-12-14 11:34:03.955 UTC [8863] LOG:  automatic analyze of table "ib.public.pi1"
+	I/O timings: read: 0.000 ms, write: 0.052 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.118 MB/s
+	buffer usage: 1109 hits, 0 misses, 1 dirtied
+	system usage: CPU: user: 0.05 s, system: 0.00 s, elapsed: 0.06 s
+2026-12-14 11:34:03.974 UTC [8863] LOG:  automatic vacuum of table "ib.public.pi2": index scans: 1
+	pages: 0 removed, 687 remain, 394 scanned (57.35% of total)
+	tuples: 12796 removed, 50096 remain, 0 are dead but not yet removable
+	removable cutoff: 5978, which was 0 XIDs old when operation ended
+	frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+	index scan needed: 196 pages from table (28.53% of total) had 20000 dead item identifiers removed
+	index "pi2_pkey": pages: 194 in total, 54 newly deleted, 54 currently deleted, 0 reusable
+	index "pi2_marketsegment": pages: 387 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi2_registersegment": pages: 387 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi2_pdc": pages: 498 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+	buffer usage: 2827 hits, 0 misses, 0 dirtied
+	WAL usage: 2216 records, 0 full page images, 344736 bytes
+	system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.01 s
+2026-12-14 11:34:04.036 UTC [8863] LOG:  automatic analyze of table "ib.public.pi2"
+	I/O timings: read: 0.000 ms, write: 0.034 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.124 MB/s
+	buffer usage: 809 hits, 0 misses, 1 dirtied
+	system usage: CPU: user: 0.06 s, system: 0.00 s, elapsed: 0.06 s
+2026-12-14 11:34:04.056 UTC [8863] LOG:  automatic vacuum of table "ib.public.pi3": index scans: 1
+	pages: 0 removed, 687 remain, 394 scanned (57.35% of total)
+	tuples: 12786 removed, 50091 remain, 0 are dead but not yet removable
+	removable cutoff: 5979, which was 0 XIDs old when operation ended
+	frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+	index scan needed: 196 pages from table (28.53% of total) had 20000 dead item identifiers removed
+	index "pi3_pkey": pages: 194 in total, 54 newly deleted, 54 currently deleted, 0 reusable
+	index "pi3_marketsegment": pages: 386 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi3_registersegment": pages: 387 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi3_pdc": pages: 498 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+	buffer usage: 2826 hits, 0 misses, 0 dirtied
+	WAL usage: 2214 records, 0 full page images, 344595 bytes
+	system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.01 s
+2026-12-14 11:34:04.122 UTC [8863] LOG:  automatic analyze of table "ib.public.pi3"
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+	buffer usage: 815 hits, 0 misses, 0 dirtied
+	system usage: CPU: user: 0.06 s, system: 0.00 s, elapsed: 0.06 s
+2026-12-14 11:34:04.142 UTC [8863] LOG:  automatic vacuum of table "ib.public.pi4": index scans: 1
+	pages: 0 removed, 687 remain, 400 scanned (58.22% of total)
+	tuples: 12836 removed, 50084 remain, 0 are dead but not yet removable
+	removable cutoff: 5980, which was 0 XIDs old when operation ended
+	frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+	index scan needed: 196 pages from table (28.53% of total) had 20000 dead item identifiers removed
+	index "pi4_pkey": pages: 194 in total, 54 newly deleted, 54 currently deleted, 0 reusable
+	index "pi4_marketsegment": pages: 387 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi4_registersegment": pages: 387 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi4_pdc": pages: 498 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+	buffer usage: 2841 hits, 0 misses, 0 dirtied
+	WAL usage: 2213 records, 0 full page images, 344619 bytes
+	system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.01 s
+2026-12-14 11:34:04.209 UTC [8863] LOG:  automatic analyze of table "ib.public.pi4"
+	I/O timings: read: 0.000 ms, write: 0.030 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.117 MB/s
+	buffer usage: 819 hits, 0 misses, 1 dirtied
+	system usage: CPU: user: 0.06 s, system: 0.00 s, elapsed: 0.06 s
+2026-12-14 11:34:09.825 UTC [7041] LOG:  checkpoint starting: immediate force wait
+2026-12-14 11:34:09.944 UTC [7041] LOG:  checkpoint complete: wrote 9722 buffers (0.3%); 0 WAL file(s) added, 0 removed, 7 recycled; write=0.109 s, sync=0.007 s, total=0.119 s; sync files=370, longest=0.001 s, average=0.001 s; distance=113891 kB, estimate=113891 kB; lsn=0/9378C58, redo lsn=0/9378C20
+2026-12-14 11:35:43.904 UTC [12134] LOG:  automatic vacuum of table "ib.public.pi1": index scans: 1
+	pages: 0 removed, 687 remain, 62 scanned (9.02% of total)
+	tuples: 1282 removed, 48701 remain, 0 are dead but not yet removable
+	removable cutoff: 14433, which was 0 XIDs old when operation ended
+	frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+	index scan needed: 30 pages from table (4.37% of total) had 2950 dead item identifiers removed
+	index "pi1_pkey": pages: 208 in total, 8 newly deleted, 68 currently deleted, 60 reusable
+	index "pi1_marketsegment": pages: 387 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi1_registersegment": pages: 388 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi1_pdc": pages: 498 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 7.822 MB/s
+	buffer usage: 1862 hits, 0 misses, 12 dirtied
+	WAL usage: 1406 records, 12 full page images, 135509 bytes
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s
+2026-12-14 11:35:44.009 UTC [12134] LOG:  automatic analyze of table "ib.public.pi1"
+	I/O timings: read: 0.000 ms, write: 0.050 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.149 MB/s
+	buffer usage: 1077 hits, 0 misses, 2 dirtied
+	system usage: CPU: user: 0.10 s, system: 0.00 s, elapsed: 0.10 s
+2026-12-14 11:35:44.020 UTC [12134] LOG:  automatic vacuum of table "ib.public.pi2": index scans: 1
+	pages: 0 removed, 687 remain, 60 scanned (8.73% of total)
+	tuples: 1600 removed, 48748 remain, 0 are dead but not yet removable
+	removable cutoff: 14434, which was 0 XIDs old when operation ended
+	frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+	index scan needed: 29 pages from table (4.22% of total) had 2850 dead item identifiers removed
+	index "pi2_pkey": pages: 208 in total, 8 newly deleted, 69 currently deleted, 61 reusable
+	index "pi2_marketsegment": pages: 387 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi2_registersegment": pages: 387 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi2_pdc": pages: 498 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 9.569 MB/s
+	buffer usage: 1828 hits, 0 misses, 13 dirtied
+	WAL usage: 1403 records, 13 full page images, 141940 bytes
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s
+2026-12-14 11:35:44.119 UTC [12134] LOG:  automatic analyze of table "ib.public.pi2"
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+	buffer usage: 771 hits, 0 misses, 0 dirtied
+	system usage: CPU: user: 0.09 s, system: 0.00 s, elapsed: 0.09 s
+2026-12-14 11:35:44.130 UTC [12134] LOG:  automatic vacuum of table "ib.public.pi3": index scans: 1
+	pages: 0 removed, 687 remain, 58 scanned (8.44% of total)
+	tuples: 1630 removed, 48814 remain, 0 are dead but not yet removable
+	removable cutoff: 14435, which was 0 XIDs old when operation ended
+	frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+	index scan needed: 28 pages from table (4.08% of total) had 2750 dead item identifiers removed
+	index "pi3_pkey": pages: 208 in total, 7 newly deleted, 68 currently deleted, 61 reusable
+	index "pi3_marketsegment": pages: 386 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi3_registersegment": pages: 387 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi3_pdc": pages: 498 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 4.483 MB/s
+	buffer usage: 1817 hits, 0 misses, 6 dirtied
+	WAL usage: 1394 records, 6 full page images, 124847 bytes
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s
+2026-12-14 11:35:44.230 UTC [12134] LOG:  automatic analyze of table "ib.public.pi3"
+	I/O timings: read: 0.000 ms, write: 0.039 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.078 MB/s
+	buffer usage: 785 hits, 0 misses, 1 dirtied
+	system usage: CPU: user: 0.09 s, system: 0.00 s, elapsed: 0.09 s
+2026-12-14 11:35:44.240 UTC [12134] LOG:  automatic vacuum of table "ib.public.pi4": index scans: 1
+	pages: 0 removed, 687 remain, 55 scanned (8.01% of total)
+	tuples: 1340 removed, 48814 remain, 0 are dead but not yet removable
+	removable cutoff: 14436, which was 0 XIDs old when operation ended
+	frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+	index scan needed: 27 pages from table (3.93% of total) had 2650 dead item identifiers removed
+	index "pi4_pkey": pages: 208 in total, 7 newly deleted, 68 currently deleted, 61 reusable
+	index "pi4_marketsegment": pages: 387 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi4_registersegment": pages: 387 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	index "pi4_pdc": pages: 498 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 10.011 MB/s
+	buffer usage: 1813 hits, 0 misses, 13 dirtied
+	WAL usage: 1389 records, 13 full page images, 136406 bytes
+	system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.01 s
+2026-12-14 11:35:44.340 UTC [12134] LOG:  automatic analyze of table "ib.public.pi4"
+	I/O timings: read: 0.000 ms, write: 0.000 ms
+	avg read rate: 0.000 MB/s, avg write rate: 0.000 MB/s
+	buffer usage: 788 hits, 0 misses, 0 dirtied
+	system usage: CPU: user: 0.09 s, system: 0.00 s, elapsed: 0.09 s

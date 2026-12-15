@@ -1,0 +1,4 @@
+Mon Dec 14 11:33:48 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+19	root	localhost:45018	NULL	Query	0	starting	show processlist	0.000
+20	bench	localhost	NULL	Sleep	0		NULL	0.000

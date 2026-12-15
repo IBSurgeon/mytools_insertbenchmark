@@ -1,0 +1,77 @@
+4 processes, 5000 rows-per-process, 7 seconds, 2857.1 rows-per-second, 714.2 rows-per-second-per-user, 0 queries, 0 queries-per-second, yes deletes
+
+iostat, vmstat normalized by insert rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/i	rKB/i	w/i	wKB/i	ips
+1	8.0	0.1	34693.6	271.0	0.003	0.028	12.143	97.144	2857.1
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+2	67886	15.0	23.760	0.005250
+
+iostat, vmstat normalized by query rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/q	rKB/q	w/q	wKB/q	qps
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+
+average values from iostat for vda
+r/s	rkB/s	rrqm/s	%rrqm	r_await	rareq-s	w/s	wkB/s	wrqm/s	%wrqm	w_await	wareq-s	d/s	dkB/s	drqm/s	%drqm	d_await	dareq-s	f/s	f_await	aqu-sz	%util	
+
+
+dbGB	0.047
+dbdirGB	0.047	/data/m/fb
+
+bench       4375 26.6  2.0 25703636 669980 ?     Sl   11:33   0:14 /opt/fb50/bin/firebird
+
+Max insert
+0.023
+0.021
+0.005
+Max delete
+0.025
+0.024
+0.005
+Max query
+
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0       981        13         6         0         0         0         0         0    0.022704
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0       984         9         7         0         0         0         0         0    0.021258
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0       994         6         0         0         0         0         0         0    0.005225
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0       998         2         0         0         0         0         0         0    0.004709
+
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0       102       897         1         0         0         0         0         0         0    0.005169
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         2       987         4         7         0         0         0         0         0    0.024953
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         1       987         5         7         0         0         0         0         0    0.024345
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0       110       888         2         0         0         0         0         0         0    0.005077
+
+
+insert, delete and query rate at nth percentile
+50th, 0 / 3 = NA insert, NA delete, NA query
+75th, 0 / 3 = NA insert, NA delete, NA query
+90th, 0 / 3 = NA insert, NA delete, NA query
+95th, 0 / 3 = NA insert, NA delete, NA query
+99th, 0 / 3 = NA insert, NA delete, NA query
+50th, 0 / 4 = NA insert, NA delete, NA query
+75th, 0 / 4 = NA insert, NA delete, NA query
+90th, 0 / 4 = NA insert, NA delete, NA query
+95th, 0 / 4 = NA insert, NA delete, NA query
+99th, 0 / 4 = NA insert, NA delete, NA query
+50th, 0 / 3 = NA insert, NA delete, NA query
+75th, 0 / 3 = NA insert, NA delete, NA query
+90th, 0 / 3 = NA insert, NA delete, NA query
+95th, 0 / 3 = NA insert, NA delete, NA query
+99th, 0 / 3 = NA insert, NA delete, NA query
+50th, 0 / 3 = NA insert, NA delete, NA query
+75th, 0 / 3 = NA insert, NA delete, NA query
+90th, 0 / 3 = NA insert, NA delete, NA query
+95th, 0 / 3 = NA insert, NA delete, NA query
+99th, 0 / 3 = NA insert, NA delete, NA query
+
+CPU seconds
+client: 0.85 user, 0.33 system, 1.2 total
+dbms: 0.0

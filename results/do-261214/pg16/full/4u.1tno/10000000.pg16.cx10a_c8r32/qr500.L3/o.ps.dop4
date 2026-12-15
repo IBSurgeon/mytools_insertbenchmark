@@ -1,0 +1,442 @@
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 195996 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.2  0.0 24737788 22884 ?      Ss   14:22   0:17 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9300 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8440 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196004 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.2  0.0 24737788 22884 ?      Ss   14:22   0:18 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8440 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.8  0.2 24739952 73632 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.4  1.6 24739996 547068 ?     Ss   14:46   0:16 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.1 24739808 56372 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.5  1.8 24740044 599236 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.2 24739808 66748 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 56.3  1.9 24739996 634988 ?     Ss   14:46   0:16 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.7  0.2 24739952 90744 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.6  1.9 24740044 651988 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.2 24739952 89528 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.6  2.2 24740044 740164 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.2 24739808 66344 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.1 24739996 707020 ?     Rs   14:46   0:15 postgres: root ib 127.0.0.1(54108) idle
+bench      25733 55.6  2.1 24739924 712240 ?     Rs   14:46   0:14 postgres: root ib 127.0.0.1(54124) EXECUTE
+bench      25734  1.6  2.2 24740044 745756 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.2 24739952 88036 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.1 24739808 64488 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196012 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.2  0.0 24737788 22884 ?      Ss   14:22   0:18 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8440 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.2 24739952 85660 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.1  1.6 24739996 552236 ?     Ss   14:46   0:33 postgres: root ib 127.0.0.1(46266) EXECUTE
+bench      25692  0.0  0.1 24739808 56372 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.5  2.1 24740044 696804 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.2 24739808 66748 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 56.4  1.9 24739996 645220 ?     Rs   14:46   0:33 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.7  0.3 24739952 109260 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.5  2.3 24740044 760700 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.3 24739952 107892 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.5  2.6 24740044 856336 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.2 24739808 66344 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.6  2.1 24739996 719360 ?     Ss   14:46   0:32 postgres: root ib 127.0.0.1(54108) EXECUTE
+bench      25733 55.5  2.2 24739924 725276 ?     Rs   14:46   0:31 postgres: root ib 127.0.0.1(54124) EXECUTE
+bench      25734  1.5  2.6 24740044 862652 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.3 24739952 108420 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.1 24739808 64488 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196020 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.1  0.0 24737788 22884 ?      Ss   14:22   0:18 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8440 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.2 24739952 94948 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.2  1.6 24739996 557544 ?     Rs   14:46   0:49 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.1 24739808 56372 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.5  2.2 24740044 735220 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.2 24739808 66748 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.9  1.9 24739996 656144 ?     Rs   14:46   0:49 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.6  0.3 24739952 123544 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.5  2.4 24740044 803036 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.6  0.3 24739952 121980 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.5  2.7 24740044 899492 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.2 24739808 66344 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.6  2.2 24739996 732980 ?     Ss   14:46   0:48 postgres: root ib 127.0.0.1(54108) idle
+bench      25733 56.0  2.2 24739924 738184 ?     Rs   14:46   0:48 postgres: root ib 127.0.0.1(54124) EXECUTE
+bench      25734  1.5  2.7 24740044 896048 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.3 24739952 123004 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.1 24739808 64488 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196028 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.1  0.0 24737788 22884 ?      Ss   14:22   0:18 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.6  0.3 24739952 101928 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.4  1.7 24739996 563064 ?     Ss   14:46   1:06 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.2 24739808 67584 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.2 24740044 751092 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.2 24739808 78844 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.9  2.0 24739996 669664 ?     Rs   14:46   1:06 postgres: root ib 127.0.0.1(54028) EXECUTE
+bench      25706  0.6  0.4 24739952 136444 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.5  2.5 24740044 825116 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.6  0.4 24739952 134812 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.5  2.7 24740044 919056 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.2 24739808 78388 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.4  2.2 24739996 747060 ?     Rs   14:46   1:05 postgres: root ib 127.0.0.1(54108) idle
+bench      25733 55.9  2.2 24739924 750644 ?     Ss   14:46   1:05 postgres: root ib 127.0.0.1(54124) idle
+bench      25734  1.4  2.7 24740044 913288 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.6  0.4 24739952 134384 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.2 24739808 76532 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196040 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.1  0.0 24737788 22884 ?      Ss   14:22   0:18 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.3 24739952 108108 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.6  1.7 24739996 571812 ?     Rs   14:46   1:23 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.2 24739808 67584 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.3 24740044 759256 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.2 24739808 78844 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.9  2.0 24739996 684644 ?     Rs   14:46   1:23 postgres: root ib 127.0.0.1(54028) EXECUTE
+bench      25706  0.6  0.4 24739952 148040 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.5 24740044 837240 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.4 24739952 147188 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  2.8 24740044 931768 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.2 24739808 78388 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.3 24739996 762912 ?     Ss   14:46   1:22 postgres: root ib 127.0.0.1(54108) idle
+bench      25733 56.0  2.3 24739924 764252 ?     Ss   14:46   1:22 postgres: root ib 127.0.0.1(54124) idle
+bench      25734  1.4  2.8 24740044 923668 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.4 24739952 145156 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.2 24739808 76532 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196052 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.1  0.0 24737788 22884 ?      Ss   14:22   0:18 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.3 24739952 114480 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.7  1.7 24739996 578460 ?     Rs   14:46   1:40 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.2 24739808 67584 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.3 24740044 765184 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.2 24739808 78844 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.9  2.1 24739996 699520 ?     Ss   14:46   1:40 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.7  0.4 24739952 159200 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.5 24740044 847904 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.4 24739952 158040 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  2.8 24740044 940552 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.2 24739808 78388 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.4  2.3 24739996 776904 ?     Ss   14:46   1:38 postgres: root ib 127.0.0.1(54108) idle
+bench      25733 56.0  2.3 24739924 776960 ?     Ss   14:46   1:39 postgres: root ib 127.0.0.1(54124) idle
+bench      25734  1.4  2.8 24740044 929616 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.4 24739952 153832 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.2 24739808 76532 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196060 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.1  0.0 24737788 22884 ?      Rs   14:22   0:18 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.3 24740048 121928 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.8  1.7 24739996 585772 ?     Ss   14:46   1:57 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.2 24739808 79168 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.3 24740044 769432 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.2 24739808 91772 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.9  2.1 24739996 715952 ?     Rs   14:46   1:56 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.7  0.5 24740048 170656 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.6 24740044 856944 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.5 24740048 170092 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  2.8 24740044 948912 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.2 24739808 90996 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.4  2.4 24739996 790608 ?     Ss   14:46   1:55 postgres: root ib 127.0.0.1(54108) EXECUTE
+bench      25733 55.9  2.3 24739924 788664 ?     Rs   14:46   1:55 postgres: root ib 127.0.0.1(54124) EXECUTE
+bench      25734  1.4  2.8 24740044 935096 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.4 24740048 162648 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.2 24739808 89460 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196068 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.1  0.0 24737788 22884 ?      Ss   14:22   0:18 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.3 24740048 128068 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.9  1.8 24739996 592608 ?     Rs   14:46   2:14 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.2 24739808 79168 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.3 24740044 773452 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.2 24739808 91772 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 56.0  2.2 24739996 728584 ?     Ss   14:46   2:13 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.7  0.5 24740048 180184 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.6 24740044 864008 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.5 24740048 180928 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  2.9 24740044 956776 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.2 24739808 90996 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.4 24739996 804368 ?     Ss   14:46   2:12 postgres: root ib 127.0.0.1(54108) idle
+bench      25733 55.8  2.4 24739924 801544 ?     Rs   14:46   2:12 postgres: root ib 127.0.0.1(54124) idle
+bench      25734  1.4  2.8 24740044 941132 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.5 24740048 172012 ?     Ss   14:46   0:01 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.2 24739808 89460 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196076 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.0  0.0 24737788 22884 ?      Ss   14:22   0:18 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.4 24740048 134780 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.8  1.8 24739996 600484 ?     Ss   14:46   2:30 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.2 24739808 79168 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.3 24740044 777720 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.2 24739808 91772 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 56.0  2.2 24739996 740168 ?     Rs   14:46   2:30 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.7  0.5 24740048 189648 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.6 24740044 870800 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.5 24740048 190484 ?     Rs   14:46   0:02 postgres: root ib 127.0.0.1(54080) DELETE
+bench      25720  1.4  2.9 24740044 963196 ?     Rs   14:46   0:03 postgres: root ib 127.0.0.1(54082) INSERT
+bench      25721  0.0  0.2 24739808 90996 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.4 24739996 817516 ?     Ss   14:46   2:28 postgres: root ib 127.0.0.1(54108) idle
+bench      25733 55.9  2.4 24739924 814208 ?     Ss   14:46   2:29 postgres: root ib 127.0.0.1(54124) idle
+bench      25734  1.4  2.8 24740044 946624 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.5 24740048 181584 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.2 24739808 89460 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196084 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.0  0.0 24737788 22884 ?      Rs   14:22   0:18 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.4 24740048 140928 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.7  1.8 24739996 607264 ?     Rs   14:46   2:47 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.2 24739808 79168 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.3 24740044 785596 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.2 24739808 91772 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 56.0  2.2 24739996 750488 ?     Ss   14:46   2:47 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.7  0.6 24740048 199120 ?     Rs   14:46   0:02 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.6 24740044 882528 ?     Rs   14:46   0:04 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.6 24740048 199560 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  2.9 24740044 973312 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.2 24739808 90996 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.5 24739996 828708 ?     Ss   14:46   2:45 postgres: root ib 127.0.0.1(54108) idle
+bench      25733 55.8  2.5 24739924 824856 ?     Ss   14:46   2:45 postgres: root ib 127.0.0.1(54124) idle
+bench      25734  1.4  2.9 24740044 954896 ?     Rs   14:46   0:04 postgres: root ib 127.0.0.1(54126) INSERT
+bench      25735  0.7  0.5 24740048 190724 ?     Rs   14:46   0:02 postgres: root ib 127.0.0.1(54154) DELETE
+bench      25736  0.0  0.2 24739808 89460 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196092 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.0  0.0 24737788 22884 ?      Ss   14:22   0:18 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.4 24740048 146240 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.7  1.8 24739996 616248 ?     Rs   14:46   3:03 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.2 24739808 83408 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.4 24740044 790536 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.2 24739808 95116 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.9  2.3 24739996 760688 ?     Rs   14:46   3:03 postgres: root ib 127.0.0.1(54028) EXECUTE
+bench      25706  0.7  0.6 24740048 208756 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.7 24740044 893780 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.6 24740048 209912 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  2.9 24740044 981772 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.2 24739808 94084 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.5 24739996 841304 ?     Rs   14:46   3:02 postgres: root ib 127.0.0.1(54108) EXECUTE
+bench      25733 55.7  2.5 24739924 836704 ?     Rs   14:46   3:02 postgres: root ib 127.0.0.1(54124) idle
+bench      25734  1.4  2.9 24740044 964420 ?     Rs   14:46   0:04 postgres: root ib 127.0.0.1(54126) INSERT
+bench      25735  0.7  0.6 24740048 200520 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.2 24739808 92804 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196100 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.0  0.0 24737788 22884 ?      Ss   14:22   0:18 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.4 24740048 152500 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.6  1.8 24739996 623692 ?     Rs   14:46   3:20 postgres: root ib 127.0.0.1(46266) EXECUTE
+bench      25692  0.0  0.2 24739808 83408 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.4 24740044 794548 ?     Ss   14:46   0:05 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.2 24739808 95116 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.8  2.3 24739996 770584 ?     Rs   14:46   3:20 postgres: root ib 127.0.0.1(54028) EXECUTE
+bench      25706  0.7  0.6 24740048 216016 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.7 24740044 901684 ?     Ss   14:46   0:05 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.6 24740048 219968 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  3.0 24740044 989168 ?     Ss   14:46   0:05 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.2 24739808 94084 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.5 24739996 851688 ?     Rs   14:46   3:18 postgres: root ib 127.0.0.1(54108) idle
+bench      25733 55.7  2.5 24739924 847440 ?     Rs   14:46   3:18 postgres: root ib 127.0.0.1(54124) idle
+bench      25734  1.4  2.9 24740044 972644 ?     Ss   14:46   0:05 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.6 24740048 210216 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.2 24739808 92804 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196108 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.0  0.0 24737788 22884 ?      Ss   14:22   0:19 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.4 24740048 159032 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.7  1.9 24739996 630408 ?     Rs   14:46   3:37 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.2 24739808 83408 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.4 24740044 797692 ?     Ss   14:46   0:05 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.2 24739808 95116 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.8  2.3 24739996 782756 ?     Ss   14:46   3:37 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.7  0.6 24740048 222384 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.7 24740044 909280 ?     Ss   14:46   0:05 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.7 24740048 230376 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  3.0 24740044 995788 ?     Ss   14:46   0:05 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.2 24739808 94084 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.6 24739996 862216 ?     Ss   14:46   3:35 postgres: root ib 127.0.0.1(54108) idle
+bench      25733 55.7  2.6 24739924 857856 ?     Ss   14:46   3:35 postgres: root ib 127.0.0.1(54124) idle
+bench      25734  1.4  2.9 24740044 979852 ?     Ss   14:46   0:05 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.6 24740048 220256 ?     Ss   14:46   0:02 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.2 24739808 92804 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196116 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.0  0.0 24737788 22884 ?      Ss   14:22   0:19 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.5 24740048 165348 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.7  1.9 24739996 637280 ?     Rs   14:46   3:54 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.2 24739808 95056 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.4 24740044 800248 ?     Ss   14:46   0:05 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.3 24739808 107276 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.8  2.4 24739996 791456 ?     Rs   14:46   3:53 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.7  0.6 24740048 228524 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.7 24740044 914888 ?     Ss   14:46   0:05 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.7 24740048 240860 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  3.0 24740044 1002068 ?    Ss   14:46   0:06 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.3 24739808 105988 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.6 24739996 872760 ?     Ss   14:46   3:52 postgres: root ib 127.0.0.1(54108) idle
+bench      25733 55.6  2.6 24739924 867608 ?     Rs   14:46   3:52 postgres: root ib 127.0.0.1(54124) idle
+bench      25734  1.4  2.9 24740044 985268 ?     Ss   14:46   0:06 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.6 24740048 229740 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.3 24739808 104772 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196124 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.0  0.0 24737788 22884 ?      Ss   14:22   0:19 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.5 24740048 171808 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.7  1.9 24739996 645860 ?     Rs   14:46   4:10 postgres: root ib 127.0.0.1(46266) EXECUTE
+bench      25692  0.0  0.2 24739808 95056 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.4 24740044 803016 ?     Ss   14:46   0:06 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.3 24739808 107276 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.8  2.4 24739996 799408 ?     Rs   14:46   4:10 postgres: root ib 127.0.0.1(54028) EXECUTE
+bench      25706  0.7  0.7 24740048 234164 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.8 24740044 920600 ?     Ss   14:46   0:06 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.7 24740048 250704 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  3.0 24740044 1007636 ?    Ss   14:46   0:06 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.3 24739808 105988 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.6 24739996 883844 ?     Ss   14:46   4:08 postgres: root ib 127.0.0.1(54108) idle
+bench      25733 55.7  2.6 24739924 878000 ?     Ss   14:46   4:09 postgres: root ib 127.0.0.1(54124) idle
+bench      25734  1.4  3.0 24740044 989876 ?     Ss   14:46   0:06 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.7 24740048 239564 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.3 24739808 104772 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196132 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  1.0  0.0 24737788 22884 ?      Ss   14:22   0:19 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.5 24740048 177904 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.7  1.9 24739996 657244 ?     Ss   14:46   4:27 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.2 24739808 95056 ?      Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.4 24740044 807392 ?     Ss   14:46   0:06 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.3 24739808 107276 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.8  2.4 24739996 808448 ?     Rs   14:46   4:27 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.7  0.7 24740048 239904 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.8 24740044 925824 ?     Ss   14:46   0:06 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.7 24740048 261000 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  3.0 24740044 1014048 ?    Ss   14:46   0:06 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.3 24739808 105988 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.7 24739996 898944 ?     Rs   14:46   4:25 postgres: root ib 127.0.0.1(54108) EXECUTE
+bench      25733 55.7  2.7 24739924 889964 ?     Ss   14:46   4:26 postgres: root ib 127.0.0.1(54124) EXECUTE
+bench      25734  1.4  3.0 24740044 995060 ?     Ss   14:46   0:06 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.7 24740048 249548 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.3 24739808 104772 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738100 2916336 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196140 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  0.9  0.0 24737788 22884 ?      Ss   14:22   0:19 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9304 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.5 24740048 184196 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.7  2.0 24739996 666888 ?     Rs   14:46   4:44 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.3 24739808 107216 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.4 24740044 812196 ?     Ss   14:46   0:07 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.3 24739808 118668 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.8  2.4 24739996 815432 ?     Ss   14:46   4:44 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.7  0.7 24740048 245388 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.8 24740044 931860 ?     Ss   14:46   0:07 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.8 24740048 271512 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  3.1 24740044 1020740 ?    Ss   14:46   0:07 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.3 24739808 117444 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.7 24739996 912088 ?     Ss   14:46   4:42 postgres: root ib 127.0.0.1(54108) idle
+bench      25733 55.7  2.7 24739924 903748 ?     Rs   14:46   4:42 postgres: root ib 127.0.0.1(54124) EXECUTE
+bench      25734  1.4  3.0 24740044 1000436 ?    Ss   14:46   0:07 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.7 24740048 259996 ?     Ss   14:46   0:03 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.3 24739808 116740 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738384 2916804 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196148 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  0.9  0.0 24737788 22884 ?      Ss   14:22   0:19 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9308 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.5 24740048 191496 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.7  2.0 24739996 676464 ?     Rs   14:46   5:01 postgres: root ib 127.0.0.1(46266) EXECUTE
+bench      25692  0.0  0.3 24739808 107216 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.4 24740044 819320 ?     Ss   14:46   0:07 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.3 24739808 118668 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.8  2.5 24739996 822232 ?     Ss   14:46   5:01 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.7  0.7 24740048 251192 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.8 24740044 940248 ?     Ss   14:46   0:07 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.8 24740048 281256 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  3.1 24740044 1027424 ?    Ss   14:46   0:07 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.3 24739808 117444 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.8 24739996 924492 ?     Rs   14:46   4:58 postgres: root ib 127.0.0.1(54108) EXECUTE
+bench      25733 55.7  2.7 24739924 914024 ?     Rs   14:46   4:59 postgres: root ib 127.0.0.1(54124) idle
+bench      25734  1.4  3.0 24740044 1006648 ?    Ss   14:46   0:07 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.8 24740048 270100 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.3 24739808 116740 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738384 2916804 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196156 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  0.9  0.0 24737788 22884 ?      Ss   14:22   0:19 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9308 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25690  0.7  0.6 24740048 197648 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(46268) idle
+bench      25691 55.7  2.0 24739996 684636 ?     Ss   14:46   5:17 postgres: root ib 127.0.0.1(46266) idle
+bench      25692  0.0  0.3 24739808 107216 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(46272) idle
+bench      25693  1.4  2.5 24740044 827724 ?     Ss   14:46   0:08 postgres: root ib 127.0.0.1(46274) idle
+bench      25704  0.0  0.3 24739808 118668 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.8  2.5 24739996 829924 ?     Ss   14:46   5:17 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.7  0.7 24740048 257276 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.8 24740044 946772 ?     Ss   14:46   0:08 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.8 24740048 290152 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  3.1 24740044 1038280 ?    Ss   14:46   0:08 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.3 24739808 117444 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.8 24739996 934312 ?     Rs   14:46   5:15 postgres: root ib 127.0.0.1(54108) EXECUTE
+bench      25733 55.7  2.8 24739924 924696 ?     Ss   14:46   5:16 postgres: root ib 127.0.0.1(54124) idle
+bench      25734  1.4  3.0 24740044 1018068 ?    Ss   14:46   0:08 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.8 24740048 280428 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.3 24739808 116740 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle
+bench      14579  0.0  1.5 24737656 497472 ?     Ss   14:22   0:01 /usr/lib/postgresql/16/bin/postgres -D /data/m/pg
+bench      14580  0.1  8.8 24738384 2916804 ?    Ss   14:22   0:02 postgres: checkpointer 
+bench      14581  0.0  0.5 24737788 196168 ?     Ss   14:22   0:00 postgres: background writer 
+bench      14583  0.9  0.0 24737788 22884 ?      Ss   14:22   0:19 postgres: walwriter 
+bench      14584  0.0  0.0 24739260 9308 ?       Ss   14:22   0:00 postgres: autovacuum launcher 
+bench      14585  0.0  0.0 24739244 8444 ?       Ss   14:22   0:00 postgres: logical replication launcher 
+bench      25704  0.0  0.3 24739808 118668 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54018) idle
+bench      25705 55.7  2.5 24739996 834452 ?     Ss   14:46   5:34 postgres: root ib 127.0.0.1(54028) idle
+bench      25706  0.7  0.8 24740048 263200 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(54044) idle
+bench      25707  1.4  2.8 24740044 952724 ?     Ss   14:46   0:08 postgres: root ib 127.0.0.1(54046) idle
+bench      25719  0.7  0.9 24740048 298280 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(54080) idle
+bench      25720  1.4  3.1 24740044 1045896 ?    Ss   14:46   0:08 postgres: root ib 127.0.0.1(54082) idle
+bench      25721  0.0  0.3 24739808 117444 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54078) idle
+bench      25722 55.5  2.8 24739996 942748 ?     Rs   14:46   5:32 postgres: root ib 127.0.0.1(54108) idle
+bench      25733 55.7  2.8 24739924 936972 ?     Rs   14:46   5:32 postgres: root ib 127.0.0.1(54124) idle
+bench      25734  1.4  3.1 24740044 1026176 ?    Ss   14:46   0:08 postgres: root ib 127.0.0.1(54126) idle
+bench      25735  0.7  0.8 24740048 289984 ?     Ss   14:46   0:04 postgres: root ib 127.0.0.1(54154) idle
+bench      25736  0.0  0.3 24739808 116740 ?     Ss   14:46   0:00 postgres: root ib 127.0.0.1(54152) idle

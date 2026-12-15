@@ -1,0 +1,2513 @@
+Mon Dec 14 15:17:53 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:17:53 0x75228e0c26c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 1 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3275 srv_idle
+srv_master_thread log flush and writes: 3286
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1742662
+Purge done for trx's n:o < 1742662 undo n:o < 0 state: running but idle
+History list length 0
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 381207 OS file writes, 14230 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 10045.95 writes/s, 382.62 fsyncs/s
+---
+LOG
+---
+Log sequence number 14328758640
+Log flushed up to   14328758640
+Pages flushed up to 11876762479
+Last checkpoint at  11876670001
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1362886
+Database pages     129722
+Old database pages 47865
+Modified db pages  67778
+Percent of dirty pages(LRU & free pages): 4.541
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 4772480, not young 215730
+0.00 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 192484, written 375541
+0.00 reads/s, 0.00 creates/s, 9990.01 writes/s
+No buffer pool page gets since the last printout
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 129722, unzip_LRU len: 0
+I/O sum[0]:cur[10000], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:18:23 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:18:24 0x7522998696c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 31 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3305 srv_idle
+srv_master_thread log flush and writes: 3316
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1751478
+Purge done for trx's n:o < 1751478 undo n:o < 0 state: running but idle
+History list length 0
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 381207 OS file writes, 14262 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 0.00 writes/s, 1.03 fsyncs/s
+---
+LOG
+---
+Log sequence number 14435931985
+Log flushed up to   14434011279
+Pages flushed up to 11876762479
+Last checkpoint at  11876762479
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1362282
+Database pages     130326
+Old database pages 48088
+Modified db pages  77738
+Percent of dirty pages(LRU & free pages): 5.208
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 5060135, not young 215730
+9278.89 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 193088, written 375541
+0.00 reads/s, 19.48 creates/s, 0.00 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 14 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 130326, unzip_LRU len: 0
+I/O sum[10000]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:18:54 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:18:54 0x7522998696c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3335 srv_idle
+srv_master_thread log flush and writes: 3346
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1761086
+Purge done for trx's n:o < 1761086 undo n:o < 0 state: running but idle
+History list length 0
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), ACTIVE 0 sec starting index read
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+MariaDB thread id 756, OS thread handle 128791480366784, query id 58420402 localhost root Sending data
+SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (3635172,4721343,4150855,4389928,5033599,3027463,3209749,4111485,3491092,3455225)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 381207 OS file writes, 14292 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 0.00 writes/s, 1.00 fsyncs/s
+---
+LOG
+---
+Log sequence number 14554717259
+Log flushed up to   14552967730
+Pages flushed up to 11876762479
+Last checkpoint at  11876762479
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1361776
+Database pages     130832
+Old database pages 48275
+Modified db pages  79139
+Percent of dirty pages(LRU & free pages): 5.302
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 5319072, not young 215730
+8630.95 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 193594, written 375541
+0.00 reads/s, 16.87 creates/s, 0.00 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 11 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 130832, unzip_LRU len: 0
+I/O sum[10000]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+1 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:19:24 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:19:24 0x75228484a6c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3365 srv_idle
+srv_master_thread log flush and writes: 3376
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1770686
+Purge done for trx's n:o < 1770686 undo n:o < 0 state: running but idle
+History list length 0
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 381207 OS file writes, 14322 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 0.00 writes/s, 1.00 fsyncs/s
+---
+LOG
+---
+Log sequence number 14672434454
+Log flushed up to   14670797399
+Pages flushed up to 11876762479
+Last checkpoint at  11876762479
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1361291
+Database pages     131317
+Old database pages 48454
+Modified db pages  80564
+Percent of dirty pages(LRU & free pages): 5.398
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 5570963, not young 215730
+8396.09 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 194079, written 375541
+0.00 reads/s, 16.17 creates/s, 0.00 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 11 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 131317, unzip_LRU len: 0
+I/O sum[0]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+1 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:19:54 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:19:54 0x75228484a6c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3395 srv_idle
+srv_master_thread log flush and writes: 3406
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1780286
+Purge done for trx's n:o < 1780286 undo n:o < 0 state: running but idle
+History list length 0
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 385009 OS file writes, 14469 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 126.73 writes/s, 4.90 fsyncs/s
+---
+LOG
+---
+Log sequence number 14792078987
+Log flushed up to   14790263843
+Pages flushed up to 11891809210
+Last checkpoint at  11891809210
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1361520
+Database pages     131088
+Old database pages 48369
+Modified db pages  80162
+Percent of dirty pages(LRU & free pages): 5.371
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 5822434, not young 215730
+8382.09 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 194554, written 379318
+0.00 reads/s, 15.83 creates/s, 125.90 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 11 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 131088, unzip_LRU len: 0
+I/O sum[0]:cur[3777], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+2 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:20:24 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:20:24 0x7522998696c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3425 srv_idle
+srv_master_thread log flush and writes: 3436
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1789886
+Purge done for trx's n:o < 1789886 undo n:o < 0 state: running but idle
+History list length 0
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), ACTIVE 0 sec starting index read
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+MariaDB thread id 771, OS thread handle 128791479752384, query id 60029434 localhost root Sending data
+SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (3819022,3477031,3103053,4983483,4876045,3887750,2881354,3645574,3929709,4718572)
+Trx read view will not see trx with id >= 1789886, sees < 1789886
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), ACTIVE 0 sec starting index read
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+MariaDB thread id 766, OS thread handle 128791273113280, query id 60029436 localhost root Sending data
+SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (4675164,3204065,5146172,4036285,3270036,3268725,3006611,4859542,5156851,4347186)
+Trx read view will not see trx with id >= 1789886, sees < 1789886
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), ACTIVE 0 sec starting index read
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+MariaDB thread id 756, OS thread handle 128791480366784, query id 60029435 localhost root Sending data
+SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (3017063,5032004,3302440,4677620,5042940,3672426,4161461,4256470,3487859,3794117)
+Trx read view will not see trx with id >= 1789886, sees < 1789886
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 388481 OS file writes, 14580 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 115.73 writes/s, 3.70 fsyncs/s
+---
+LOG
+---
+Log sequence number 14911577596
+Log flushed up to   14910051634
+Pages flushed up to 12118429872
+Last checkpoint at  12118429872
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1361875
+Database pages     130733
+Old database pages 48238
+Modified db pages  80405
+Percent of dirty pages(LRU & free pages): 5.387
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 6093877, not young 215730
+9047.80 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 195114, written 382778
+0.00 reads/s, 18.67 creates/s, 115.33 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 12 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 130733, unzip_LRU len: 0
+I/O sum[7237]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:20:54 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:20:54 0x7522998696c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3455 srv_idle
+srv_master_thread log flush and writes: 3466
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1799490
+Purge done for trx's n:o < 1799490 undo n:o < 0 state: running but idle
+History list length 0
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 392056 OS file writes, 14769 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 119.16 writes/s, 6.30 fsyncs/s
+---
+LOG
+---
+Log sequence number 15030427219
+Log flushed up to   15028819931
+Pages flushed up to 12183799725
+Last checkpoint at  12183799725
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1361964
+Database pages     130644
+Old database pages 48206
+Modified db pages  79762
+Percent of dirty pages(LRU & free pages): 5.344
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 6365306, not young 215730
+9047.33 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 195703, written 386332
+0.00 reads/s, 19.63 creates/s, 118.46 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 12 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 130644, unzip_LRU len: 0
+I/O sum[7237]:cur[3554], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+1 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:21:24 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:21:24 0x75228484a6c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3485 srv_idle
+srv_master_thread log flush and writes: 3496
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1809094
+Purge done for trx's n:o < 1809031 undo n:o < 0 state: running
+History list length 160
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 407035 OS file writes, 15269 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 499.28 writes/s, 16.67 fsyncs/s
+---
+LOG
+---
+Log sequence number 15148045920
+Log flushed up to   15147783395
+Pages flushed up to 12391983020
+Last checkpoint at  12391983020
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1364276
+Database pages     128331
+Old database pages 47352
+Modified db pages  77253
+Percent of dirty pages(LRU & free pages): 5.176
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 6630253, not young 215730
+8831.27 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 196467, written 401221
+0.00 reads/s, 25.47 creates/s, 496.28 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 12 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 128331, unzip_LRU len: 0
+I/O sum[7495]:cur[10948], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+1 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:21:54 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:21:54 0x75228484a6c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3514 srv_idle
+srv_master_thread log flush and writes: 3525
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1818694
+Purge done for trx's n:o < 1818694 undo n:o < 0 state: running but idle
+History list length 0
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 407035 OS file writes, 15298 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 0.00 writes/s, 0.97 fsyncs/s
+---
+LOG
+---
+Log sequence number 15268581423
+Log flushed up to   15265957216
+Pages flushed up to 12391983020
+Last checkpoint at  12391983020
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1363431
+Database pages     129177
+Old database pages 47664
+Modified db pages  79853
+Percent of dirty pages(LRU & free pages): 5.350
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 6898974, not young 215730
+8957.07 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 197313, written 401221
+0.00 reads/s, 28.20 creates/s, 0.00 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 12 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 129177, unzip_LRU len: 0
+I/O sum[18443]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:22:24 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:22:24 0x7522998696c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3544 srv_idle
+srv_master_thread log flush and writes: 3555
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1828308
+Purge done for trx's n:o < 1828294 undo n:o < 0 state: running
+History list length 6
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION 1828307, ACTIVE 0 sec updating or deleting
+mysql tables in use 1, locked 1
+3 lock struct(s), heap size 1128, 190 row lock(s), undo log entries 39
+MariaDB thread id 759, OS thread handle 128791114159808, query id 62157129 localhost root Updating
+delete from pi1 where transactionid >= 2839001 order by transactionid asc limit 50
+---TRANSACTION 1828306, ACTIVE (PREPARED) 0 sec preparing
+mysql tables in use 1, locked 1
+1 lock struct(s), heap size 1128, 0 row lock(s), undo log entries 50
+MariaDB thread id 757, OS thread handle 128791465379520, query id 62157126 localhost root Commit
+insert into pi1 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 15:22:24',113,37889,8545,129.00,'aaaaaaaGGC'),
+('2026-12-14 15:22:24',952,61283,8131,307.00,'aaaaaaaaAshV'),
+('2026-12-14 15:22:24',431,57482,8101,293.00,'aaaaaaaaaa2Y8J9z'),
+('2026-12-14 15:22:24',935,93490,6503,472.00,'aaaaaaaaaaVBneh'),
+('2026-12-14 15:22:24',991,16051,2144,45.00,'aaaaaaaaaa9zQ76'),
+('2026-12-14 15:22:24',580,38251,7883,30.00,'aaaaaaas6u'),
+('2026-12-14 15:22:24',658,23060,4866,360.00,'aaaaaaaaaaaagGsY3d'),
+('2026-12-14 15:22:24',30,44248,3086,218.00,'aaaaaaaaaaaansXD3M'),
+('2026-12-14 15:22:24',933,49631,7607,306.00,'aaaaaaa0f6'),
+('2026-12-14 15:22:24',876,93253,9126,77.00,'aaaaaaaaaHZ8z'),
+('2026-12-14 15:22:24',995,81715,9112,230.00,'aaaaaaaaaz7sS'),
+('2026-12-14 15:22:24',757,94788,8809,157.00,'aaaaaaaaaaaaaXG0zA6h'),
+('2026-12-14 15:22:24',326,41168,5471,73.00,'aaaaaaaaaaaz5z9vr'),
+('2026-12-14 15:22:24',63,61630,4042,228.00,'aaaaaaaaaafBnAt'),
+('2026-12-14 15:22:24',163,2760,5425,199.00,'aaaaaaauSm/'),
+('2026-12-14 15:22:24',435,8102,735,52.00,'aaaaaaaaaaCc//Se'),
+('2026-12-14 15:22:24',185,17232,5704,176.00,'aaaaaaaaaaa4jbmec'),
+('2026-12-14 15:22:24',280,23586,9259,234.00,'aaaaaaaCHH'),
+('2026-12-14 15:22:24',462,5141,8063,403.00,'aaaaaaaaaaaaBHYc6sx'),
+('2026-12-14 15:22:24',943,86778,9373,403.00,'aaaaaaaaaaaaAildnP'),
+('2026-12-14 15:22:24',779,10987,5673,469.00,'aaaaaaaaaaaakg8q/D1'),
+('2026-12-14 15:22:24',646,54176,9816,228.00,'aaaaaaaaaasVo8fR'),
+('2026-12-14 15:22:24',101,34551,7621,394.00,'aaaaaaaaaaaas3PIPKu'),
+('2026-12-14 15:22:24',391,96059,7977,353.00,'aaaaaaaaaaaaaEZ0hEjY'),
+('2026-12-14 15:22:24',321,7506,6239,0.00,'aaaaaaaa5brZ'),
+('2026-12-14 15:22:24',323,59381,6557,139.00,'aaaaaaaaaaaaoFZ+DI'),
+('2026-12-14 15:22:24',19,95060,1056,494.00,'aaaaaaaGZyZ'),
+('2026-12-14 15:22:24',355,70161,6041,496.00,'aaaaaaaaaa1l0bBv'),
+('2026-12-14 15:22:24',687,46723,1549,91.00,'aaaaaaaaaasPYtF'),
+('2026-12-14 15:22:24',241,43697,5253,222.00,'aaaaaaa0wTw'),
+('2026-12-14 15:22:24',22,28179,598,380.00,'aaaaaaaaaaaagQZyAL'),
+('2026-12-14 15:22:24',579,76395,4132,333.00,'aaaaaaaaaQmOi'),
+('2026-12-14 15:22:24',407,68667,8030,39.00,'aaaaaaaaaaaanqHKkoA'),
+('2026-12-14 15:22:24',618,39573,6835,59.00,'aaaaaaaaahn7K'),
+('2026-12-14 15:22:24',125,6660,5724,70.00,'aaaaaaaaaapaWQfh'),
+('2026-12-14 15:22:24',602,61672,3408,166.00,'aaaaaaaaa7sLkt'),
+('2026-12-14 15:22:24',322,60804,9071,341.00,'aaaaaaaanSAz'),
+('2026-12-14 15:22:24',256,57051,8244,235.00,'aaaaaaaaaaig9hs'),
+('2026-12-14 15:22:24',85,94338,5062,326.00,'aaaaaaaaaa4Wfa6'),
+('2026-12-14 15:22:24',20,50741,1121,114.00,'aaaaaaaaaEngh'),
+('2026-12-14 15:22:24',152,36395,5015,294.00,'aaaaaaaaaaaaa5rS8WN8'),
+('2026-12-14 15:22:24',824,8508,1147,487.00,'aaaaaaaV5j'),
+('2026-12-14 15:22:24',406,7459,5991,88.00,'aaaaaaaaaaoZj9+'),
+('2026-12-14 15:22:24',781,66873,6138,276.00,'aaaaaaaaaWh6UJ'),
+('2026-12-14 15:22:24',513,40554,9876,412.00,'aaaaaaaaaNIypo
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 410453 OS file writes, 15433 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 113.93 writes/s, 4.50 fsyncs/s
+---
+LOG
+---
+Log sequence number 15388694966
+Log flushed up to   15386873571
+Pages flushed up to 12632979112
+Last checkpoint at  12632979112
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1363822
+Database pages     128786
+Old database pages 47520
+Modified db pages  78715
+Percent of dirty pages(LRU & free pages): 5.274
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 7184340, not young 215730
+9511.88 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 198214, written 404631
+0.00 reads/s, 30.03 creates/s, 113.66 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 13 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 128786, unzip_LRU len: 0
+I/O sum[14358]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:22:54 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:22:54 0x7522998696c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3574 srv_idle
+srv_master_thread log flush and writes: 3585
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1837955
+Purge done for trx's n:o < 1837894 undo n:o < 0 state: running
+History list length 29
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION 1837950, ACTIVE 0 sec updating or deleting
+mysql tables in use 1, locked 1
+2 lock struct(s), heap size 1128, 80 row lock(s), undo log entries 30
+MariaDB thread id 768, OS thread handle 128791068272320, query id 62688359 localhost root Updating
+delete from pi3 where transactionid >= 2866901 order by transactionid asc limit 50
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION 1837954, ACTIVE 0 sec fetching rows
+mysql tables in use 1, locked 1
+4 lock struct(s), heap size 1128, 211 row lock(s), undo log entries 10
+MariaDB thread id 759, OS thread handle 128791114159808, query id 62688367 localhost root Updating
+delete from pi1 where transactionid >= 2869351 order by transactionid asc limit 50
+---TRANSACTION 1837951, ACTIVE 0 sec inserting
+mysql tables in use 1, locked 1
+1 lock struct(s), heap size 1128, 0 row lock(s), undo log entries 19
+MariaDB thread id 757, OS thread handle 128791465379520, query id 62688361 localhost root Update
+insert into pi1 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 15:22:54',543,24429,3549,236.00,'aaaaaaaaaaaaD5tImP1'),
+('2026-12-14 15:22:54',742,63352,7022,71.00,'aaaaaaaaaaaaU/TKlG'),
+('2026-12-14 15:22:54',995,8843,4734,274.00,'aaaaaaaaaamA7/Cw'),
+('2026-12-14 15:22:54',4,86619,6878,158.00,'aaaaaaas+l'),
+('2026-12-14 15:22:54',609,13053,1265,352.00,'aaaaaaaZNGu'),
+('2026-12-14 15:22:54',434,32604,6892,147.00,'aaaaaaaaaaaazpm9exQ'),
+('2026-12-14 15:22:54',818,21800,1234,411.00,'aaaaaaaaawqX9'),
+('2026-12-14 15:22:54',78,62142,2409,24.00,'aaaaaaaaaaaPinyZR'),
+('2026-12-14 15:22:54',530,5485,9380,0.00,'aaaaaaaaaaaaBhmEf1T'),
+('2026-12-14 15:22:54',675,84684,6280,193.00,'aaaaaaaaaaaaasAsGEEo'),
+('2026-12-14 15:22:54',254,57231,8585,190.00,'aaaaaaaaaa0MkPU'),
+('2026-12-14 15:22:54',510,24688,2396,170.00,'aaaaaaaaa/sp5'),
+('2026-12-14 15:22:54',728,23272,2415,369.00,'aaaaaaaaaaaazHr/wn'),
+('2026-12-14 15:22:54',741,77178,2807,393.00,'aaaaaaaaaaaaIRp0d0'),
+('2026-12-14 15:22:54',427,93728,438,166.00,'aaaaaaaaab+Ad'),
+('2026-12-14 15:22:54',608,44058,7786,148.00,'aaaaaaaaaaaeU8Gxl'),
+('2026-12-14 15:22:54',919,37925,6039,64.00,'aaaaaaaaaaaar7LUgK'),
+('2026-12-14 15:22:54',856,35463,8935,13.00,'aaaaaaaNjD4'),
+('2026-12-14 15:22:54',754,96085,1128,233.00,'aaaaaaaaa47My9'),
+('2026-12-14 15:22:54',856,73884,4338,389.00,'aaaaaaadP2'),
+('2026-12-14 15:22:54',925,6530,963,377.00,'aaaaaaaaaaaaaImOIdY8'),
+('2026-12-14 15:22:54',543,33203,7,372.00,'aaaaaaaaaaaaqjDurD'),
+('2026-12-14 15:22:54',528,87824,7133,217.00,'aaaaaaaaaanwkOeg'),
+('2026-12-14 15:22:54',20,4357,4087,161.00,'aaaaaaaaaaCVOFJ'),
+('2026-12-14 15:22:54',625,54587,3167,463.00,'aaaaaaaaaaNbUZx'),
+('2026-12-14 15:22:54',61,47356,9543,389.00,'aaaaaaaaaATnUW'),
+('2026-12-14 15:22:54',11,85587,8556,485.00,'aaaaaaaaam5bqK'),
+('2026-12-14 15:22:54',100,17028,1352,287.00,'aaaaaaaaaEdkD'),
+('2026-12-14 15:22:54',532,62335,6778,86.00,'aaaaaaadRe'),
+('2026-12-14 15:22:54',36,26269,5673,143.00,'aaaaaaaYavA'),
+('2026-12-14 15:22:54',75,51142,285,192.00,'aaaaaaaaaaaunUZaK'),
+('2026-12-14 15:22:54',638,46311,9213,336.00,'aaaaaaat4x'),
+('2026-12-14 15:22:54',363,56217,5252,190.00,'aaaaaaaaaao60Zs'),
+('2026-12-14 15:22:54',939,9586,8615,356.00,'aaaaaaaaaaB1eNe'),
+('2026-12-14 15:22:54',670,10289,9047,478.00,'aaaaaaaaaQLaa'),
+('2026-12-14 15:22:54',237,77222,9188,332.00,'aaaaaaah+cW'),
+('2026-12-14 15:22:54',292,28366,7381,152.00,'aaaaaaaaak2ZM'),
+('2026-12-14 15:22:54',255,79902,4094,206.00,'aaaaaaaaaaf/atZ'),
+('2026-12-14 15:22:54',433,15057,8004,295.00,'aaaaaaaaaaaaB5FMYjv'),
+('2026-12-14 15:22:54',428,86865,8770,411.00,'aaaaaaaaaEuVrR'),
+('2026-12-14 15:22:54',624,29311,6234,11.00,'aaaaaaaaaaAeYPgk'),
+('2026-12-14 15:22:54',672,35246,9672,348.00,'aaaaaaaVHSu'),
+('2026-12-14 15:22:54',645,38786,9004,189.00,'aaaaaaadYp'),
+('2026-12-14 15:22:54',276,82136,4766,157.00,'aaaaaaaaaaaaa7JG/tc8'),
+('2026-12-14 15:22:54',547,61289,7109,11.00,'aaaaaaaaV57i'),
+('
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 410453 OS file writes, 15463 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 0.00 writes/s, 1.00 fsyncs/s
+---
+LOG
+---
+Log sequence number 15507907257
+Log flushed up to   15505629325
+Pages flushed up to 12632979112
+Last checkpoint at  12632979112
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1363071
+Database pages     129537
+Old database pages 47797
+Modified db pages  80386
+Percent of dirty pages(LRU & free pages): 5.386
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 7483114, not young 215730
+9958.80 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 198965, written 404631
+0.00 reads/s, 25.03 creates/s, 0.00 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 13 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 129537, unzip_LRU len: 0
+I/O sum[3410]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:23:24 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:23:24 0x75228484a6c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3604 srv_idle
+srv_master_thread log flush and writes: 3615
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1847613
+Purge done for trx's n:o < 1847568 undo n:o < 29 state: running
+History list length 54
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION 1847609, ACTIVE 0 sec fetching rows
+mysql tables in use 1, locked 1
+4 lock struct(s), heap size 1128, 269 row lock(s), undo log entries 18
+MariaDB thread id 768, OS thread handle 128791068272320, query id 63226441 localhost root Updating
+delete from pi3 where transactionid >= 2897251 order by transactionid asc limit 50
+---TRANSACTION 1847611, ACTIVE 0 sec inserting
+mysql tables in use 1, locked 1
+1 lock struct(s), heap size 1128, 0 row lock(s), undo log entries 21
+MariaDB thread id 767, OS thread handle 128791480059584, query id 63226439 localhost root Update
+insert into pi3 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 15:23:24',709,7466,1821,157.00,'aaaaaaaaanbm7'),
+('2026-12-14 15:23:24',699,6337,9912,321.00,'aaaaaaaaaab3zNJ'),
+('2026-12-14 15:23:24',538,29465,1194,499.00,'aaaaaaaqJO'),
+('2026-12-14 15:23:24',63,44314,6654,273.00,'aaaaaaaaaaQg3e+4'),
+('2026-12-14 15:23:24',330,59408,3427,40.00,'aaaaaaaaaoI+q'),
+('2026-12-14 15:23:24',221,10111,3261,225.00,'aaaaaaaaaaaipmKoW'),
+('2026-12-14 15:23:24',13,77085,863,483.00,'aaaaaaaaaa85WyaX'),
+('2026-12-14 15:23:24',717,52142,665,159.00,'aaaaaaaaas/EI9'),
+('2026-12-14 15:23:24',118,40137,7691,275.00,'aaaaaaaaaaaaCzTZnn2'),
+('2026-12-14 15:23:24',662,57566,1288,492.00,'aaaaaaaaaaeglHUy'),
+('2026-12-14 15:23:24',224,47144,5044,7.00,'aaaaaaa8Vn9'),
+('2026-12-14 15:23:24',742,60627,6260,180.00,'aaaaaaaaaaaaafkTKn/J'),
+('2026-12-14 15:23:24',448,76481,978,438.00,'aaaaaaaH6T'),
+('2026-12-14 15:23:24',466,843,4568,145.00,'aaaaaaaaadvl38'),
+('2026-12-14 15:23:24',837,36423,3366,214.00,'aaaaaaaaalHugF'),
+('2026-12-14 15:23:24',677,80748,9112,373.00,'aaaaaaaaagA6W'),
+('2026-12-14 15:23:24',538,19411,3969,33.00,'aaaaaaaaaaaa0CTZc3'),
+('2026-12-14 15:23:24',763,82161,8052,324.00,'aaaaaaaaaaaaaCokowee'),
+('2026-12-14 15:23:24',899,96648,6608,189.00,'aaaaaaaaaaaaa5KTkgjX'),
+('2026-12-14 15:23:24',965,88020,4031,434.00,'aaaaaaaaaaaaGTCtA+'),
+('2026-12-14 15:23:24',98,42409,5546,293.00,'aaaaaaaLMYg'),
+('2026-12-14 15:23:24',508,46250,1704,287.00,'aaaaaaaa3Y06'),
+('2026-12-14 15:23:24',983,90545,3964,407.00,'aaaaaaaaaaaarxSG75G'),
+('2026-12-14 15:23:24',344,93856,5905,133.00,'aaaaaaaiEE4'),
+('2026-12-14 15:23:24',743,87614,4188,471.00,'aaaaaaaaaaaLzTo'),
+('2026-12-14 15:23:24',162,16596,5389,42.00,'aaaaaaaaeQAR'),
+('2026-12-14 15:23:24',674,99915,2103,0.00,'aaaaaaaaaaaaI6n072'),
+('2026-12-14 15:23:24',854,7317,4808,271.00,'aaaaaaaaaaarnGrqB'),
+('2026-12-14 15:23:24',703,59448,6683,22.00,'aaaaaaap2RF'),
+('2026-12-14 15:23:24',897,71658,5129,43.00,'aaaaaaaFqYL'),
+('2026-12-14 15:23:24',867,98876,6993,32.00,'aaaaaaaaaaaaalTYcuOh'),
+('2026-12-14 15:23:24',157,80188,8159,209.00,'aaaaaaaaaaaaaisbPlox'),
+('2026-12-14 15:23:24',335,86714,3753,330.00,'aaaaaaaA0J'),
+('2026-12-14 15:23:24',814,45233,284,287.00,'aaaaaaaaaa+qdUT'),
+('2026-12-14 15:23:24',253,15351,4697,61.00,'aaaaaaaaaa68uL/q'),
+('2026-12-14 15:23:24',622,10942,2462,77.00,'aaaaaaa72RI'),
+('2026-12-14 15:23:24',582,76357,2147,314.00,'aaaaaaaaaaaahBRve8c'),
+('2026-12-14 15:23:24',897,52116,3033,171.00,'aaaaaaaaaFlRDk'),
+('2026-12-14 15:23:24',796,21271,9530,379.00,'aaaaaaaqJ/1'),
+('2026-12-14 15:23:24',445,88680,8469,306.00,'aaaaaaaaaaaaPXctITX'),
+('2026-12-14 15:23:24',288,91073,2080,484.00,'aaaaaaaaaa33XF7E'),
+('2026-12-14 15:23:24',227,14360,8425,265.00,'aaaaaaaHY4r'),
+('2026-12-14 15:23:24',864,3766,3220,97.00,'aaaaaaamdz'),
+('2026-12-14 15:23:24',588,58990,6316,287.00,'aaaaaaaaaaChLvX9'),
+('2026-12-14 15:23:24',975,95681,9015,197.00,'aaaaaaaaaaaai9DA2Q
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION 1847612, ACTIVE 0 sec inserting
+mysql tables in use 1, locked 1
+1 lock struct(s), heap size 1128, 0 row lock(s), undo log entries 12
+MariaDB thread id 757, OS thread handle 128791465379520, query id 63226448 localhost root Update
+insert into pi1 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 15:23:24',161,42306,9915,388.00,'aaaaaaaaa+vP7'),
+('2026-12-14 15:23:24',674,67195,2234,45.00,'aaaaaaaaPlR5'),
+('2026-12-14 15:23:24',719,46015,4957,341.00,'aaaaaaatD0'),
+('2026-12-14 15:23:24',895,65209,552,418.00,'aaaaaaa93n9'),
+('2026-12-14 15:23:24',719,12539,4001,361.00,'aaaaaaaaaaaa0ccc9oj'),
+('2026-12-14 15:23:24',41,44434,6167,138.00,'aaaaaaaaaG3cXg'),
+('2026-12-14 15:23:24',872,56146,8711,139.00,'aaaaaaaaaaaelZNv0'),
+('2026-12-14 15:23:24',654,80103,4432,374.00,'aaaaaaaaaa1kwgH'),
+('2026-12-14 15:23:24',388,12122,175,287.00,'aaaaaaaajjvs'),
+('2026-12-14 15:23:24',808,67695,2114,304.00,'aaaaaaazmyc'),
+('2026-12-14 15:23:24',437,68542,6166,294.00,'aaaaaaaaaaaK/zbDb'),
+('2026-12-14 15:23:24',847,82287,1145,471.00,'aaaaaaaFkg'),
+('2026-12-14 15:23:24',261,44199,8378,310.00,'aaaaaaaaaS0j'),
+('2026-12-14 15:23:24',851,46767,8186,486.00,'aaaaaaaaa2SYth'),
+('2026-12-14 15:23:24',6,2680,9441,297.00,'aaaaaaaaaaaa+gQmlc'),
+('2026-12-14 15:23:24',621,16995,904,297.00,'aaaaaaahDN8'),
+('2026-12-14 15:23:24',581,66628,2286,268.00,'aaaaaaakgBx'),
+('2026-12-14 15:23:24',638,37286,7698,257.00,'aaaaaaaaaaaaat3+hAzS'),
+('2026-12-14 15:23:24',846,46391,1342,430.00,'aaaaaaaaafhmQ'),
+('2026-12-14 15:23:24',533,22512,5105,203.00,'aaaaaaafWrQ'),
+('2026-12-14 15:23:24',275,9792,732,338.00,'aaaaaaaaaaaaaZkOay1U'),
+('2026-12-14 15:23:24',236,84302,9142,224.00,'aaaaaaaaaaaaa1LKyPS5'),
+('2026-12-14 15:23:24',727,38157,8694,424.00,'aaaaaaa4H7y'),
+('2026-12-14 15:23:24',606,66771,6988,465.00,'aaaaaaaaaazRV8QG'),
+('2026-12-14 15:23:24',782,64915,2982,51.00,'aaaaaaaaakB90'),
+('2026-12-14 15:23:24',210,64762,9024,209.00,'aaaaaaaaaaEv2nk'),
+('2026-12-14 15:23:24',608,61555,9184,172.00,'aaaaaaaaN3md'),
+('2026-12-14 15:23:24',27,23204,5473,2.00,'aaaaaaaaaaEKFE1N'),
+('2026-12-14 15:23:24',163,21177,4538,494.00,'aaaaaaaaaa9VFrU'),
+('2026-12-14 15:23:24',689,62610,9681,287.00,'aaaaaaaaaaaaNBPATy'),
+('2026-12-14 15:23:24',667,59637,3684,65.00,'aaaaaaaaaaaYp9vDj'),
+('2026-12-14 15:23:24',235,79254,7829,170.00,'aaaaaaaaaarKx/ju'),
+('2026-12-14 15:23:24',352,23355,2691,8.00,'aaaaaaaaaaaibOrH+'),
+('2026-12-14 15:23:24',308,41604,3061,218.00,'aaaaaaaVaz'),
+('2026-12-14 15:23:24',70,17714,4428,403.00,'aaaaaaabqUX'),
+('2026-12-14 15:23:24',14,46514,6269,302.00,'aaaaaaaaaaaaaeYsKbxY'),
+('2026-12-14 15:23:24',145,74587,8273,301.00,'aaaaaaaaa1e7oS'),
+('2026-12-14 15:23:24',798,96470,8114,274.00,'aaaaaaaaaaaaaVqe7M4U'),
+('2026-12-14 15:23:24',4,44105,1357,143.00,'aaaaaaaaafeQFR'),
+('2026-12-14 15:23:24',609,45862,5862,213.00,'aaaaaaags6'),
+('2026-12-14 15:23:24',649,90968,4298,421.00,'aaaaaaaHnK'),
+('2026-12-14 15:23:24',856,88653,6851,70.00,'aaaaaaaaaaCJ9jw+'),
+('2026-12-14 15:23:24',314,51743,8868,376.00,'aaaaaaaae6iN'),
+('2026-12-14 15:23:24',104,48548,6881,232.00,'aaaaaaaaaD5ESq'),
+('2026-12-14 15:23:24',915,14197,9679,315.00,'aaaaaaaaaaaagIXg5TA'),
+('2026-12-14 15
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 413849 OS file writes, 15564 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 113.20 writes/s, 3.37 fsyncs/s
+---
+LOG
+---
+Log sequence number 15629623520
+Log flushed up to   15626992874
+Pages flushed up to 12904357707
+Last checkpoint at  12904357707
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1363512
+Database pages     129096
+Old database pages 47634
+Modified db pages  79025
+Percent of dirty pages(LRU & free pages): 5.294
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 7778315, not young 215730
+9839.71 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 199727, written 408019
+0.00 reads/s, 25.40 creates/s, 112.93 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 13 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 129096, unzip_LRU len: 0
+I/O sum[3388]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+1 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:23:54 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:23:54 0x75228484a6c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3634 srv_idle
+srv_master_thread log flush and writes: 3645
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1857252
+Purge done for trx's n:o < 1857102 undo n:o < 0 state: running
+History list length 75
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 413849 OS file writes, 15594 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 0.00 writes/s, 1.00 fsyncs/s
+---
+LOG
+---
+Log sequence number 15748079070
+Log flushed up to   15745270257
+Pages flushed up to 12904357707
+Last checkpoint at  12904357707
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1362944
+Database pages     129664
+Old database pages 47844
+Modified db pages  80486
+Percent of dirty pages(LRU & free pages): 5.392
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 8074873, not young 215730
+9884.94 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 200295, written 408019
+0.00 reads/s, 18.93 creates/s, 0.00 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 13 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 129664, unzip_LRU len: 0
+I/O sum[3388]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:24:24 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:24:24 0x7522998696c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3664 srv_idle
+srv_master_thread log flush and writes: 3675
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1866862
+Purge done for trx's n:o < 1866702 undo n:o < 0 state: running
+History list length 80
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), ACTIVE 0 sec starting index read
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+MariaDB thread id 771, OS thread handle 128791479752384, query id 64292848 localhost root Sending data
+SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (3043648,4068196,3569386,5381197,3694753,3007370,4429925,3018954,4350522,3815732)
+Trx read view will not see trx with id >= 1866862, sees < 1866862
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), ACTIVE 0 sec
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+MariaDB thread id 766, OS thread handle 128791273113280, query id 64292850 localhost root Sending data
+SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (4650099,3292222,3476739,4709521,4500819,4397004,3725038,3887191,4051397,3446485)
+Trx read view will not see trx with id >= 1866862, sees < 1866862
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), ACTIVE 0 sec starting index read
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+MariaDB thread id 761, OS thread handle 128791113852608, query id 64292849 localhost root Sending data
+SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (4164556,4746387,5224145,4386090,4454233,4590501,4291047,5011963,4830516,4044496)
+Trx read view will not see trx with id >= 1866862, sees < 1866862
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 417230 OS file writes, 15668 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 112.70 writes/s, 2.47 fsyncs/s
+---
+LOG
+---
+Log sequence number 15866982819
+Log flushed up to   15864243573
+Pages flushed up to 13282361493
+Last checkpoint at  13282361493
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1363501
+Database pages     129107
+Old database pages 47638
+Modified db pages  78443
+Percent of dirty pages(LRU & free pages): 5.255
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 8371640, not young 215730
+9891.90 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 200924, written 411395
+0.00 reads/s, 20.97 creates/s, 112.53 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 13 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 129107, unzip_LRU len: 0
+I/O sum[3376]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:24:54 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:24:54 0x7522998696c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3694 srv_idle
+srv_master_thread log flush and writes: 3705
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1876487
+Purge done for trx's n:o < 1876302 undo n:o < 0 state: running
+History list length 92
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION 1876485, ACTIVE 0 sec fetching rows
+mysql tables in use 1, locked 1
+3 lock struct(s), heap size 1128, 346 row lock(s), undo log entries 45
+MariaDB thread id 764, OS thread handle 128791113545408, query id 64812451 localhost root Updating
+delete from pi2 where transactionid >= 2988001 order by transactionid asc limit 50
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 417230 OS file writes, 15698 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 0.00 writes/s, 1.00 fsyncs/s
+---
+LOG
+---
+Log sequence number 15988619968
+Log flushed up to   15985598049
+Pages flushed up to 13282361493
+Last checkpoint at  13282361493
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1362802
+Database pages     129806
+Old database pages 47896
+Modified db pages  80082
+Percent of dirty pages(LRU & free pages): 5.365
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 8669107, not young 215730
+9915.24 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 201623, written 411395
+0.00 reads/s, 23.30 creates/s, 0.00 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 14 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 129806, unzip_LRU len: 0
+I/O sum[3376]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:25:24 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:25:24 0x75228484a6c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3724 srv_idle
+srv_master_thread log flush and writes: 3735
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1886115
+Purge done for trx's n:o < 1885910 undo n:o < 0 state: running
+History list length 102
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), ACTIVE 0 sec
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+MariaDB thread id 766, OS thread handle 128791273113280, query id 65338091 localhost root Sending data
+SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (4480232,3322906,4186991,5273415,5401019,5271604,5048094,5367546,5263126,3716689)
+Trx read view will not see trx with id >= 1886115, sees < 1886113
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION 1886113, ACTIVE 0 sec inserting
+mysql tables in use 1, locked 1
+1 lock struct(s), heap size 1128, 0 row lock(s), undo log entries 25
+MariaDB thread id 763, OS thread handle 128791112931008, query id 65338080 localhost root Update
+insert into pi2 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 15:25:24',972,99611,1533,296.00,'aaaaaaaaaaaacVkGwzO'),
+('2026-12-14 15:25:24',612,16429,3329,222.00,'aaaaaaaaaCSWHB'),
+('2026-12-14 15:25:24',316,84609,9474,261.00,'aaaaaaaaaaaMu+FN+'),
+('2026-12-14 15:25:24',892,70071,2071,62.00,'aaaaaaazzf'),
+('2026-12-14 15:25:24',504,79536,5114,265.00,'aaaaaaaLVcA'),
+('2026-12-14 15:25:24',925,55509,5574,256.00,'aaaaaaaaaaaaaFWIfHwv'),
+('2026-12-14 15:25:24',42,5243,2013,318.00,'aaaaaaaaaaazeg8ni'),
+('2026-12-14 15:25:24',404,74695,8572,445.00,'aaaaaaaaa2+uQT'),
+('2026-12-14 15:25:24',984,20150,802,87.00,'aaaaaaaaaarzNJXt'),
+('2026-12-14 15:25:24',824,84511,8218,490.00,'aaaaaaaaaaFDeNj'),
+('2026-12-14 15:25:24',249,23756,2174,22.00,'aaaaaaaYYI'),
+('2026-12-14 15:25:24',254,83165,257,497.00,'aaaaaaaaaaaaai+Pv7rR'),
+('2026-12-14 15:25:24',905,69643,5213,170.00,'aaaaaaaaT9o5'),
+('2026-12-14 15:25:24',113,57694,373,103.00,'aaaaaaaKO0J'),
+('2026-12-14 15:25:24',440,14672,3195,40.00,'aaaaaaaM9A'),
+('2026-12-14 15:25:24',888,23627,3512,177.00,'aaaaaaaaadEtV'),
+('2026-12-14 15:25:24',85,94356,3234,99.00,'aaaaaaaaaajZg3O'),
+('2026-12-14 15:25:24',875,50776,6182,137.00,'aaaaaaaaaaaBjt1XL'),
+('2026-12-14 15:25:24',149,89786,1658,396.00,'aaaaaaapke'),
+('2026-12-14 15:25:24',430,49879,502,315.00,'aaaaaaaaaa8mTnc'),
+('2026-12-14 15:25:24',536,84179,7162,214.00,'aaaaaaaaaE1ein'),
+('2026-12-14 15:25:24',836,35866,2879,100.00,'aaaaaaaaawroU'),
+('2026-12-14 15:25:24',47,75549,7764,3.00,'aaaaaaaaaaa0++Bum'),
+('2026-12-14 15:25:24',755,83752,4766,289.00,'aaaaaaaaaa0MCDy'),
+('2026-12-14 15:25:24',18,80425,701,417.00,'aaaaaaa7VZ'),
+('2026-12-14 15:25:24',329,2662,6308,465.00,'aaaaaaaaaaV+rVc'),
+('2026-12-14 15:25:24',903,52926,5255,484.00,'aaaaaaaaaA5UD'),
+('2026-12-14 15:25:24',907,64938,164,340.00,'aaaaaaa9arn'),
+('2026-12-14 15:25:24',836,71331,8045,30.00,'aaaaaaaaaaaaa+Le3Yz0'),
+('2026-12-14 15:25:24',743,75548,9806,171.00,'aaaaaaaaaaaaV5QqUzs'),
+('2026-12-14 15:25:24',976,21951,3706,183.00,'aaaaaaaaaaaaKMvxaZL'),
+('2026-12-14 15:25:24',393,32560,5814,187.00,'aaaaaaax5k/'),
+('2026-12-14 15:25:24',268,35801,8041,449.00,'aaaaaaaaaqgAdP'),
+('2026-12-14 15:25:24',821,4542,3895,340.00,'aaaaaaaaa6lI/Q'),
+('2026-12-14 15:25:24',283,86120,6218,82.00,'aaaaaaaaaaDzHrOq'),
+('2026-12-14 15:25:24',334,99082,1054,386.00,'aaaaaaaaaaaJuMPy7'),
+('2026-12-14 15:25:24',512,68520,720,108.00,'aaaaaaaaaauuJ+q'),
+('2026-12-14 15:25:24',44,55912,7954,418.00,'aaaaaaaJTTv'),
+('2026-12-14 15:25:24',132,65957,3605,187.00,'aaaaaaaaaaaaapuWYDQ8'),
+('2026-12-14 15:25:24',212,58549,5429,495.00,'aaaaaaaa5lgR'),
+('2026-12-14 15:25:24',660,47770,845,226.00,'aaaaaaaaaaaawQSGMd4'),
+('2026-12-14 15:25:24',786,51423,6608,60.00,'aaaaaaaaaQJG20'),
+('2026-12-14 15:25:24',22,35287,1002,448.00,'aaaaaaaaAm6W'),
+('2026-12-14 15:25:24',48,35158,7693,437.00,'aaaaaaaaaaJGCf1'),
+('2026-12-14 15:25:24',97,48712,3043,299.00,'aaaaaaaYdl'),
+('2026-12-14 15:2
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), ACTIVE 0 sec starting index read
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+MariaDB thread id 756, OS thread handle 128791480366784, query id 65338093 localhost root Sending data
+SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (3604324,5464747,4784513,3321360,5317370,3471812,3699687,5127543,4707470,3074405)
+Trx read view will not see trx with id >= 1886115, sees < 1886113
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 417230 OS file writes, 15728 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 0.00 writes/s, 1.00 fsyncs/s
+---
+LOG
+---
+Log sequence number 16107704380
+Log flushed up to   16104653370
+Pages flushed up to 13282361493
+Last checkpoint at  13282361493
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1362232
+Database pages     130376
+Old database pages 48107
+Modified db pages  81573
+Percent of dirty pages(LRU & free pages): 5.465
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 8950241, not young 215730
+9370.82 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 202193, written 411395
+0.00 reads/s, 19.00 creates/s, 0.00 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 13 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 130376, unzip_LRU len: 0
+I/O sum[0]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:25:54 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:25:54 0x75228484a6c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3754 srv_idle
+srv_master_thread log flush and writes: 3765
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1895743
+Purge done for trx's n:o < 1895740 undo n:o < 0 state: running
+History list length 19
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION 1895742, ACTIVE 0 sec inserting
+mysql tables in use 1, locked 1
+1 lock struct(s), heap size 1128, 0 row lock(s), undo log entries 20
+MariaDB thread id 763, OS thread handle 128791112931008, query id 65869838 localhost root Update
+insert into pi2 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 15:25:54',415,77599,2058,360.00,'aaaaaaaaaaW713Er'),
+('2026-12-14 15:25:54',248,83845,3092,352.00,'aaaaaaaaaaDW0fs2'),
+('2026-12-14 15:25:54',881,86151,9295,408.00,'aaaaaaaaaaaaauXi6Nl/'),
+('2026-12-14 15:25:54',495,70419,3767,378.00,'aaaaaaaaaaaaip5yiVk'),
+('2026-12-14 15:25:54',176,79707,9906,167.00,'aaaaaaaaaaaaaLQ3HfXE'),
+('2026-12-14 15:25:54',510,66720,4812,334.00,'aaaaaaaaaaaaraEWbE'),
+('2026-12-14 15:25:54',317,2426,9816,233.00,'aaaaaaaaaaF3W4G'),
+('2026-12-14 15:25:54',615,6790,7209,117.00,'aaaaaaaaaaaoqAums'),
+('2026-12-14 15:25:54',196,54146,6265,443.00,'aaaaaaaaaa9UHv/'),
+('2026-12-14 15:25:54',6,3995,1020,321.00,'aaaaaaaaW67'),
+('2026-12-14 15:25:54',855,85458,6184,55.00,'aaaaaaaaaaaaGxunC6Z'),
+('2026-12-14 15:25:54',75,39549,7527,426.00,'aaaaaaaaaaaaDwS/Yc'),
+('2026-12-14 15:25:54',695,71394,4820,433.00,'aaaaaaaKuPg'),
+('2026-12-14 15:25:54',73,69246,62,9.00,'aaaaaaaaaaaaZZWdVp6'),
+('2026-12-14 15:25:54',98,47324,2432,124.00,'aaaaaaa5D2g'),
+('2026-12-14 15:25:54',27,45983,962,217.00,'aaaaaaaaaaMSbeIi'),
+('2026-12-14 15:25:54',965,3213,633,360.00,'aaaaaaaaacFB/8'),
+('2026-12-14 15:25:54',482,99113,6156,27.00,'aaaaaaaa2RH0'),
+('2026-12-14 15:25:54',815,61758,5701,18.00,'aaaaaaaaaCG+5M'),
+('2026-12-14 15:25:54',140,22758,93,18.00,'aaaaaaaaXKmZ'),
+('2026-12-14 15:25:54',792,88972,5926,227.00,'aaaaaaaaaJ1D8'),
+('2026-12-14 15:25:54',962,25403,3290,68.00,'aaaaaaaaaes7WR'),
+('2026-12-14 15:25:54',83,91741,4610,334.00,'aaaaaaaa1xkf'),
+('2026-12-14 15:25:54',607,78735,3212,400.00,'aaaaaaaaaaSPhYd'),
+('2026-12-14 15:25:54',232,13236,93,105.00,'aaaaaaaaaaa8FJMcg'),
+('2026-12-14 15:25:54',44,45072,1301,254.00,'aaaaaaaaaaaaah46Xitj'),
+('2026-12-14 15:25:54',763,45677,2829,428.00,'aaaaaaaaaaQToT50'),
+('2026-12-14 15:25:54',290,47716,1623,108.00,'aaaaaaaaaaarB6YOd'),
+('2026-12-14 15:25:54',23,91606,8310,89.00,'aaaaaaaaaaadEfP85'),
+('2026-12-14 15:25:54',211,81136,9536,462.00,'aaaaaaaaaaaa5EoRl6Q'),
+('2026-12-14 15:25:54',891,64058,9203,395.00,'aaaaaaaaiwD1'),
+('2026-12-14 15:25:54',322,72442,2997,404.00,'aaaaaaaaa7wOWB'),
+('2026-12-14 15:25:54',315,44995,506,235.00,'aaaaaaaaaagUQM8'),
+('2026-12-14 15:25:54',816,39901,1457,238.00,'aaaaaaaaOaLU'),
+('2026-12-14 15:25:54',162,67653,581,184.00,'aaaaaaaaaaaamuEbV+'),
+('2026-12-14 15:25:54',983,68099,4795,416.00,'aaaaaaaaaaaaa+WWzf3F'),
+('2026-12-14 15:25:54',191,48592,4439,56.00,'aaaaaaaaaef7h'),
+('2026-12-14 15:25:54',333,61510,731,449.00,'aaaaaaaaaaaaIL97r2Z'),
+('2026-12-14 15:25:54',576,67829,1394,243.00,'aaaaaaaaaaZjXbHQ'),
+('2026-12-14 15:25:54',749,56274,9249,40.00,'aaaaaaaEgpB'),
+('2026-12-14 15:25:54',449,46932,1201,421.00,'aaaaaaaaaaaaJiFfJc'),
+('2026-12-14 15:25:54',156,22954,9525,164.00,'aaaaaaaaaaOBuiJ'),
+('2026-12-14 15:25:54',25,46270,3266,304.00,'aaaaaaaaaa24Bx2'),
+('2026-12-14 15:25:54',321,28656,8745,480.00,'aaaaaaaaaaaaJcS0U5'),
+('2026-12-14 15:25:54',149,99404,775
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), ACTIVE 0 sec starting index read
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+MariaDB thread id 761, OS thread handle 128791113852608, query id 65869848 localhost root Sending data
+SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (4407971,5039142,3984737,5505674,3698251,3492961,3079154,3925967,4899333,4457097)
+Trx read view will not see trx with id >= 1895742, sees < 1895742
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 420762 OS file writes, 15867 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 117.73 writes/s, 4.63 fsyncs/s
+---
+LOG
+---
+Log sequence number 16226208709
+Log flushed up to   16222943110
+Pages flushed up to 13483648909
+Last checkpoint at  13483648909
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1362728
+Database pages     129880
+Old database pages 47923
+Modified db pages  80612
+Percent of dirty pages(LRU & free pages): 5.401
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 9219436, not young 215730
+8972.87 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 202662, written 414912
+0.00 reads/s, 15.63 creates/s, 117.23 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 12 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 129880, unzip_LRU len: 0
+I/O sum[0]:cur[3517], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+2 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:26:24 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:26:24 0x7522998696c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3784 srv_idle
+srv_master_thread log flush and writes: 3795
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1905346
+Purge done for trx's n:o < 1905316 undo n:o < 0 state: running
+History list length 118
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 420762 OS file writes, 15897 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 0.00 writes/s, 1.00 fsyncs/s
+---
+LOG
+---
+Log sequence number 16343593187
+Log flushed up to   16342977720
+Pages flushed up to 13483648909
+Last checkpoint at  13483648909
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1362250
+Database pages     130358
+Old database pages 48100
+Modified db pages  81999
+Percent of dirty pages(LRU & free pages): 5.494
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 9484503, not young 215730
+8835.27 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 203140, written 414912
+0.00 reads/s, 15.93 creates/s, 0.00 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 12 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 130358, unzip_LRU len: 0
+I/O sum[3517]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:26:54 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:26:54 0x7522998696c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3813 srv_idle
+srv_master_thread log flush and writes: 3824
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1915002
+Purge done for trx's n:o < 1914710 undo n:o < 0 state: running
+History list length 145
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION 1915001, ACTIVE 0 sec fetching rows
+mysql tables in use 1, locked 1
+5 lock struct(s), heap size 1128, 424 row lock(s), undo log entries 22
+MariaDB thread id 772, OS thread handle 128791465686720, query id 66923641 localhost root Updating
+delete from pi4 where transactionid >= 3106451 order by transactionid asc limit 50
+---TRANSACTION 1915000, ACTIVE 0 sec inserting
+mysql tables in use 1, locked 1
+1 lock struct(s), heap size 1128, 0 row lock(s), undo log entries 23
+MariaDB thread id 774, OS thread handle 128791272498880, query id 66923637 localhost root Update
+insert into pi4 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 15:26:54',277,37885,497,247.00,'aaaaaaaaaamC0c9j'),
+('2026-12-14 15:26:54',426,52408,3695,462.00,'aaaaaaaaaaaatORPij'),
+('2026-12-14 15:26:54',242,36182,942,79.00,'aaaaaaaaaFQBMx'),
+('2026-12-14 15:26:54',624,87894,4573,330.00,'aaaaaaaaaaaaasJSH0ky'),
+('2026-12-14 15:26:54',560,67284,6928,91.00,'aaaaaaaaaaaa8oDiI+'),
+('2026-12-14 15:26:54',319,23131,7507,484.00,'aaaaaaaaajynf'),
+('2026-12-14 15:26:54',689,91004,7815,460.00,'aaaaaaaUIP'),
+('2026-12-14 15:26:54',893,38900,7694,341.00,'aaaaaaaxbs'),
+('2026-12-14 15:26:54',139,90742,1395,414.00,'aaaaaaaaaaaaNEYfe/O'),
+('2026-12-14 15:26:54',64,29001,2500,215.00,'aaaaaaaoDT'),
+('2026-12-14 15:26:54',582,91542,6563,325.00,'aaaaaaaaaaaatYMKOt/'),
+('2026-12-14 15:26:54',30,19411,4960,142.00,'aaaaaaaafC2s'),
+('2026-12-14 15:26:54',412,13837,5887,413.00,'aaaaaaaaaaaaJBPwocO'),
+('2026-12-14 15:26:54',954,47992,102,334.00,'aaaaaaaaaaaavVRmlg'),
+('2026-12-14 15:26:54',883,42311,8814,476.00,'aaaaaaakcf'),
+('2026-12-14 15:26:54',608,61843,3118,120.00,'aaaaaaaaaaaaEMH+loV'),
+('2026-12-14 15:26:54',366,90873,5558,38.00,'aaaaaaaaaaaaQKFBYWt'),
+('2026-12-14 15:26:54',912,97340,6119,132.00,'aaaaaaajjN'),
+('2026-12-14 15:26:54',985,97784,5444,233.00,'aaaaaaaaaaSlDhV'),
+('2026-12-14 15:26:54',765,96182,4435,66.00,'aaaaaaa770W'),
+('2026-12-14 15:26:54',910,6804,4684,31.00,'aaaaaaaaaieA1'),
+('2026-12-14 15:26:54',184,69553,2387,406.00,'aaaaaaaaxeIW'),
+('2026-12-14 15:26:54',129,80760,2465,414.00,'aaaaaaaaaaaaaCpREPlk'),
+('2026-12-14 15:26:54',94,40043,9960,116.00,'aaaaaaaakK7R'),
+('2026-12-14 15:26:54',628,14765,9538,422.00,'aaaaaaaau2eP'),
+('2026-12-14 15:26:54',90,46377,3700,497.00,'aaaaaaaaaaaaTlFczr'),
+('2026-12-14 15:26:54',952,17827,3416,204.00,'aaaaaaaaaa/14gOs'),
+('2026-12-14 15:26:54',570,99383,3005,290.00,'aaaaaaaaaa6tosnI'),
+('2026-12-14 15:26:54',522,44759,1047,499.00,'aaaaaaaaaaaaA3jp8j'),
+('2026-12-14 15:26:54',78,90267,7899,364.00,'aaaaaaaaaauYI8ne'),
+('2026-12-14 15:26:54',397,25734,7087,137.00,'aaaaaaapPe6'),
+('2026-12-14 15:26:54',861,4409,1248,235.00,'aaaaaaaDQRH'),
+('2026-12-14 15:26:54',298,94111,9977,240.00,'aaaaaaaaaWNZn'),
+('2026-12-14 15:26:54',924,69613,662,463.00,'aaaaaaaaaaaaSJJPdk'),
+('2026-12-14 15:26:54',93,2993,4018,64.00,'aaaaaaaaaPumo'),
+('2026-12-14 15:26:54',282,9696,2247,328.00,'aaaaaaaafrZ1'),
+('2026-12-14 15:26:54',569,49570,1682,281.00,'aaaaaaa88h'),
+('2026-12-14 15:26:54',983,81024,7119,394.00,'aaaaaaaatD9l'),
+('2026-12-14 15:26:54',831,14691,9066,71.00,'aaaaaaaaaaab1D7Lv'),
+('2026-12-14 15:26:54',212,27496,4456,258.00,'aaaaaaaaaaaix9+Ep'),
+('2026-12-14 15:26:54',7,31738,2993,357.00,'aaaaaaaaaamu2JT'),
+('2026-12-14 15:26:54',983,49211,6120,457.00,'aaaaaaaaaaaixs9WG'),
+('2026-12-14 15:26:54',877,88223,8387,455.00,'aaaaaaaa6lFt'),
+('2026-12-14 15:26:54',285,7576,7603,103.00,'aaaaaaaaaC+Po'),
+('2026-12-14 15:26:54',848,61481,3235,128.00,'aaaaaaaaaaPsBxGs'),
+('20
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 427796 OS file writes, 16155 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 234.46 writes/s, 8.60 fsyncs/s
+---
+LOG
+---
+Log sequence number 16458060544
+Log flushed up to   16454457111
+Pages flushed up to 13579462301
+Last checkpoint at  13579462301
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1363038
+Database pages     129570
+Old database pages 47809
+Modified db pages  81290
+Percent of dirty pages(LRU & free pages): 5.446
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 9752296, not young 215730
+8926.14 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 203660, written 421902
+0.00 reads/s, 17.33 creates/s, 232.99 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 12 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 129570, unzip_LRU len: 0
+I/O sum[6910]:cur[3597], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+1 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:27:24 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:27:24 0x75228484a6c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3843 srv_idle
+srv_master_thread log flush and writes: 3854
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1924632
+Purge done for trx's n:o < 1924318 undo n:o < 0 state: running
+History list length 157
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), ACTIVE 0 sec starting index read
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+MariaDB thread id 771, OS thread handle 128791479752384, query id 67470310 localhost root Sending data
+SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (4639619,3165752,4577613,4021522,3364663,5083372,4705184,5218763,3458249,4711904)
+Trx read view will not see trx with id >= 1924632, sees < 1924632
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+mysql tables in use 1, locked 0
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85380), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c84880), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83d80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 431252 OS file writes, 16250 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 115.20 writes/s, 3.17 fsyncs/s
+---
+LOG
+---
+Log sequence number 16576648290
+Log flushed up to   16572966991
+Pages flushed up to 13898367835
+Last checkpoint at  13898367835
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1363643
+Database pages     128965
+Old database pages 47586
+Modified db pages  79708
+Percent of dirty pages(LRU & free pages): 5.340
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 10044037, not young 215730
+9724.38 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 204337, written 425350
+0.00 reads/s, 22.57 creates/s, 114.93 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 13 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 128965, unzip_LRU len: 0
+I/O sum[10438]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+1 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 15:27:54 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 15:27:54 0x75228484a6c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 3873 srv_idle
+srv_master_thread log flush and writes: 3884
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1934234
+Purge done for trx's n:o < 1933918 undo n:o < 0 state: running
+History list length 158
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c8e280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8d780), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8cc80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8c180), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8b680), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8ab80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c89580), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87480), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c86980), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 431252 OS file writes, 16280 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 0.00 writes/s, 1.00 fsyncs/s
+---
+LOG
+---
+Log sequence number 16694892334
+Log flushed up to   16690661071
+Pages flushed up to 13898367835
+Last checkpoint at  13898367835
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1363073
+Database pages     129535
+Old database pages 47796
+Modified db pages  81109
+Percent of dirty pages(LRU & free pages): 5.434
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 10342049, not young 215730
+9933.40 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 204907, written 425350
+0.00 reads/s, 19.00 creates/s, 0.00 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 13 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 129535, unzip_LRU len: 0
+I/O sum[7045]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+

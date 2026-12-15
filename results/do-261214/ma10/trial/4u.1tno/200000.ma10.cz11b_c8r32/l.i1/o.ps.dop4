@@ -1,0 +1,1 @@
+bench       5718  6.9  2.4 25538596 796232 ?     Sl   11:33   0:03 /usr/sbin/mariadbd --defaults-file=/opt/ma10/etc/my.cnf --basedir=/usr --datadir=/data/m/my/data --plugin-dir=/usr/lib/mysql/plugin --log-error=/data/m/my/data/ib-maria-261214.err --pid-file=ib-maria-261214.pid

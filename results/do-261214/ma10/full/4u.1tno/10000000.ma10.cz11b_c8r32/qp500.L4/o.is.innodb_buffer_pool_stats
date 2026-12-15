@@ -1,0 +1,33 @@
+*************************** 1. row ***************************
+                         POOL_ID: 0
+                       POOL_SIZE: 1492608
+                    FREE_BUFFERS: 1360702
+                  DATABASE_PAGES: 131906
+              OLD_DATABASE_PAGES: 48671
+         MODIFIED_DATABASE_PAGES: 81859
+              PENDING_DECOMPRESS: 0
+                   PENDING_READS: 0
+               PENDING_FLUSH_LRU: 0
+              PENDING_FLUSH_LIST: 0
+                PAGES_MADE_YOUNG: 4423281
+            PAGES_NOT_MADE_YOUNG: 215730
+           PAGES_MADE_YOUNG_RATE: 64000
+       PAGES_MADE_NOT_YOUNG_RATE: 0
+               NUMBER_PAGES_READ: 219
+            NUMBER_PAGES_CREATED: 179561
+            NUMBER_PAGES_WRITTEN: 307436
+                 PAGES_READ_RATE: 0
+               PAGES_CREATE_RATE: 0
+              PAGES_WRITTEN_RATE: 0
+                NUMBER_PAGES_GET: 2105069492
+                        HIT_RATE: 1000
+    YOUNG_MAKE_PER_THOUSAND_GETS: 5
+NOT_YOUNG_MAKE_PER_THOUSAND_GETS: 0
+         NUMBER_PAGES_READ_AHEAD: 0
+       NUMBER_READ_AHEAD_EVICTED: 0
+                 READ_AHEAD_RATE: 0
+         READ_AHEAD_EVICTED_RATE: 0
+                    LRU_IO_TOTAL: 3518
+                  LRU_IO_CURRENT: 0
+                UNCOMPRESS_TOTAL: 0
+              UNCOMPRESS_CURRENT: 0

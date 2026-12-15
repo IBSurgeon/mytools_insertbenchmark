@@ -1,0 +1,161 @@
+-[ RECORD 1 ]-+------------------------------
+relid         | 16406
+indexrelid    | 16412
+schemaname    | public
+relname       | pi1
+indexrelname  | pi1_pkey
+idx_scan      | 64393020
+last_idx_scan | 2026-12-14 15:06:48.819028+00
+idx_tup_read  | 81041629
+idx_tup_fetch | 65817798
+-[ RECORD 2 ]-+------------------------------
+relid         | 16416
+indexrelid    | 16422
+schemaname    | public
+relname       | pi2
+indexrelname  | pi2_pkey
+idx_scan      | 64125210
+last_idx_scan | 2026-12-14 15:06:49.837105+00
+idx_tup_read  | 78881183
+idx_tup_fetch | 65551078
+-[ RECORD 3 ]-+------------------------------
+relid         | 16426
+indexrelid    | 16432
+schemaname    | public
+relname       | pi3
+indexrelname  | pi3_pkey
+idx_scan      | 64628590
+last_idx_scan | 2026-12-14 15:06:50.890568+00
+idx_tup_read  | 79304715
+idx_tup_fetch | 66052768
+-[ RECORD 4 ]-+------------------------------
+relid         | 16436
+indexrelid    | 16442
+schemaname    | public
+relname       | pi4
+indexrelname  | pi4_pkey
+idx_scan      | 64385355
+last_idx_scan | 2026-12-14 15:06:51.862432+00
+idx_tup_read  | 78919692
+idx_tup_fetch | 65809679
+-[ RECORD 5 ]-+------------------------------
+relid         | 16406
+indexrelid    | 16445
+schemaname    | public
+relname       | pi1
+indexrelname  | pi1_marketsegment
+idx_scan      | 3543303
+last_idx_scan | 2026-12-14 14:56:44.468649+00
+idx_tup_read  | 35450256
+idx_tup_fetch | 627514
+-[ RECORD 6 ]-+------------------------------
+relid         | 16416
+indexrelid    | 16446
+schemaname    | public
+relname       | pi2
+indexrelname  | pi2_marketsegment
+idx_scan      | 3569245
+last_idx_scan | 2026-12-14 14:56:45.554326+00
+idx_tup_read  | 35709425
+idx_tup_fetch | 626583
+-[ RECORD 7 ]-+------------------------------
+relid         | 16426
+indexrelid    | 16447
+schemaname    | public
+relname       | pi3
+indexrelname  | pi3_marketsegment
+idx_scan      | 3586188
+last_idx_scan | 2026-12-14 14:56:46.516489+00
+idx_tup_read  | 35878826
+idx_tup_fetch | 649314
+-[ RECORD 8 ]-+------------------------------
+relid         | 16406
+indexrelid    | 16448
+schemaname    | public
+relname       | pi1
+indexrelname  | pi1_registersegment
+idx_scan      | 3544113
+last_idx_scan | 2026-12-14 14:56:44.468649+00
+idx_tup_read  | 35408397
+idx_tup_fetch | 599247
+-[ RECORD 9 ]-+------------------------------
+relid         | 16436
+indexrelid    | 16449
+schemaname    | public
+relname       | pi4
+indexrelname  | pi4_marketsegment
+idx_scan      | 3594622
+last_idx_scan | 2026-12-14 14:56:47.543164+00
+idx_tup_read  | 35963530
+idx_tup_fetch | 659157
+-[ RECORD 10 ]+------------------------------
+relid         | 16416
+indexrelid    | 16450
+schemaname    | public
+relname       | pi2
+indexrelname  | pi2_registersegment
+idx_scan      | 3569922
+last_idx_scan | 2026-12-14 14:56:45.554326+00
+idx_tup_read  | 35665880
+idx_tup_fetch | 656250
+-[ RECORD 11 ]+------------------------------
+relid         | 16426
+indexrelid    | 16451
+schemaname    | public
+relname       | pi3
+indexrelname  | pi3_registersegment
+idx_scan      | 3582766
+last_idx_scan | 2026-12-14 14:56:46.516489+00
+idx_tup_read  | 35793399
+idx_tup_fetch | 668922
+-[ RECORD 12 ]+------------------------------
+relid         | 16406
+indexrelid    | 16452
+schemaname    | public
+relname       | pi1
+indexrelname  | pi1_pdc
+idx_scan      | 3544522
+last_idx_scan | 2026-12-14 14:56:44.468649+00
+idx_tup_read  | 35776337
+idx_tup_fetch | 60678
+-[ RECORD 13 ]+------------------------------
+relid         | 16436
+indexrelid    | 16453
+schemaname    | public
+relname       | pi4
+indexrelname  | pi4_registersegment
+idx_scan      | 3595173
+last_idx_scan | 2026-12-14 14:56:47.543164+00
+idx_tup_read  | 35917914
+idx_tup_fetch | 682210
+-[ RECORD 14 ]+------------------------------
+relid         | 16436
+indexrelid    | 16456
+schemaname    | public
+relname       | pi4
+indexrelname  | pi4_pdc
+idx_scan      | 3596894
+last_idx_scan | 2026-12-14 14:56:47.543164+00
+idx_tup_read  | 36335093
+idx_tup_fetch | 83460
+-[ RECORD 15 ]+------------------------------
+relid         | 16416
+indexrelid    | 16454
+schemaname    | public
+relname       | pi2
+indexrelname  | pi2_pdc
+idx_scan      | 3573585
+last_idx_scan | 2026-12-14 14:56:45.554326+00
+idx_tup_read  | 36114830
+idx_tup_fetch | 87166
+-[ RECORD 16 ]+------------------------------
+relid         | 16426
+indexrelid    | 16455
+schemaname    | public
+relname       | pi3
+indexrelname  | pi3_pdc
+idx_scan      | 3582183
+last_idx_scan | 2026-12-14 14:56:46.516489+00
+idx_tup_read  | 36141312
+idx_tup_fetch | 57713
+

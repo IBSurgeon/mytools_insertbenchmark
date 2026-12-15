@@ -1,0 +1,566 @@
+Mon Dec 14 14:24:24 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 14:24:24 0x75229a6ff6c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 0 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 78 srv_idle
+srv_master_thread log flush and writes: 89
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 200122
+Purge done for trx's n:o < 200122 undo n:o < 0 state: running but idle
+History list length 0
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 39481 OS file writes, 1410 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 5061000.00 writes/s, 1000.00 fsyncs/s
+---
+LOG
+---
+Log sequence number 2179652883
+Log flushed up to   2179652883
+Pages flushed up to 940422503
+Last checkpoint at  805701919
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1401236
+Database pages     91372
+Old database pages 33709
+Modified db pages  56406
+Percent of dirty pages(LRU & free pages): 3.779
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 1, flush list 81
+Pages made young 44764, not young 215730
+0.00 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 91542, written 30021
+0.00 reads/s, 0.00 creates/s, 0.00 writes/s
+No buffer pool page gets since the last printout
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 91372, unzip_LRU len: 0
+I/O sum[10028]:cur[25083], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 14:24:54 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 14:24:54 0x7522849766c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 107 srv_idle
+srv_master_thread log flush and writes: 118
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 309108
+Purge done for trx's n:o < 276656 undo n:o < 0 state: running
+History list length 16467
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION 309107, ACTIVE 0 sec updating or deleting
+mysql tables in use 1, locked 1
+5 lock struct(s), heap size 1128, 471 row lock(s), undo log entries 19
+MariaDB thread id 126, OS thread handle 128791114159808, query id 154772 localhost root Updating
+delete from pi4 where transactionid >= 318151 order by transactionid asc limit 50
+---TRANSACTION 309103, ACTIVE 0 sec inserting
+mysql tables in use 1, locked 1
+1 lock struct(s), heap size 1128, 0 row lock(s), undo log entries 45
+MariaDB thread id 125, OS thread handle 128791272191680, query id 154769 localhost root Update
+insert into pi4 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:24:54',360,97463,3279,83.00,'aaaaaaaDk+'),
+('2026-12-14 14:24:54',547,2484,4035,121.00,'aaaaaaaaaaaat9FjMFj'),
+('2026-12-14 14:24:54',161,88830,1211,120.00,'aaaaaaaaKMpI'),
+('2026-12-14 14:24:54',434,16303,5545,323.00,'aaaaaaaUDwW'),
+('2026-12-14 14:24:54',947,81711,1457,396.00,'aaaaaaaaaaFbwbM'),
+('2026-12-14 14:24:54',130,82159,3240,151.00,'aaaaaaa8XE'),
+('2026-12-14 14:24:54',231,75985,4626,395.00,'aaaaaaaacVa8'),
+('2026-12-14 14:24:54',464,34527,9207,351.00,'aaaaaaaaa10C6'),
+('2026-12-14 14:24:54',941,74121,8666,408.00,'aaaaaaaaaaAgpgNF'),
+('2026-12-14 14:24:54',674,11843,9709,169.00,'aaaaaaa7qv'),
+('2026-12-14 14:24:54',468,91081,3738,26.00,'aaaaaaaaaRSDsE'),
+('2026-12-14 14:24:54',915,40999,9446,313.00,'aaaaaaayLq'),
+('2026-12-14 14:24:54',632,64311,435,119.00,'aaaaaaaaaaaaaldbPMT5'),
+('2026-12-14 14:24:54',97,25495,4150,193.00,'aaaaaaaaaaaaaljfQphG'),
+('2026-12-14 14:24:54',203,50272,7001,285.00,'aaaaaaauoG'),
+('2026-12-14 14:24:54',503,49462,996,312.00,'aaaaaaaFVP'),
+('2026-12-14 14:24:54',631,47966,8308,112.00,'aaaaaaaaaaaaoXF9e9'),
+('2026-12-14 14:24:54',986,70331,7264,426.00,'aaaaaaaaaRJABp'),
+('2026-12-14 14:24:54',114,22165,5908,46.00,'aaaaaaaaaSJgH'),
+('2026-12-14 14:24:54',131,37731,545,24.00,'aaaaaaaaaaato8nOv'),
+('2026-12-14 14:24:54',986,73191,3036,8.00,'aaaaaaaaaaaakhJF3a'),
+('2026-12-14 14:24:54',133,61381,8049,3.00,'aaaaaaaaak8iS'),
+('2026-12-14 14:24:54',656,88740,7410,192.00,'aaaaaaaaa+2YV'),
+('2026-12-14 14:24:54',973,70199,812,359.00,'aaaaaaaaaaaXPyTwf'),
+('2026-12-14 14:24:54',479,29684,4677,142.00,'aaaaaaaaaa+apiv'),
+('2026-12-14 14:24:54',154,92539,502,431.00,'aaaaaaaaabBjk'),
+('2026-12-14 14:24:54',27,7522,2612,15.00,'aaaaaaaaaaaaafn5FUCp'),
+('2026-12-14 14:24:54',310,5487,3680,303.00,'aaaaaaaaaaa1NIRHv'),
+('2026-12-14 14:24:54',809,82578,3632,71.00,'aaaaaaaaasCf4H'),
+('2026-12-14 14:24:54',173,96012,3322,368.00,'aaaaaaaaaSIrr'),
+('2026-12-14 14:24:54',128,70664,3276,62.00,'aaaaaaaaaaaak/oMS6'),
+('2026-12-14 14:24:54',585,61957,8668,279.00,'aaaaaaaaaaaaxnXcUHc'),
+('2026-12-14 14:24:54',44,42317,5561,184.00,'aaaaaaaaaaaaNsUI27'),
+('2026-12-14 14:24:54',646,18891,5836,302.00,'aaaaaaaaaaaaAbrb1mS'),
+('2026-12-14 14:24:54',11,50807,908,320.00,'aaaaaaaaa8WKjU'),
+('2026-12-14 14:24:54',645,31599,7583,10.00,'aaaaaaaaaaaaV3beZ0'),
+('2026-12-14 14:24:54',243,32386,9453,32.00,'aaaaaaaaaaapQl5XT'),
+('2026-12-14 14:24:54',666,31592,7472,132.00,'aaaaaaaaaaEnT'),
+('2026-12-14 14:24:54',287,61804,3844,452.00,'aaaaaaaaEa+1'),
+('2026-12-14 14:24:54',496,73173,9858,413.00,'aaaaaaaaaafjVgw'),
+('2026-12-14 14:24:54',843,70608,5182,156.00,'aaaaaaa+GhO'),
+('2026-12-14 14:24:54',823,46610,7105,179.00,'aaaaaaaaaaaazpBkg+r'),
+('2026-12-14 14:24:54',167,41053,5900,460.00,'aaaaaaaaaaaabbBpFJl'),
+('2026-12-14 14:24:54',772,85619,5833,13.00,'aaaaaaaaaVjq/n'),
+('2026-12-14 14:24:54',270,90061,9008,375.00,'aaaaaaaaaTqoJ5'),
+('
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION 309105, ACTIVE 0 sec fetching rows
+mysql tables in use 1, locked 1
+3 lock struct(s), heap size 1128, 67 row lock(s), undo log entries 17
+MariaDB thread id 121, OS thread handle 128791479752384, query id 154771 localhost root Updating
+delete from pi3 where transactionid >= 326501 order by transactionid asc limit 50
+---TRANSACTION 309104, ACTIVE (PREPARED) 0 sec preparing
+mysql tables in use 1, locked 1
+1 lock struct(s), heap size 1128, 0 row lock(s), undo log entries 50
+MariaDB thread id 122, OS thread handle 128791480366784, query id 154770 localhost root Commit
+insert into pi3 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:24:54',549,42794,2382,54.00,'aaaaaaaaaaaaaDQFzWO1'),
+('2026-12-14 14:24:54',312,16454,4878,398.00,'aaaaaaaaaRY/Lr'),
+('2026-12-14 14:24:54',991,89030,9590,390.00,'aaaaaaaaaaaaEsh2uVV'),
+('2026-12-14 14:24:54',43,17501,6788,469.00,'aaaaaaaaaaaa78uuDpK'),
+('2026-12-14 14:24:54',78,99063,5002,83.00,'aaaaaaaaaaaa8ggjGSh'),
+('2026-12-14 14:24:54',399,42956,2038,113.00,'aaaaaaaaaaaaV6lKxW'),
+('2026-12-14 14:24:54',180,55198,2830,13.00,'aaaaaaaaaaaafrP7DC'),
+('2026-12-14 14:24:54',433,57268,271,0.00,'aaaaaaaaaaaaavAaYIuu'),
+('2026-12-14 14:24:54',157,30382,2542,300.00,'aaaaaaaaaWwW6x'),
+('2026-12-14 14:24:54',868,30278,4454,203.00,'aaaaaaaasVC1'),
+('2026-12-14 14:24:54',249,87324,4030,468.00,'aaaaaaaaaaa6C8spw'),
+('2026-12-14 14:24:54',778,87766,4188,376.00,'aaaaaaaeG1'),
+('2026-12-14 14:24:54',34,90715,6051,161.00,'aaaaaaarVqY'),
+('2026-12-14 14:24:54',836,49557,8244,427.00,'aaaaaaaaaaaa2j8+/2u'),
+('2026-12-14 14:24:54',572,78879,7368,29.00,'aaaaaaaBcS+'),
+('2026-12-14 14:24:54',654,14297,7266,386.00,'aaaaaaaaaaaaxakJFtH'),
+('2026-12-14 14:24:54',621,15537,5892,365.00,'aaaaaaaaaaaaEn07LAj'),
+('2026-12-14 14:24:54',880,72954,3930,90.00,'aaaaaaaaaaaaMY3nMs'),
+('2026-12-14 14:24:54',614,15551,831,327.00,'aaaaaaaaaaaaa/OWXnQ+'),
+('2026-12-14 14:24:54',330,75045,9189,65.00,'aaaaaaaiktb'),
+('2026-12-14 14:24:54',201,94197,2240,159.00,'aaaaaaa35r'),
+('2026-12-14 14:24:54',138,99453,5688,128.00,'aaaaaaaTtkk'),
+('2026-12-14 14:24:54',951,65031,1797,28.00,'aaaaaaaaakpoQJ'),
+('2026-12-14 14:24:54',97,82101,2519,272.00,'aaaaaaaaO9g5'),
+('2026-12-14 14:24:54',539,36861,5310,307.00,'aaaaaaaaaaK/cet'),
+('2026-12-14 14:24:54',243,58512,7779,75.00,'aaaaaaaaaaaayrC0D0'),
+('2026-12-14 14:24:54',212,96355,7620,378.00,'aaaaaaaaaaaaKwu8aTF'),
+('2026-12-14 14:24:54',593,23752,9141,438.00,'aaaaaaaaaaaO7HQDz'),
+('2026-12-14 14:24:54',977,7120,2463,326.00,'aaaaaaaaaaUYi6s'),
+('2026-12-14 14:24:54',965,86351,1508,112.00,'aaaaaaaaiQrq'),
+('2026-12-14 14:24:54',720,93351,2639,7.00,'aaaaaaaaa2lkCq'),
+('2026-12-14 14:24:54',964,18250,4363,131.00,'aaaaaaaaaA+DO'),
+('2026-12-14 14:24:54',612,7577,6086,457.00,'aaaaaaaaaaaKmymEs'),
+('2026-12-14 14:24:54',256,8366,5332,177.00,'aaaaaaaaag9Ww'),
+('2026-12-14 14:24:54',157,18371,8485,334.00,'aaaaaaaaaaaaaUEoHRg/'),
+('2026-12-14 14:24:54',23,10350,5396,189.00,'aaaaaaaaaaaa7nf8qH'),
+('2026-12-14 14:24:54',218,1190,295,164.00,'aaaaaaaaaaaaKJwVuI'),
+('2026-12-14 14:24:54',938,17295,2817,399.00,'aaaaaaaaaaaabZf3Rn'),
+('2026-12-14 14:24:54',539,86620,2214,53.00,'aaaaaaaaaaaa3a5+xl'),
+('2026-12-14 14:24:54',7,29259,7283,219.00,'aaaaaaaI8uj'),
+('2026-12-14 14:24:54',382,95898,7608,262.00,'aaaaaaaaaV6Gg6'),
+('2026-12-14 14:24:54',172,8912,2674,172.00,'aaaaaaaaaoW2zc'),
+('2026-12-14 14:24:54',293,83466,7103,144.00,'aaaaaaaaaaaazAp6oM'),
+('2026-12-14 14:24:54',544,87588,1609,379.00,'aaaaaaaqRtl'),
+('2026-12-14 14:24:54',790,11351
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION 309097, ACTIVE 0 sec updating or deleting
+mysql tables in use 1, locked 1
+5 lock struct(s), heap size 1128, 481 row lock(s), undo log entries 29
+MariaDB thread id 118, OS thread handle 128791272806080, query id 154766 localhost root Updating
+delete from pi2 where transactionid >= 348601 order by transactionid asc limit 50
+---TRANSACTION 309099, ACTIVE 0 sec inserting
+mysql tables in use 1, locked 1
+1 lock struct(s), heap size 1128, 0 row lock(s), undo log entries 29
+MariaDB thread id 116, OS thread handle 128791480059584, query id 154767 localhost root Update
+insert into pi2 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:24:54',645,65087,357,218.00,'aaaaaaaXwU'),
+('2026-12-14 14:24:54',774,71624,8048,453.00,'aaaaaaaaaaayixltN'),
+('2026-12-14 14:24:54',896,11640,5491,144.00,'aaaaaaaaaardwzR+'),
+('2026-12-14 14:24:54',971,42151,4438,487.00,'aaaaaaaaaaaal1xGE9'),
+('2026-12-14 14:24:54',682,81026,5219,276.00,'aaaaaaa2Kk'),
+('2026-12-14 14:24:54',784,48064,8350,278.00,'aaaaaaagX6'),
+('2026-12-14 14:24:54',997,21580,8942,191.00,'aaaaaaaaaaaARi2zv'),
+('2026-12-14 14:24:54',981,80494,2608,218.00,'aaaaaaaaaaa/IbPqT'),
+('2026-12-14 14:24:54',335,93779,8810,15.00,'aaaaaaaaawOGxa'),
+('2026-12-14 14:24:54',172,30910,6672,24.00,'aaaaaaaaaYDzPf'),
+('2026-12-14 14:24:54',24,5102,3506,412.00,'aaaaaaaaaaIEpMGe'),
+('2026-12-14 14:24:54',957,81686,6924,311.00,'aaaaaaaaaaAEyNfk'),
+('2026-12-14 14:24:54',930,25407,5849,386.00,'aaaaaaaaaaab5rSDn'),
+('2026-12-14 14:24:54',62,39646,2976,133.00,'aaaaaaaaaaYrxWMa'),
+('2026-12-14 14:24:54',381,94299,5863,8.00,'aaaaaaaaaaaaaBjHt2fz'),
+('2026-12-14 14:24:54',593,73627,1708,235.00,'aaaaaaaaaaejvnG'),
+('2026-12-14 14:24:54',759,28501,5002,364.00,'aaaaaaaae7zU'),
+('2026-12-14 14:24:54',506,45449,424,237.00,'aaaaaaaaaE6O/'),
+('2026-12-14 14:24:54',705,1022,5687,318.00,'aaaaaaaaaaaavFmd1l'),
+('2026-12-14 14:24:54',53,12509,6028,304.00,'aaaaaaaaaaaaNYoxWsw'),
+('2026-12-14 14:24:54',699,94718,9914,288.00,'aaaaaaaaPHBS'),
+('2026-12-14 14:24:54',328,30128,6285,355.00,'aaaaaaaaaaaaaUWf58'),
+('2026-12-14 14:24:54',820,69428,7624,317.00,'aaaaaaaaaaaaaeCpih'),
+('2026-12-14 14:24:54',218,98271,3459,395.00,'aaaaaaaaaBzPs'),
+('2026-12-14 14:24:54',585,3838,6293,308.00,'aaaaaaaV1F'),
+('2026-12-14 14:24:54',63,85002,6206,121.00,'aaaaaaaaaaaaaRV1oYHu'),
+('2026-12-14 14:24:54',311,31308,6942,441.00,'aaaaaaaaJc/n'),
+('2026-12-14 14:24:54',872,26641,6507,154.00,'aaaaaaaBXJa'),
+('2026-12-14 14:24:54',896,7672,3891,132.00,'aaaaaaaaaaaaaH3GZH1U'),
+('2026-12-14 14:24:54',44,39867,2409,493.00,'aaaaaaaaaaaK1Tbn9'),
+('2026-12-14 14:24:54',339,53475,5595,472.00,'aaaaaaaaa3v6uI'),
+('2026-12-14 14:24:54',318,82395,8471,169.00,'aaaaaaaaaaa3F1ik1'),
+('2026-12-14 14:24:54',872,56962,2348,184.00,'aaaaaaaaaaaKUHBbG'),
+('2026-12-14 14:24:54',509,52668,1068,387.00,'aaaaaaaaa7h+k'),
+('2026-12-14 14:24:54',489,74235,2642,340.00,'aaaaaaaaaaaufvhXP'),
+('2026-12-14 14:24:54',989,99730,7968,119.00,'aaaaaaaaaFRlS'),
+('2026-12-14 14:24:54',440,66287,9427,297.00,'aaaaaaa0jGu'),
+('2026-12-14 14:24:54',202,94910,5192,110.00,'aaaaaaaaaaaJ7wP1b'),
+('2026-12-14 14:24:54',231,58786,7568,442.00,'aaaaaaaoFK'),
+('2026-12-14 14:24:54',749,18182,2081,417.00,'aaaaaaawSB'),
+('2026-12-14 14:24:54',608,99754,2777,488.00,'aaaaaaaaaaaaaJmDol5y'),
+('2026-12-14 14:24:54',181,42509,3209,113.00,'aaaaaaaaaaaaSfK/NE'),
+('2026-12-14 14:24:54',318,81545,147,446.00,'aaaaaaaaaaaaqTmut4'),
+('2026-12-14 14:24:54',796,31175,3144,312.00,'aaaaaaaaaY/Aq'),
+('2026-12-14 14:24:54',912,63952,2064,420.00
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION 309088, ACTIVE 0 sec updating or deleting
+mysql tables in use 1, locked 1
+6 lock struct(s), heap size 1128, 502 row lock(s), undo log entries 49
+MariaDB thread id 113, OS thread handle 128791273113280, query id 154761 localhost root Updating
+delete from pi1 where transactionid >= 367651 order by transactionid asc limit 50
+---TRANSACTION 309085, ACTIVE 0 sec inserting
+mysql tables in use 1, locked 1
+1 lock struct(s), heap size 1128, 0 row lock(s), undo log entries 33
+MariaDB thread id 114, OS thread handle 128791465072320, query id 154760 localhost root Update
+insert into pi1 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:24:54',313,85311,7618,281.00,'aaaaaaaaaLL7z'),
+('2026-12-14 14:24:54',230,3710,3195,259.00,'aaaaaaaaTukF'),
+('2026-12-14 14:24:54',461,91539,1454,205.00,'aaaaaaaaaa7CIh4q'),
+('2026-12-14 14:24:54',381,97988,265,355.00,'aaaaaaaaaaaaZJ5OdV'),
+('2026-12-14 14:24:54',349,69137,6689,356.00,'aaaaaaaaaaa7/7eYF'),
+('2026-12-14 14:24:54',164,71351,7728,430.00,'aaaaaaaaauKX1/'),
+('2026-12-14 14:24:54',756,46375,3369,135.00,'aaaaaaadK9'),
+('2026-12-14 14:24:54',179,11053,4721,380.00,'aaaaaaaaaaaaa1bin9RA'),
+('2026-12-14 14:24:54',606,38432,7710,418.00,'aaaaaaaaaPQuB'),
+('2026-12-14 14:24:54',400,807,3607,220.00,'aaaaaaaaaaeLpqf'),
+('2026-12-14 14:24:54',881,75151,5548,494.00,'aaaaaaaaaaa1Cqxt9'),
+('2026-12-14 14:24:54',622,23920,2991,231.00,'aaaaaaaaaaaaaXKJq7VH'),
+('2026-12-14 14:24:54',289,66349,6356,407.00,'aaaaaaagEx'),
+('2026-12-14 14:24:54',188,49004,174,430.00,'aaaaaaaaaDPnq1'),
+('2026-12-14 14:24:54',324,13394,1442,70.00,'aaaaaaaax9I6'),
+('2026-12-14 14:24:54',927,63669,9195,423.00,'aaaaaaaaaXPxYu'),
+('2026-12-14 14:24:54',901,18739,4911,319.00,'aaaaaaaaaaaJNcu9C'),
+('2026-12-14 14:24:54',172,27377,4453,366.00,'aaaaaaaaaGCUXj'),
+('2026-12-14 14:24:54',389,87113,1256,425.00,'aaaaaaaaalwM4F'),
+('2026-12-14 14:24:54',208,79888,5790,3.00,'aaaaaaaaaaaaT0aiWll'),
+('2026-12-14 14:24:54',528,80462,6318,79.00,'aaaaaaaaaalExp6'),
+('2026-12-14 14:24:54',348,50643,3511,379.00,'aaaaaaaaaaaaaf4FQ5uR'),
+('2026-12-14 14:24:54',224,54586,300,151.00,'aaaaaaaU0kh'),
+('2026-12-14 14:24:54',774,97619,6462,441.00,'aaaaaaaaaaaa4ywF8K'),
+('2026-12-14 14:24:54',99,27089,213,495.00,'aaaaaaavvP'),
+('2026-12-14 14:24:54',329,1701,6315,224.00,'aaaaaaaaJD7C'),
+('2026-12-14 14:24:54',569,83803,1061,86.00,'aaaaaaaaaaaarcmHFCA'),
+('2026-12-14 14:24:54',171,55246,7936,294.00,'aaaaaaaa7lDM'),
+('2026-12-14 14:24:54',404,23735,8228,83.00,'aaaaaaaaHix3'),
+('2026-12-14 14:24:54',468,23509,4011,71.00,'aaaaaaaaaaaaav08prDz'),
+('2026-12-14 14:24:54',218,53855,7316,429.00,'aaaaaaaaaaah8gOMS'),
+('2026-12-14 14:24:54',853,43844,4278,335.00,'aaaaaaaaaaaaj8xwq9o'),
+('2026-12-14 14:24:54',13,50361,3373,99.00,'aaaaaaaaaaaflxezI'),
+('2026-12-14 14:24:54',511,52752,3393,486.00,'aaaaaaaaaamlZND'),
+('2026-12-14 14:24:54',426,84700,8746,487.00,'aaaaaaaa/bQ8'),
+('2026-12-14 14:24:54',670,47375,6907,411.00,'aaaaaaaaaaaaaB6hdajL'),
+('2026-12-14 14:24:54',980,33652,5918,461.00,'aaaaaaaaaaaqMcYRx'),
+('2026-12-14 14:24:54',881,30786,9584,71.00,'aaaaaaaaAgv6'),
+('2026-12-14 14:24:54',645,35852,8719,46.00,'aaaaaaazcA'),
+('2026-12-14 14:24:54',675,62028,3660,164.00,'aaaaaaaaaQHf2'),
+('2026-12-14 14:24:54',581,59205,9275,60.00,'aaaaaaaaa7JyYn'),
+('2026-12-14 14:24:54',409,54736,321,458.00,'aaaaaaadI1'),
+('2026-12-14 14:24:54',507,83550,5452,240.00,'aaaaaaaaa87vLQ'),
+('2026-12-14 14:24:54',121,86000,5776,293.00,'aaaaaaaaaaaaCxdVezw'),
+('2026-12-14 14:24:54',745,98657,6188,109.00,'aaaaaaaaaaq
+---TRANSACTION (0x752283c83d80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 111666 OS file writes, 2642 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 2406.05 writes/s, 41.07 fsyncs/s
+---
+LOG
+---
+Log sequence number 5433837010
+Log flushed up to   5429267711
+Pages flushed up to 2575372755
+Last checkpoint at  2575372755
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1360666
+Database pages     131942
+Old database pages 48685
+Modified db pages  80605
+Percent of dirty pages(LRU & free pages): 5.400
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 68074, not young 215730
+776.97 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 133522, written 107257
+0.00 reads/s, 1399.29 creates/s, 2574.45 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 0 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 131942, unzip_LRU len: 0
+I/O sum[60101]:cur[47135], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+
+Mon Dec 14 14:25:24 UTC 2026
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 14:25:24 0x7522849766c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 30 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 136 srv_idle
+srv_master_thread log flush and writes: 147
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 467426
+Purge done for trx's n:o < 407986 undo n:o < 0 state: running
+History list length 29840
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION 467421, ACTIVE 0 sec updating or deleting
+mysql tables in use 1, locked 1
+3 lock struct(s), heap size 1128, 47 row lock(s), undo log entries 47
+MariaDB thread id 126, OS thread handle 128791114159808, query id 233964 localhost root Updating
+delete from pi4 where transactionid >= 826251 order by transactionid asc limit 50
+---TRANSACTION 467416, ACTIVE (PREPARED) 0 sec preparing
+mysql tables in use 1, locked 1
+1 lock struct(s), heap size 1128, 0 row lock(s), undo log entries 50
+MariaDB thread id 125, OS thread handle 128791272191680, query id 233962 localhost root Commit
+insert into pi4 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:25:24',440,90336,2158,26.00,'aaaaaaaaaaaa5wQWvpF'),
+('2026-12-14 14:25:24',533,62036,9891,119.00,'aaaaaaaaaaaauTKOLjZ'),
+('2026-12-14 14:25:24',861,20929,1927,249.00,'aaaaaaaaaauIqOg'),
+('2026-12-14 14:25:24',16,78177,9330,288.00,'aaaaaaaaaLH4D'),
+('2026-12-14 14:25:24',191,12303,6730,67.00,'aaaaaaaaaacX9dE'),
+('2026-12-14 14:25:24',401,83936,5819,74.00,'aaaaaaaaaG0ZU'),
+('2026-12-14 14:25:24',886,62944,7665,269.00,'aaaaaaaaHyoT'),
+('2026-12-14 14:25:24',316,2496,3670,119.00,'aaaaaaa3Ntb'),
+('2026-12-14 14:25:24',24,24327,2602,219.00,'aaaaaaaaaFXR2'),
+('2026-12-14 14:25:24',716,41705,7890,380.00,'aaaaaaaTgg7'),
+('2026-12-14 14:25:24',247,67637,4556,213.00,'aaaaaaaaaau4GpC/'),
+('2026-12-14 14:25:24',696,76687,5729,152.00,'aaaaaaaaaaa/JXg+Z'),
+('2026-12-14 14:25:24',958,46719,88,0.00,'aaaaaaaaaap3Cz4'),
+('2026-12-14 14:25:24',855,61381,9711,33.00,'aaaaaaaaaaaa2TYjVrm'),
+('2026-12-14 14:25:24',946,6497,9846,109.00,'aaaaaaaaaaaaaiBjOQuL'),
+('2026-12-14 14:25:24',255,73843,3397,369.00,'aaaaaaaaaabs1rt4'),
+('2026-12-14 14:25:24',782,59605,2688,432.00,'aaaaaaaaaaar6W4qU'),
+('2026-12-14 14:25:24',368,43784,816,444.00,'aaaaaaaaaaaaS0ty2nU'),
+('2026-12-14 14:25:24',863,47235,7302,43.00,'aaaaaaaaaaaXM74VJ'),
+('2026-12-14 14:25:24',171,71454,5880,162.00,'aaaaaaaaaaANLmK'),
+('2026-12-14 14:25:24',353,31870,6608,9.00,'aaaaaaaaaO/2v'),
+('2026-12-14 14:25:24',518,36084,3623,127.00,'aaaaaaaaaaaaKySuLRp'),
+('2026-12-14 14:25:24',105,62333,4552,357.00,'aaaaaaaaaaaaabq06Nz4'),
+('2026-12-14 14:25:24',582,92403,2498,449.00,'aaaaaaaosA'),
+('2026-12-14 14:25:24',708,35537,1018,376.00,'aaaaaaasTmF'),
+('2026-12-14 14:25:24',140,33152,3653,60.00,'aaaaaaaaaaPPetN6'),
+('2026-12-14 14:25:24',427,69759,8786,92.00,'aaaaaaaaaaLmSt6n'),
+('2026-12-14 14:25:24',54,85953,3963,78.00,'aaaaaaaE8TJ'),
+('2026-12-14 14:25:24',476,32633,5217,196.00,'aaaaaaaaapb7I'),
+('2026-12-14 14:25:24',394,37918,3892,426.00,'aaaaaaaaaaaa6RQOEc'),
+('2026-12-14 14:25:24',732,53833,7983,355.00,'aaaaaaa7W8Q'),
+('2026-12-14 14:25:24',33,8230,9413,312.00,'aaaaaaaaaa4K/g3y'),
+('2026-12-14 14:25:24',916,8414,1042,403.00,'aaaaaaaaaiNUA'),
+('2026-12-14 14:25:24',830,53294,744,381.00,'aaaaaaaaANpM'),
+('2026-12-14 14:25:24',992,67548,636,343.00,'aaaaaaa5nd'),
+('2026-12-14 14:25:24',400,54702,2768,84.00,'aaaaaaaaaaaaZ9ugcG'),
+('2026-12-14 14:25:24',432,415,5366,496.00,'aaaaaaaaUKo0'),
+('2026-12-14 14:25:24',987,16500,4919,366.00,'aaaaaaaaaaaaahkudhLr'),
+('2026-12-14 14:25:24',690,1478,5570,487.00,'aaaaaaaMLa0'),
+('2026-12-14 14:25:24',973,71930,3088,69.00,'aaaaaaaaaaaaTcQWIYw'),
+('2026-12-14 14:25:24',845,94744,6115,66.00,'aaaaaaaaaaaaa8+5WgxZ'),
+('2026-12-14 14:25:24',862,57811,3751,101.00,'aaaaaaaaancw2f'),
+('2026-12-14 14:25:24',152,5546,8394,339.00,'aaaaaaaaaBq0dg'),
+('2026-12-14 14:25:24',422,33542,3985,276.00,'aaaaaaanSI1'),
+('2026-12-14 14:25:24',119,86472,7808,67.00,'aaaaaaaJTD'),
+('202
+---TRANSACTION (0x752283c8a080), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION 467414, ACTIVE 0 sec updating or deleting
+mysql tables in use 1, locked 1
+4 lock struct(s), heap size 1128, 98 row lock(s), undo log entries 47
+MariaDB thread id 121, OS thread handle 128791479752384, query id 233957 localhost root Updating
+delete from pi3 where transactionid >= 831301 order by transactionid asc limit 50
+---TRANSACTION (0x752283c88a80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c87f80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION 467418, ACTIVE 0 sec updating or deleting
+mysql tables in use 1, locked 1
+4 lock struct(s), heap size 1128, 252 row lock(s), undo log entries 1
+MariaDB thread id 118, OS thread handle 128791272806080, query id 233963 localhost root Updating
+delete from pi2 where transactionid >= 829551 order by transactionid asc limit 50
+---TRANSACTION (0x752283c86980), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c85e80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION 467425, ACTIVE 0 sec updating or deleting
+mysql tables in use 1, locked 1
+3 lock struct(s), heap size 1128, 61 row lock(s), undo log entries 11
+MariaDB thread id 113, OS thread handle 128791273113280, query id 233966 localhost root Updating
+delete from pi1 where transactionid >= 853701 order by transactionid asc limit 50
+---TRANSACTION 467424, ACTIVE 0 sec inserting
+mysql tables in use 1, locked 1
+1 lock struct(s), heap size 1128, 0 row lock(s), undo log entries 23
+MariaDB thread id 114, OS thread handle 128791465072320, query id 233965 localhost root Update
+insert into pi1 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:25:24',875,31696,5957,255.00,'aaaaaaaaaaqsnidN'),
+('2026-12-14 14:25:24',913,64137,9462,338.00,'aaaaaaaazgft'),
+('2026-12-14 14:25:24',67,62664,2326,4.00,'aaaaaaaaaaK7IW5'),
+('2026-12-14 14:25:24',491,97462,8386,448.00,'aaaaaaaPbM'),
+('2026-12-14 14:25:24',204,45728,1619,430.00,'aaaaaaaaaasNUo5X'),
+('2026-12-14 14:25:24',580,62964,9779,373.00,'aaaaaaaaaaaaJQ+5y4'),
+('2026-12-14 14:25:24',978,82872,2039,25.00,'aaaaaaaaaa0dDqc'),
+('2026-12-14 14:25:24',23,49777,7528,448.00,'aaaaaaaaaaatNyxnx'),
+('2026-12-14 14:25:24',233,51858,720,34.00,'aaaaaaaaaa3NYNk'),
+('2026-12-14 14:25:24',134,56852,4364,48.00,'aaaaaaaaaaaaaY++n+li'),
+('2026-12-14 14:25:24',918,91658,927,391.00,'aaaaaaaaaaaYwMZIu'),
+('2026-12-14 14:25:24',668,24656,661,255.00,'aaaaaaaaaaaRghRn1'),
+('2026-12-14 14:25:24',373,15018,8859,35.00,'aaaaaaaaaaUvLe6Y'),
+('2026-12-14 14:25:24',346,73800,7932,259.00,'aaaaaaaaaIZxui'),
+('2026-12-14 14:25:24',829,3303,7231,469.00,'aaaaaaaaaa4DclUF'),
+('2026-12-14 14:25:24',738,5567,5703,323.00,'aaaaaaaaJ8Th'),
+('2026-12-14 14:25:24',305,72417,3342,497.00,'aaaaaaaaaqnhM3'),
+('2026-12-14 14:25:24',486,73238,3349,82.00,'aaaaaaaKMcC'),
+('2026-12-14 14:25:24',840,47859,6252,412.00,'aaaaaaaNAOS'),
+('2026-12-14 14:25:24',724,58512,5080,48.00,'aaaaaaaaaaaar0tGLfA'),
+('2026-12-14 14:25:24',997,52775,1782,359.00,'aaaaaaaeVRT'),
+('2026-12-14 14:25:24',989,98882,2116,413.00,'aaaaaaaaaaaalUoAc4S'),
+('2026-12-14 14:25:24',33,64760,2855,227.00,'aaaaaaaaauiyWe'),
+('2026-12-14 14:25:24',383,24255,6497,431.00,'aaaaaaaac+qX'),
+('2026-12-14 14:25:24',244,26001,2981,478.00,'aaaaaaa86R'),
+('2026-12-14 14:25:24',60,8564,3796,31.00,'aaaaaaaaaaaaaYw4ggy+'),
+('2026-12-14 14:25:24',314,70717,9762,427.00,'aaaaaaaaaaahzc5ax'),
+('2026-12-14 14:25:24',799,10306,9698,251.00,'aaaaaaaaaaaaaoGUB89Y'),
+('2026-12-14 14:25:24',668,73055,1032,287.00,'aaaaaaaaaaaaaPcC9Csm'),
+('2026-12-14 14:25:24',688,99887,8615,417.00,'aaaaaaaaG5Of'),
+('2026-12-14 14:25:24',870,26896,2778,52.00,'aaaaaaaaaahrM+c'),
+('2026-12-14 14:25:24',410,969,6169,39.00,'aaaaaaaaaaaaacQBN8C'),
+('2026-12-14 14:25:24',241,41344,7918,451.00,'aaaaaaaaaaaa/F4t39u'),
+('2026-12-14 14:25:24',375,74681,4318,372.00,'aaaaaaaaaaakz+yrl'),
+('2026-12-14 14:25:24',171,45009,8324,211.00,'aaaaaaa2WG'),
+('2026-12-14 14:25:24',400,50075,5288,261.00,'aaaaaaaaaaaauqOdX4'),
+('2026-12-14 14:25:24',330,36658,2213,143.00,'aaaaaaaaaeOEGd'),
+('2026-12-14 14:25:24',573,36154,4099,223.00,'aaaaaaaaaaaa/lfRALJ'),
+('2026-12-14 14:25:24',145,28639,2682,167.00,'aaaaaaaaaaNcgvBs'),
+('2026-12-14 14:25:24',818,99646,7087,39.00,'aaaaaaaaaaaa2y2rh8p'),
+('2026-12-14 14:25:24',663,64062,6177,68.00,'aaaaaaaaaR9X3'),
+('2026-12-14 14:25:24',430,98901,3626,428.00,'aaaaaaaaaaanv60a7'),
+('2026-12-14 14:25:24',200,11419,8967,20.00,'aaaaaaaudFz'),
+('2026-12-14 14:25:24',527,90824,706,37.00,'aaaaaaaaaaaocUXdC'),
+('2026-12-14 14:25:24',700,9897,2327,371
+---TRANSACTION (0x752283c83d80), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 125339 OS file writes, 3027 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 455.75 writes/s, 12.83 fsyncs/s
+---
+LOG
+---
+Log sequence number 6657234242
+Log flushed up to   6649459138
+Pages flushed up to 3990225459
+Last checkpoint at  3990225459
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1351287
+Database pages     141321
+Old database pages 52147
+Modified db pages  99924
+Percent of dirty pages(LRU & free pages): 6.695
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 145943, not young 215730
+2595.55 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 143160, written 120918
+0.00 reads/s, 321.26 creates/s, 455.35 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 0 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 141321, unzip_LRU len: 0
+I/O sum[107243]:cur[3654], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+

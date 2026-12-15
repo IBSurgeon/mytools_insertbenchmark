@@ -1,0 +1,204 @@
+-[ RECORD 1 ]------------+-------------
+datid                    | 0
+datname                  | 
+numbackends              | 0
+xact_commit              | 0
+xact_rollback            | 0
+blks_read                | 65
+blks_hit                 | 36149
+tup_returned             | 8328
+tup_fetched              | 8212
+tup_inserted             | 40
+tup_updated              | 4
+tup_deleted              | 1
+conflicts                | 0
+temp_files               | 0
+temp_bytes               | 0
+deadlocks                | 0
+checksum_failures        | 0
+checksum_last_failure    | 
+blk_read_time            | 0
+blk_write_time           | 0
+session_time             | 0
+active_time              | 0
+idle_in_transaction_time | 0
+sessions                 | 0
+sessions_abandoned       | 0
+sessions_fatal           | 0
+sessions_killed          | 0
+stats_reset              | 
+-[ RECORD 2 ]------------+-------------
+datid                    | 5
+datname                  | postgres
+numbackends              | 0
+xact_commit              | 537
+xact_rollback            | 0
+blks_read                | 87
+blks_hit                 | 21307
+tup_returned             | 233701
+tup_fetched              | 4730
+tup_inserted             | 0
+tup_updated              | 0
+tup_deleted              | 0
+conflicts                | 0
+temp_files               | 0
+temp_bytes               | 0
+deadlocks                | 0
+checksum_failures        | 0
+checksum_last_failure    | 
+blk_read_time            | 6.785
+blk_write_time           | 0
+session_time             | 114.151
+active_time              | 105.442
+idle_in_transaction_time | 0
+sessions                 | 3
+sessions_abandoned       | 0
+sessions_fatal           | 0
+sessions_killed          | 0
+stats_reset              | 
+-[ RECORD 3 ]------------+-------------
+datid                    | 16384
+datname                  | me
+numbackends              | 0
+xact_commit              | 534
+xact_rollback            | 0
+blks_read                | 0
+blks_hit                 | 20838
+tup_returned             | 232611
+tup_fetched              | 4506
+tup_inserted             | 0
+tup_updated              | 0
+tup_deleted              | 0
+conflicts                | 0
+temp_files               | 0
+temp_bytes               | 0
+deadlocks                | 0
+checksum_failures        | 0
+checksum_last_failure    | 
+blk_read_time            | 0.147
+blk_write_time           | 0
+session_time             | 280.639
+active_time              | 270.095
+idle_in_transaction_time | 0
+sessions                 | 4
+sessions_abandoned       | 0
+sessions_fatal           | 0
+sessions_killed          | 0
+stats_reset              | 
+-[ RECORD 4 ]------------+-------------
+datid                    | 1
+datname                  | template1
+numbackends              | 0
+xact_commit              | 1439
+xact_rollback            | 0
+blks_read                | 505
+blks_hit                 | 113796
+tup_returned             | 307702
+tup_fetched              | 32425
+tup_inserted             | 17754
+tup_updated              | 790
+tup_deleted              | 43
+conflicts                | 0
+temp_files               | 0
+temp_bytes               | 0
+deadlocks                | 0
+checksum_failures        | 0
+checksum_last_failure    | 
+blk_read_time            | 0.019
+blk_write_time           | 0.161
+session_time             | 6.816
+active_time              | 3.175
+idle_in_transaction_time | 0
+sessions                 | 1
+sessions_abandoned       | 0
+sessions_fatal           | 0
+sessions_killed          | 0
+stats_reset              | 
+-[ RECORD 5 ]------------+-------------
+datid                    | 4
+datname                  | template0
+numbackends              | 0
+xact_commit              | 0
+xact_rollback            | 0
+blks_read                | 0
+blks_hit                 | 0
+tup_returned             | 0
+tup_fetched              | 0
+tup_inserted             | 0
+tup_updated              | 0
+tup_deleted              | 0
+conflicts                | 0
+temp_files               | 0
+temp_bytes               | 0
+deadlocks                | 0
+checksum_failures        | 0
+checksum_last_failure    | 
+blk_read_time            | 0
+blk_write_time           | 0
+session_time             | 0
+active_time              | 0
+idle_in_transaction_time | 0
+sessions                 | 0
+sessions_abandoned       | 0
+sessions_fatal           | 0
+sessions_killed          | 0
+stats_reset              | 
+-[ RECORD 6 ]------------+-------------
+datid                    | 16386
+datname                  | linkbench
+numbackends              | 0
+xact_commit              | 0
+xact_rollback            | 0
+blks_read                | 0
+blks_hit                 | 0
+tup_returned             | 0
+tup_fetched              | 0
+tup_inserted             | 0
+tup_updated              | 0
+tup_deleted              | 0
+conflicts                | 0
+temp_files               | 0
+temp_bytes               | 0
+deadlocks                | 0
+checksum_failures        | 0
+checksum_last_failure    | 
+blk_read_time            | 0
+blk_write_time           | 0
+session_time             | 0
+active_time              | 0
+idle_in_transaction_time | 0
+sessions                 | 0
+sessions_abandoned       | 0
+sessions_fatal           | 0
+sessions_killed          | 0
+stats_reset              | 
+-[ RECORD 7 ]------------+-------------
+datid                    | 16404
+datname                  | ib
+numbackends              | 1
+xact_commit              | 68743035
+xact_rollback            | 0
+blks_read                | 378090
+blks_hit                 | 1441351286
+tup_returned             | 778692968
+tup_fetched              | 268788888
+tup_inserted             | 17880756
+tup_updated              | 384
+tup_deleted              | 7880000
+conflicts                | 0
+temp_files               | 12
+temp_bytes               | 922025984
+deadlocks                | 0
+checksum_failures        | 0
+checksum_last_failure    | 
+blk_read_time            | 2509.45
+blk_write_time           | 5884.722
+session_time             | 39530539.899
+active_time              | 4862213.681
+idle_in_transaction_time | 0
+sessions                 | 795
+sessions_abandoned       | 0
+sessions_fatal           | 0
+sessions_killed          | 0
+stats_reset              | 
+

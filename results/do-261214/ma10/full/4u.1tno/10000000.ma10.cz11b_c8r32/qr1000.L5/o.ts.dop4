@@ -1,0 +1,87 @@
+*************************** 1. row ***************************
+            Name: pi1
+          Engine: InnoDB
+         Version: 10
+      Row_format: Dynamic
+            Rows: 2494097
+  Avg_row_length: 70
+     Data_length: 176406528
+ Max_data_length: 0
+    Index_length: 371113984
+       Data_free: 17825792
+  Auto_increment: 5070101
+     Create_time: 2026-12-14 14:24:20
+     Update_time: 2026-12-14 15:17:48
+      Check_time: NULL
+       Collation: latin1_swedish_ci
+        Checksum: NULL
+  Create_options: 
+         Comment: 
+Max_index_length: 0
+       Temporary: N
+*************************** 2. row ***************************
+            Name: pi2
+          Engine: InnoDB
+         Version: 10
+      Row_format: Dynamic
+            Rows: 2489141
+  Avg_row_length: 70
+     Data_length: 176406528
+ Max_data_length: 0
+    Index_length: 372129792
+       Data_free: 20971520
+  Auto_increment: 5070101
+     Create_time: 2026-12-14 14:24:20
+     Update_time: 2026-12-14 15:17:49
+      Check_time: NULL
+       Collation: latin1_swedish_ci
+        Checksum: NULL
+  Create_options: 
+         Comment: 
+Max_index_length: 0
+       Temporary: N
+*************************** 3. row ***************************
+            Name: pi3
+          Engine: InnoDB
+         Version: 10
+      Row_format: Dynamic
+            Rows: 2489209
+  Avg_row_length: 70
+     Data_length: 176406528
+ Max_data_length: 0
+    Index_length: 371212288
+       Data_free: 22020096
+  Auto_increment: 5070101
+     Create_time: 2026-12-14 14:24:22
+     Update_time: 2026-12-14 15:17:50
+      Check_time: NULL
+       Collation: latin1_swedish_ci
+        Checksum: NULL
+  Create_options: 
+         Comment: 
+Max_index_length: 0
+       Temporary: N
+*************************** 4. row ***************************
+            Name: pi4
+          Engine: InnoDB
+         Version: 10
+      Row_format: Dynamic
+            Rows: 2487717
+  Avg_row_length: 71
+     Data_length: 177455104
+ Max_data_length: 0
+    Index_length: 370130944
+       Data_free: 27262976
+  Auto_increment: 5070101
+     Create_time: 2026-12-14 14:24:23
+     Update_time: 2026-12-14 15:17:51
+      Check_time: NULL
+       Collation: latin1_swedish_ci
+        Checksum: NULL
+  Create_options: 
+         Comment: 
+Max_index_length: 0
+       Temporary: N
+sum of data and index length columns in GB
+0.658
+1.383

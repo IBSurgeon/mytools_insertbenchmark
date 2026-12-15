@@ -1,0 +1,129 @@
+-[ RECORD 1 ]-+--------------------
+relid         | 16406
+indexrelid    | 16412
+schemaname    | public
+relname       | pi1
+indexrelname  | pi1_pkey
+idx_blks_read | 1
+idx_blks_hit  | 222564120
+-[ RECORD 2 ]-+--------------------
+relid         | 16416
+indexrelid    | 16422
+schemaname    | public
+relname       | pi2
+indexrelname  | pi2_pkey
+idx_blks_read | 1
+idx_blks_hit  | 221596982
+-[ RECORD 3 ]-+--------------------
+relid         | 16426
+indexrelid    | 16432
+schemaname    | public
+relname       | pi3
+indexrelname  | pi3_pkey
+idx_blks_read | 1
+idx_blks_hit  | 225872653
+-[ RECORD 4 ]-+--------------------
+relid         | 16436
+indexrelid    | 16442
+schemaname    | public
+relname       | pi4
+indexrelname  | pi4_pkey
+idx_blks_read | 1
+idx_blks_hit  | 224991484
+-[ RECORD 5 ]-+--------------------
+relid         | 16406
+indexrelid    | 16445
+schemaname    | public
+relname       | pi1
+indexrelname  | pi1_marketsegment
+idx_blks_read | 9615
+idx_blks_hit  | 23911136
+-[ RECORD 6 ]-+--------------------
+relid         | 16416
+indexrelid    | 16446
+schemaname    | public
+relname       | pi2
+indexrelname  | pi2_marketsegment
+idx_blks_read | 9615
+idx_blks_hit  | 24048067
+-[ RECORD 7 ]-+--------------------
+relid         | 16426
+indexrelid    | 16447
+schemaname    | public
+relname       | pi3
+indexrelname  | pi3_marketsegment
+idx_blks_read | 9615
+idx_blks_hit  | 24173543
+-[ RECORD 8 ]-+--------------------
+relid         | 16406
+indexrelid    | 16448
+schemaname    | public
+relname       | pi1
+indexrelname  | pi1_registersegment
+idx_blks_read | 9615
+idx_blks_hit  | 24353317
+-[ RECORD 9 ]-+--------------------
+relid         | 16436
+indexrelid    | 16449
+schemaname    | public
+relname       | pi4
+indexrelname  | pi4_marketsegment
+idx_blks_read | 9615
+idx_blks_hit  | 24216692
+-[ RECORD 10 ]+--------------------
+relid         | 16416
+indexrelid    | 16450
+schemaname    | public
+relname       | pi2
+indexrelname  | pi2_registersegment
+idx_blks_read | 9615
+idx_blks_hit  | 24371048
+-[ RECORD 11 ]+--------------------
+relid         | 16426
+indexrelid    | 16451
+schemaname    | public
+relname       | pi3
+indexrelname  | pi3_registersegment
+idx_blks_read | 9615
+idx_blks_hit  | 24720382
+-[ RECORD 12 ]+--------------------
+relid         | 16406
+indexrelid    | 16452
+schemaname    | public
+relname       | pi1
+indexrelname  | pi1_pdc
+idx_blks_read | 84731
+idx_blks_hit  | 32164848
+-[ RECORD 13 ]+--------------------
+relid         | 16436
+indexrelid    | 16453
+schemaname    | public
+relname       | pi4
+indexrelname  | pi4_registersegment
+idx_blks_read | 9615
+idx_blks_hit  | 24767470
+-[ RECORD 14 ]+--------------------
+relid         | 16436
+indexrelid    | 16456
+schemaname    | public
+relname       | pi4
+indexrelname  | pi4_pdc
+idx_blks_read | 78135
+idx_blks_hit  | 33292019
+-[ RECORD 15 ]+--------------------
+relid         | 16416
+indexrelid    | 16454
+schemaname    | public
+relname       | pi2
+indexrelname  | pi2_pdc
+idx_blks_read | 83157
+idx_blks_hit  | 32714676
+-[ RECORD 16 ]+--------------------
+relid         | 16426
+indexrelid    | 16455
+schemaname    | public
+relname       | pi3
+indexrelname  | pi3_pdc
+idx_blks_read | 80986
+idx_blks_hit  | 33632558
+

@@ -1,0 +1,9 @@
+Mon Dec 14 14:22:46 UTC 2026
+Run for dbms=pg16 and cnf=x10a_c8r32
+postgres 10000000, dop 4, conf x10a_c8r32 at Mon Dec 14 14:22:46 UTC 2026
+stop and remove files
+waiting for server to shut down...... done
+server stopped
+Done
+Mon Dec 14 15:27:15 UTC 2026
+FINISHED

@@ -1,0 +1,24 @@
+Mon Dec 14 14:25:37 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+159	root	localhost:35616	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:25:57 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+162	root	localhost	ib	Sleep	0		NULL	0.000
+163	root	localhost	ib	Query	0	Commit	delete from pi1 where transactionid >= 1131256 order by transactionid asc limit 5	0.000
+164	root	localhost	ib	Query	0	Update	insert into pi1 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+166	root	localhost	ib	Query	0	Updating	delete from pi2 where transactionid >= 1118916 order by transactionid asc limit 5	0.000
+167	root	localhost	ib	Query	0	Update	insert into pi2 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+168	root	localhost	ib	Sleep	0		NULL	0.000
+170	root	localhost	ib	Query	0	Updating	delete from pi3 where transactionid >= 1109571 order by transactionid asc limit 5	0.000
+171	root	localhost	ib	Sleep	0		NULL	0.000
+172	root	localhost	ib	Sleep	0		NULL	0.000
+174	root	localhost	ib	Query	0	Commit	insert into pi4 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+175	root	localhost	ib	Sleep	0		NULL	0.000
+176	root	localhost	ib	Query	0	Updating	delete from pi4 where transactionid >= 1104791 order by transactionid asc limit 5	0.000
+177	root	localhost:53678	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:26:17 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+174	root	localhost	ib	Query	0	Update	insert into pi4 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+175	root	localhost	ib	Sleep	0		NULL	0.000
+176	root	localhost	ib	Sleep	0		NULL	0.000
+179	root	localhost:44852	NULL	Query	0	starting	show processlist	0.000

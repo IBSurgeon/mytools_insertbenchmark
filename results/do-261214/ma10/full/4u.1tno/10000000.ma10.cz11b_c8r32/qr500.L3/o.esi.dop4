@@ -1,0 +1,69 @@
+*************************** 1. row ***************************
+  Type: InnoDB
+  Name: 
+Status: 
+=====================================
+2026-12-14 14:57:42 0x75229a6b46c0 INNODB MONITOR OUTPUT
+=====================================
+Per second averages calculated from the last 3 seconds
+-----------------
+BACKGROUND THREAD
+-----------------
+srv_master_thread loops: 11 srv_active, 0 srv_shutdown, 2068 srv_idle
+srv_master_thread log flush and writes: 2079
+----------
+SEMAPHORES
+----------
+------------
+TRANSACTIONS
+------------
+Trx id counter 1454606
+Purge done for trx's n:o < 1454570 undo n:o < 0 state: running
+History list length 18
+LIST OF TRANSACTIONS FOR EACH SESSION:
+---TRANSACTION (0x752283c83280), not started
+0 lock struct(s), heap size 1128, 0 row lock(s)
+--------
+FILE I/O
+--------
+Pending flushes (fsync): 0
+4690 OS file reads, 290902 OS file writes, 10441 OS fsyncs
+0.00 reads/s, 0 avg bytes/read, 0.00 writes/s, 1.00 fsyncs/s
+---
+LOG
+---
+Log sequence number 10592577258
+Log flushed up to   10591936120
+Pages flushed up to 8740537079
+Last checkpoint at  8740537079
+----------------------
+BUFFER POOL AND MEMORY
+----------------------
+Total large memory allocated 24729616384
+Dictionary memory allocated 146657592
+Buffer pool size   1492608
+Free buffers       1359937
+Database pages     132671
+Old database pages 48954
+Modified db pages  78821
+Percent of dirty pages(LRU & free pages): 5.281
+Max dirty pages percent: 90.000
+Pending reads 0
+Pending writes: LRU 0, flush list 0
+Pages made young 1581627, not young 215730
+35.32 youngs/s, 0.00 non-youngs/s
+Pages read 219, created 175028, written 285654
+0.00 reads/s, 3.00 creates/s, 0.00 writes/s
+Buffer pool hit rate 1000 / 1000, young-making rate 0 / 1000 not 0 / 1000
+Pages read ahead 0.00/s, evicted without access 0.00/s, Random read ahead 0.00/s
+LRU len: 132671, unzip_LRU len: 0
+I/O sum[0]:cur[0], unzip sum[0]:cur[0]
+--------------
+ROW OPERATIONS
+--------------
+0 read views open inside InnoDB
+state: sleeping
+----------------------------
+END OF INNODB MONITOR OUTPUT
+============================
+

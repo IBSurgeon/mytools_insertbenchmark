@@ -1,0 +1,13 @@
+Use postgres
+psql: warning: extra command-line argument "ib" ignored
+Run with ips 100
+Run with ips 100
+Run with ips 500
+Run with ips 500
+Run with ips 1000
+Run with ips 1000
+cat: /proc/sys/vm/compact_memory: Permission denied
+cat: /proc/sys/vm/drop_caches: Permission denied
+cat: /proc/sys/vm/mmap_rnd_bits: Permission denied
+cat: /proc/sys/vm/mmap_rnd_compat_bits: Permission denied
+cat: /proc/sys/vm/stat_refresh: Permission denied

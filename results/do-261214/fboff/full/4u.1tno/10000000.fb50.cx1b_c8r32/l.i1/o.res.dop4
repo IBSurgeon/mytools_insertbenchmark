@@ -1,0 +1,77 @@
+4 processes, 1000000 rows-per-process, 289 seconds, 13840.8 rows-per-second, 3460.2 rows-per-second-per-user, 0 queries, 0 queries-per-second, yes deletes
+
+iostat, vmstat normalized by insert rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/i	rKB/i	w/i	wKB/i	ips
+57	0.1	0.0	43866.1	687.9	0.000	0.000	3.169	50.893	13840.8
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+60	108910	24.2	7.869	0.001748
+
+iostat, vmstat normalized by query rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/q	rKB/q	w/q	wKB/q	qps
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+
+average values from iostat for vda
+r/s	rkB/s	rrqm/s	%rrqm	r_await	rareq-s	w/s	wkB/s	wrqm/s	%wrqm	w_await	wareq-s	d/s	dkB/s	drqm/s	%drqm	d_await	dareq-s	f/s	f_await	aqu-sz	%util	
+0.000	0.000	0.000	0.000	0.000	0.000	44063.6	706787	1.093	0.002	0.058	16.04	0.025	44.19	0.000	0.000	0.006	73.83	0.086	0.058	2.483	71.01	
+
+dbGB	2.178
+dbdirGB	2.178	/data/m/fb
+
+bench      11569  158  8.6 25830936 2853292 ?    Rl   14:22  10:25 /opt/fb50/bin/firebird
+
+Max insert
+0.238
+0.233
+0.181
+Max delete
+0.020
+0.019
+0.018
+Max query
+
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0         0     16542      3457         1         0         0         0         0    0.237710
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0         0     16417      3581         2         0         0         0         0    0.233335
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0         0     16438      3560         2         0         0         0         0    0.163319
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0         0     16505      3493         2         0         0         0         0    0.180727
+
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         0     19823       176         1         0         0         0         0         0    0.017618
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         0     19795       204         1         0         0         0         0         0    0.018588
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         0     19824       175         1         0         0         0         0         0    0.019988
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         0     19805       195         0         0         0         0         0         0    0.015864
+
+
+insert, delete and query rate at nth percentile
+50th, 143 / 286 = 3500 insert, 3500 delete, 0 query
+75th, 214 / 286 = 3449 insert, 3449 delete, 0 query
+90th, 257 / 286 = 3300 insert, 3300 delete, 0 query
+95th, 272 / 286 = 3249 insert, 3199 delete, 0 query
+99th, 283 / 286 = 2800 insert, 2800 delete, 0 query
+50th, 144 / 287 = 3499 insert, 3499 delete, 0 query
+75th, 215 / 287 = 3400 insert, 3400 delete, 0 query
+90th, 258 / 287 = 3349 insert, 3349 delete, 0 query
+95th, 273 / 287 = 3199 insert, 3200 delete, 0 query
+99th, 284 / 287 = 2749 insert, 2600 delete, 0 query
+50th, 143 / 286 = 3500 insert, 3500 delete, 0 query
+75th, 214 / 286 = 3449 insert, 3400 delete, 0 query
+90th, 257 / 286 = 3300 insert, 3300 delete, 0 query
+95th, 272 / 286 = 3200 insert, 3200 delete, 0 query
+99th, 283 / 286 = 2799 insert, 2849 delete, 0 query
+50th, 143 / 286 = 3500 insert, 3500 delete, 0 query
+75th, 214 / 286 = 3449 insert, 3449 delete, 0 query
+90th, 257 / 286 = 3349 insert, 3349 delete, 0 query
+95th, 272 / 286 = 3200 insert, 3150 delete, 0 query
+99th, 283 / 286 = 2400 insert, 2600 delete, 0 query
+
+CPU seconds
+client: 27.90 user, 6.59 system, 34.5 total
+dbms: 427.0

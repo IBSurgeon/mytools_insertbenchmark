@@ -1,0 +1,18 @@
+
+RDB$RELATION_NAME               PI1                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  RDB$PRIMARY1                                                                                                                                                                                                                                                
+RDB$STATISTICS                  0.000000000000000
+
+RDB$RELATION_NAME               PI2                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  RDB$PRIMARY2                                                                                                                                                                                                                                                
+RDB$STATISTICS                  0.000000000000000
+
+RDB$RELATION_NAME               PI3                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  RDB$PRIMARY3                                                                                                                                                                                                                                                
+RDB$STATISTICS                  0.000000000000000
+
+RDB$RELATION_NAME               PI4                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  RDB$PRIMARY4                                                                                                                                                                                                                                                
+RDB$STATISTICS                  0.000000000000000
+
+

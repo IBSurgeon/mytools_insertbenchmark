@@ -1,0 +1,300 @@
+/data/m/my:
+total 20K
+4.0K .
+4.0K ..
+4.0K binlogs
+4.0K data
+4.0K txlogs
+
+/data/m/my/binlogs:
+total 16K
+4.0K .
+4.0K ..
+4.0K bl.000001
+4.0K bl.index
+
+/data/m/my/data:
+total 845M
+513M ibdata1
+ 12M ibtmp1
+ 11M undo001
+ 11M undo002
+ 11M undo003
+ 11M undo004
+ 11M undo005
+ 11M undo006
+ 11M undo007
+ 11M undo008
+ 11M undo009
+ 11M undo010
+ 11M undo011
+ 11M undo012
+ 11M undo013
+ 11M undo014
+ 11M undo015
+ 11M undo016
+ 11M undo017
+ 11M undo018
+ 11M undo019
+ 11M undo020
+ 11M undo021
+ 11M undo022
+ 11M undo023
+ 11M undo024
+ 11M undo025
+ 11M undo026
+ 11M undo027
+ 11M undo028
+ 11M undo029
+ 10M undo030
+ 11M undo031
+ 11M undo032
+412K aria_log.00000001
+ 56K ddl_recovery.log
+ 12K sys
+8.0K ib-maria-261214.err
+4.0K .
+4.0K ..
+4.0K ib
+4.0K mysql
+4.0K performance_schema
+4.0K test
+4.0K ib-maria-261214-slow.log
+4.0K aria_log_control
+4.0K mysql_upgrade_info
+4.0K ib-maria-261214.pid
+   0 multi-master.info
+
+/data/m/my/data/sys:
+total 604K
+ 16K sys_config.MAD
+ 16K sys_config.MAI
+ 12K .
+ 12K processlist.frm
+8.0K x@0024processlist.frm
+8.0K statement_analysis.frm
+8.0K x@0024statement_analysis.frm
+8.0K schema_auto_increment_columns.frm
+8.0K statements_with_full_table_scans.frm
+8.0K innodb_lock_waits.frm
+8.0K schema_table_statistics_with_buffer.frm
+8.0K x@0024statements_with_full_table_scans.frm
+8.0K metrics.frm
+8.0K schema_redundant_indexes.frm
+8.0K x@0024innodb_lock_waits.frm
+8.0K io_global_by_wait_by_bytes.frm
+8.0K schema_table_lock_waits.frm
+8.0K x@0024schema_table_lock_waits.frm
+8.0K io_global_by_wait_by_latency.frm
+8.0K io_by_thread_by_latency.frm
+8.0K x@0024schema_table_statistics_with_buffer.frm
+8.0K user_summary.frm
+8.0K x@0024io_by_thread_by_latency.frm
+8.0K x@0024io_global_by_wait_by_bytes.frm
+8.0K host_summary_by_statement_type.frm
+8.0K user_summary_by_statement_type.frm
+8.0K x@0024user_summary.frm
+8.0K x@0024io_global_by_wait_by_latency.frm
+8.0K statements_with_sorting.frm
+8.0K statements_with_temp_tables.frm
+8.0K x@0024host_summary_by_statement_type.frm
+8.0K x@0024user_summary_by_statement_type.frm
+8.0K x@0024statements_with_sorting.frm
+8.0K x@0024statements_with_temp_tables.frm
+8.0K io_global_by_file_by_bytes.frm
+8.0K host_summary_by_statement_latency.frm
+8.0K user_summary_by_statement_latency.frm
+8.0K schema_table_statistics.frm
+8.0K host_summary.frm
+4.0K ..
+4.0K x@0024host_summary_by_statement_latency.frm
+4.0K x@0024user_summary_by_statement_latency.frm
+4.0K x@0024io_global_by_file_by_bytes.frm
+4.0K statements_with_errors_or_warnings.frm
+4.0K wait_classes_global_by_avg_latency.frm
+4.0K x@0024statements_with_errors_or_warnings.frm
+4.0K schema_object_overview.frm
+4.0K x@0024host_summary.frm
+4.0K schema_index_statistics.frm
+4.0K statements_with_runtimes_in_95th_percentile.frm
+4.0K x@0024schema_table_statistics.frm
+4.0K memory_by_host_by_current_bytes.frm
+4.0K memory_by_user_by_current_bytes.frm
+4.0K latest_file_io.frm
+4.0K wait_classes_global_by_latency.frm
+4.0K x@0024schema_index_statistics.frm
+4.0K waits_by_user_by_latency.frm
+4.0K memory_global_by_current_bytes.frm
+4.0K x@0024wait_classes_global_by_avg_latency.frm
+4.0K x@0024statements_with_runtimes_in_95th_percentile.frm
+4.0K x@0024latest_file_io.frm
+4.0K x@0024ps_schema_table_statistics_io.frm
+4.0K memory_by_thread_by_current_bytes.frm
+4.0K x@0024waits_by_user_by_latency.frm
+4.0K x@0024memory_by_host_by_current_bytes.frm
+4.0K x@0024memory_by_user_by_current_bytes.frm
+4.0K waits_by_host_by_latency.frm
+4.0K x@0024wait_classes_global_by_latency.frm
+4.0K x@0024memory_global_by_current_bytes.frm
+4.0K x@0024session.frm
+4.0K innodb_buffer_stats_by_table.frm
+4.0K x@0024waits_by_host_by_latency.frm
+4.0K x@0024memory_by_thread_by_current_bytes.frm
+4.0K session.frm
+4.0K host_summary_by_file_io_type.frm
+4.0K x@0024innodb_buffer_stats_by_table.frm
+4.0K user_summary_by_file_io_type.frm
+4.0K x@0024host_summary_by_file_io_type.frm
+4.0K x@0024user_summary_by_file_io_type.frm
+4.0K host_summary_by_stages.frm
+4.0K user_summary_by_stages.frm
+4.0K innodb_buffer_stats_by_schema.frm
+4.0K x@0024host_summary_by_stages.frm
+4.0K x@0024user_summary_by_stages.frm
+4.0K io_global_by_file_by_latency.frm
+4.0K x@0024innodb_buffer_stats_by_schema.frm
+4.0K x@0024schema_flattened_keys.frm
+4.0K waits_global_by_latency.frm
+4.0K host_summary_by_file_io.frm
+4.0K user_summary_by_file_io.frm
+4.0K x@0024io_global_by_file_by_latency.frm
+4.0K schema_unused_indexes.frm
+4.0K x@0024host_summary_by_file_io.frm
+4.0K x@0024user_summary_by_file_io.frm
+4.0K x@0024waits_global_by_latency.frm
+4.0K sys_config.frm
+4.0K session_ssl_status.frm
+4.0K schema_tables_with_full_table_scans.frm
+4.0K x@0024ps_digest_95th_percentile_by_avg_us.frm
+4.0K x@0024schema_tables_with_full_table_scans.frm
+4.0K ps_check_lost_instrumentation.frm
+4.0K x@0024ps_digest_avg_latency_distribution.frm
+4.0K memory_global_total.frm
+4.0K x@0024memory_global_total.frm
+4.0K version.frm
+4.0K db.opt
+
+/data/m/my/data/ib:
+total 2.2G
+561M pi4.ibd
+557M pi2.ibd
+557M pi3.ibd
+553M pi1.ibd
+8.0K pi1.frm
+8.0K pi2.frm
+8.0K pi3.frm
+8.0K pi4.frm
+4.0K .
+4.0K ..
+4.0K db.opt
+
+/data/m/my/data/mysql:
+total 3.8M
+2.3M help_topic.MAD
+468K proc.MAD
+112K transaction_registry.ibd
+ 64K gtid_slave_pos.ibd
+ 64K innodb_index_stats.ibd
+ 64K innodb_table_stats.ibd
+ 40K help_topic.MAI
+ 24K db.MAI
+ 24K help_category.MAI
+ 24K help_keyword.MAI
+ 24K help_relation.MAI
+ 24K proxies_priv.MAI
+ 24K tables_priv.MAI
+ 16K db.MAD
+ 16K global_priv.MAD
+ 16K global_priv.MAI
+ 16K help_category.MAD
+ 16K help_keyword.MAD
+ 16K help_relation.MAD
+ 16K proc.MAI
+ 16K proxies_priv.MAD
+ 16K tables_priv.MAD
+ 16K user.frm
+ 12K servers.frm
+8.0K column_stats.MAD
+8.0K column_stats.MAI
+8.0K columns_priv.MAD
+8.0K columns_priv.MAI
+8.0K event.MAD
+8.0K event.MAI
+8.0K func.MAD
+8.0K func.MAI
+8.0K index_stats.MAD
+8.0K index_stats.MAI
+8.0K plugin.MAD
+8.0K plugin.MAI
+8.0K procs_priv.MAD
+8.0K procs_priv.MAI
+8.0K roles_mapping.MAD
+8.0K roles_mapping.MAI
+8.0K servers.MAD
+8.0K servers.MAI
+8.0K table_stats.MAD
+8.0K table_stats.MAI
+8.0K time_zone.MAD
+8.0K time_zone.MAI
+8.0K time_zone_leap_second.MAD
+8.0K time_zone_leap_second.MAI
+8.0K time_zone_name.MAD
+8.0K time_zone_name.MAI
+8.0K time_zone_transition.MAD
+8.0K time_zone_transition.MAI
+8.0K time_zone_transition_type.MAD
+8.0K time_zone_transition_type.MAI
+8.0K innodb_index_stats.frm
+8.0K proxies_priv.frm
+8.0K event.frm
+8.0K proc.frm
+8.0K tables_priv.frm
+8.0K procs_priv.frm
+4.0K .
+4.0K ..
+4.0K db.frm
+4.0K columns_priv.frm
+4.0K transaction_registry.frm
+4.0K roles_mapping.frm
+4.0K slow_log.frm
+4.0K column_stats.frm
+4.0K global_priv.frm
+4.0K innodb_table_stats.frm
+4.0K help_topic.frm
+4.0K help_category.frm
+4.0K help_keyword.frm
+4.0K index_stats.frm
+4.0K func.frm
+4.0K plugin.frm
+4.0K help_relation.frm
+4.0K table_stats.frm
+4.0K time_zone_name.frm
+4.0K time_zone_transition_type.frm
+4.0K gtid_slave_pos.frm
+4.0K time_zone_transition.frm
+4.0K time_zone.frm
+4.0K time_zone_leap_second.frm
+4.0K general_log.frm
+4.0K db.opt
+4.0K general_log.CSM
+4.0K slow_log.CSM
+   0 general_log.CSV
+   0 slow_log.CSV
+
+/data/m/my/data/performance_schema:
+total 12K
+4.0K .
+4.0K ..
+4.0K db.opt
+
+/data/m/my/data/test:
+total 12K
+4.0K .
+4.0K ..
+4.0K db.opt
+
+/data/m/my/txlogs:
+total 31G
+ 31G ib_logfile0
+4.0K .
+4.0K ..

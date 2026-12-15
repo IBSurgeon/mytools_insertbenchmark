@@ -1,0 +1,5 @@
+table_name	partition_name	table_rows
+pi1	NULL	2492758
+pi2	NULL	2487452
+pi4	NULL	2491401
+pi3	NULL	2492993

@@ -1,0 +1,27 @@
+vac_my starts at Mon Dec 14 11:34:23 UTC 2026 with sleep_secs = 60
+nr is :: 200000 :: and ntabs is :: 4 ::
+Analyze table pi1
+Analyze table pi2
+Analyze table pi3
+Analyze table pi4
+Reduce max_dirty to 0 to flush InnoDB buffer pool
+Increase idle_pct to 100 to flush InnoDB buffer pool
+--------------
+set global innodb_idle_flush_pct=100
+--------------
+
+ERROR 1193 (HY000) at line 1: Unknown system variable 'innodb_idle_flush_pct'
+Sleep 60
+After load: wait for analyze
+After load: wait for analyze
+After load: wait for analyze
+After load: wait for analyze
+Done waiting for analyze
+Reset max_dirty to 90.000000 and lwm to 80.000000
+Reset idle_pct to 
+--------------
+set global innodb_idle_flush_pct=
+--------------
+
+ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+vac_my done after 60 at Mon Dec 14 11:35:23 UTC 2026

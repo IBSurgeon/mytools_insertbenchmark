@@ -1,0 +1,12 @@
+-[ RECORD 1 ]---+----------
+pg_size_pretty  | 508 MB
+pg_indexes_size | 532717568
+
+-[ RECORD 1 ]----+----------
+pg_size_pretty   | 200 MB
+pg_relation_size | 209780736
+
+-[ RECORD 1 ]----------+----------
+pg_size_pretty         | 708 MB
+pg_total_relation_size | 742588416
+

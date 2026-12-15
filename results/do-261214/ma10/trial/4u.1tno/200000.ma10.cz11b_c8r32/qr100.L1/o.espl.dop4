@@ -1,0 +1,23 @@
+Mon Dec 14 11:35:23 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+214	root	localhost:35416	NULL	Query	0	starting	show processlist	0.000
+215	bench	localhost	NULL	Sleep	0		NULL	0.000
+Mon Dec 14 11:35:43 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+217	root	localhost	ib	Sleep	0		NULL	0.000
+219	root	localhost	ib	Query	0	Opening tables	SELECT productid, customerid, price FROM pi1 FORCE INDEX (pi1_marketsegment) WHERE (productid >= 269	0.000
+218	root	localhost	ib	Sleep	19		NULL	0.000
+220	root	localhost	ib	Sleep	0		NULL	0.000
+222	root	localhost	ib	Sleep	0		NULL	0.000
+224	root	localhost	ib	Sleep	0		NULL	0.000
+223	root	localhost	ib	Sleep	0		NULL	0.000
+225	root	localhost	ib	Sleep	18		NULL	0.000
+227	root	localhost	ib	Sleep	0		NULL	0.000
+228	root	localhost	ib	Sleep	17		NULL	0.000
+230	root	localhost	ib	Sleep	0		NULL	0.000
+229	root	localhost	ib	Sleep	0		NULL	0.000
+232	root	localhost	ib	Query	0	table lock	SELECT price,dateandtime,customerid FROM pi4 FORCE INDEX (pi4_pdc) WHERE (price >= 82) ORDER BY pric	0.000
+233	root	localhost	ib	Sleep	0		NULL	0.000
+234	root	localhost	ib	Sleep	16		NULL	0.000
+235	root	localhost	ib	Sleep	0		NULL	0.000
+236	root	localhost:46886	NULL	Query	0	starting	show processlist	0.000

@@ -1,0 +1,13 @@
+python3 iibench.py --dbms=postgres --db_name=ib --secs_per_report=1 --db_host=127.0.0.1 --db_user=root --db_password=pw --engine=pg --unique_checks=1 --bulk_load=0 --delete_per_insert --max_rows=5000 --table_name=pi3 --num_secondary_indexes=3 --data_length_min=10 --data_length_max=20 --rows_per_commit=5 --inserts_per_second=0 --query_threads=0 --seed=1797248047 --dbopt=none --my_id=3 --use_prepared_query
+i_sec	t_sec	i_ips	t_ips	i_dps	t_dps	i_qps	t_qps	max_i	max_d	max_q	t_ins	t_del	t_query	retry_i	retry_d	retry_q
+get_min_trxid = 20001 in 0.001 seconds
+
+1.0	1.0	4998	4998	4998	4998	0	0	1669	1390	0	5000	5000	0	0	0	0
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:       909        89         2         0         0         0         0         0         0         0    0.001669
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:       109       888         3         0         0         0         0         0         0         0    0.001390
+getmin 1 queries, 0.001 total secs, 0.001351 secs/query
+
+Totals: 1.0 secs, 4996.3 rows/sec, 5000 rows, 0 0 0 insert-delete-query retry
+Done

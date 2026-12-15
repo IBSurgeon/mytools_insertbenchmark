@@ -1,0 +1,12 @@
+pi1
+-[ RECORD 1 ]------+----------
+table_len          | 209780736
+tuple_count        | 2500100
+tuple_len          | 180005815
+tuple_percent      | 85.81
+dead_tuple_count   | 60800
+dead_tuple_len     | 4378915
+dead_tuple_percent | 2.09
+free_space         | 4909104
+free_percent       | 2.34
+

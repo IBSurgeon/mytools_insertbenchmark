@@ -1,0 +1,52 @@
+pi1_pkey
+-[ RECORD 1 ]------+---------
+version            | 4
+tree_level         | 2
+index_size         | 62291968
+root_block_no      | 412
+internal_pages     | 26
+leaf_pages         | 7143
+empty_pages        | 0
+deleted_pages      | 434
+avg_leaf_density   | 90.08
+leaf_fragmentation | 0.11
+
+pi1_pdc
+-[ RECORD 1 ]------+----------
+version            | 4
+tree_level         | 2
+index_size         | 203587584
+root_block_no      | 164
+internal_pages     | 156
+leaf_pages         | 23404
+empty_pages        | 0
+deleted_pages      | 1291
+avg_leaf_density   | 49.73
+leaf_fragmentation | 31.57
+
+pi1_marketsegment
+-[ RECORD 1 ]------+----------
+version            | 4
+tree_level         | 2
+index_size         | 132677632
+root_block_no      | 290
+internal_pages     | 68
+leaf_pages         | 16127
+empty_pages        | 0
+deleted_pages      | 0
+avg_leaf_density   | 55.97
+leaf_fragmentation | 40.6
+
+pi1_registersegment
+-[ RECORD 1 ]------+----------
+version            | 4
+tree_level         | 2
+index_size         | 134070272
+root_block_no      | 289
+internal_pages     | 69
+leaf_pages         | 16296
+empty_pages        | 0
+deleted_pages      | 0
+avg_leaf_density   | 55.39
+leaf_fragmentation | 41.22
+

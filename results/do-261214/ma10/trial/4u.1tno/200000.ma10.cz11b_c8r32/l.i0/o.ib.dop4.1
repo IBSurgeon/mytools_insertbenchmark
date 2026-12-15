@@ -1,0 +1,9 @@
+python3 iibench.py --dbms=mysql --db_name=ib --secs_per_report=1 --db_host=127.0.0.1 --db_user=root --db_password=pw --engine=innodb --engine_options= --unique_checks=1 --bulk_load=0 --db_socket=/run/mysqld/mysqld.sock --max_rows=50000 --table_name=pi1 --setup --num_secondary_indexes=0 --data_length_min=10 --data_length_max=20 --rows_per_commit=100 --inserts_per_second=0 --query_threads=0 --seed=1797248034 --dbopt=none --my_id=1
+i_sec	t_sec	i_ips	t_ips	i_dps	t_dps	i_qps	t_qps	max_i	max_d	max_q	t_ins	t_del	t_query	retry_i	retry_d	retry_q
+1.0	1.0	49990	49990	0	0	0	0	11094	0	0	50000	0	0	0	0	0
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0       378       121         1         0         0         0         0         0         0    0.011094
+getmin 1 queries, 0.000 total secs, 0.000000 secs/query
+
+Totals: 1.0 secs, 49971.4 rows/sec, 50000 rows, 0 0 0 insert-delete-query retry
+Done

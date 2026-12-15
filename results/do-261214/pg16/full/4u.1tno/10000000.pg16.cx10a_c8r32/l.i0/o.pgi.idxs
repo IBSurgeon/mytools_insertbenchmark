@@ -1,0 +1,33 @@
+-[ RECORD 1 ]-+---------
+relid         | 16406
+indexrelid    | 16412
+schemaname    | public
+relname       | pi1
+indexrelname  | pi1_pkey
+idx_blks_read | 1
+idx_blks_hit  | 2687948
+-[ RECORD 2 ]-+---------
+relid         | 16416
+indexrelid    | 16422
+schemaname    | public
+relname       | pi2
+indexrelname  | pi2_pkey
+idx_blks_read | 1
+idx_blks_hit  | 2687944
+-[ RECORD 3 ]-+---------
+relid         | 16426
+indexrelid    | 16432
+schemaname    | public
+relname       | pi3
+indexrelname  | pi3_pkey
+idx_blks_read | 1
+idx_blks_hit  | 2687947
+-[ RECORD 4 ]-+---------
+relid         | 16436
+indexrelid    | 16442
+schemaname    | public
+relname       | pi4
+indexrelname  | pi4_pkey
+idx_blks_read | 1
+idx_blks_hit  | 2687940
+

@@ -1,0 +1,66 @@
+4 processes, 2500025 rows-per-process, 12 seconds, 833341.6 rows-per-second, 2.0 rows-per-second-per-user, 0 queries, 0 queries-per-second, no deletes
+
+iostat, vmstat normalized by insert rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/i	rKB/i	w/i	wKB/i	ips
+2	4.0	0.0	1717.3	50.3	0.000	0.000	0.002	0.062	833341.6
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+3	2902	23.0	0.003	0.000028
+
+iostat, vmstat normalized by query rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/q	rKB/q	w/q	wKB/q	qps
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+
+average values from iostat for vda
+r/s	rkB/s	rrqm/s	%rrqm	r_await	rareq-s	w/s	wkB/s	wrqm/s	%wrqm	w_await	wareq-s	d/s	dkB/s	drqm/s	%drqm	d_await	dareq-s	f/s	f_await	aqu-sz	%util	
+0.000	0.000	0.000	0.000	0.000	0.000	2628.4	78874.4	0.800	0.030	0.050	30.01	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.000	0.140	13.04	
+
+dbGB	1.425
+dbdirGB	1.425	/data/m/fb
+
+bench      11569  149  5.3 25543688 1743956 ?    Sl   14:22   2:47 /opt/fb50/bin/firebird
+
+Max insert
+0.003
+0.003
+0.002
+Max delete
+Max query
+
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0         1         0         0         0         0         0         0         0    0.001812
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0         1         0         0         0         0         0         0         0    0.001859
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0         1         0         0         0         0         0         0         0    0.002651
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0         1         0         0         0         0         0         0         0    0.002620
+
+
+
+insert, delete and query rate at nth percentile
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+
+CPU seconds
+client: 0.17 user, 0.06 system, 0.2 total
+dbms: 0.0

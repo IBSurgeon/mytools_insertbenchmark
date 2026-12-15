@@ -1,0 +1,92 @@
+TODO: reset Postgres replication
+vmstat: no process found
+iostat: no process found
+top: no process found
+Before perf loops
+After perf loops
+Fork loops 1 of 4
+Fork loops 2 of 4
+Fork loops 3 of 4
+Fork loops 4 of 4
+rates
+per interval
+TODO reset replication state
+awk: cmd. line:1: (FILENAME=- FNR=7) fatal: division by zero attempted
+awk: cmd. line:1: (FILENAME=- FNR=9) fatal: division by zero attempted
+4 processes, 250000 rows-per-process, 38 seconds, 26315.7 rows-per-second, 6578.9 rows-per-second-per-user, 0 queries, 0 queries-per-second, yes deletes
+
+iostat, vmstat normalized by insert rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/i	rKB/i	w/i	wKB/i	ips
+7	0.0	0.0	175.0	29.9	0.000	0.000	0.007	1.163	26315.7
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+8	72300	73.5	2.747	0.002793
+
+iostat, vmstat normalized by query rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/q	rKB/q	w/q	wKB/q	qps
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+
+average values from iostat for vda
+r/s	rkB/s	rrqm/s	%rrqm	r_await	rareq-s	w/s	wkB/s	wrqm/s	%wrqm	w_await	wareq-s	d/s	dkB/s	drqm/s	%drqm	d_await	dareq-s	f/s	f_await	aqu-sz	%util	
+0.000	0.000	0.000	0.000	0.000	0.000	197.9	31913.5	19.17	12.45	0.800	243.2	0.200	0.800	0.000	0.000	0.000	2.000	43.63	0.060	0.160	1.740	
+
+dbGB	2.733
+dbdirGB	7.913	/data/m/pg
+
+bench      18490 84.7  0.6 24740048 222160 ?     Rs   14:24   0:22 postgres: root ib 127.0.0.1(44838) DELETE
+
+Max insert
+0.005
+0.005
+0.004
+Max delete
+0.010
+0.005
+0.005
+Max query
+
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:      2378     47186       431         5         0         0         0         0         0         0    0.004791
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:       783     48521       695         1         0         0         0         0         0         0    0.004120
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:       783     48677       538         2         0         0         0         0         0         0    0.004222
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:       351     49096       550         3         0         0         0         0         0         0    0.005059
+
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:        96     48162      1739         3         0         0         0         0         0         0    0.004977
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         7     48244      1742         7         0         0         0         0         0         0    0.005362
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:        12     43882      6100         6         0         0         0         0         0         0    0.004801
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:        13     44682      5304         1         0         0         0         0         0         0    0.009721
+
+
+insert, delete and query rate at nth percentile
+50th, 18 / 35 = 7313 insert, 7313 delete, 0 query
+75th, 26 / 35 = 5689 insert, 5689 delete, 0 query
+90th, 32 / 35 = 5039 insert, 5039 delete, 0 query
+95th, 33 / 35 = 5019 insert, 5024 delete, 0 query
+99th, 35 / 35 = 930 insert, 975 delete, 0 query
+50th, 18 / 35 = 7144 insert, 7139 delete, 0 query
+75th, 26 / 35 = 5719 insert, 5719 delete, 0 query
+90th, 32 / 35 = 5279 insert, 5279 delete, 0 query
+95th, 33 / 35 = 5164 insert, 5164 delete, 0 query
+99th, 35 / 35 = 4813 insert, 4818 delete, 0 query
+50th, 18 / 36 = 7007 insert, 7003 delete, 0 query
+75th, 27 / 36 = 5574 insert, 5574 delete, 0 query
+90th, 32 / 36 = 4109 insert, 4109 delete, 0 query
+95th, 34 / 36 = 3894 insert, 3899 delete, 0 query
+99th, 36 / 36 = 3798 insert, 3803 delete, 0 query
+50th, 18 / 35 = 6899 insert, 6899 delete, 0 query
+75th, 26 / 35 = 6174 insert, 6184 delete, 0 query
+90th, 32 / 35 = 4079 insert, 4079 delete, 0 query
+95th, 33 / 35 = 4074 insert, 4079 delete, 0 query
+99th, 35 / 35 = 3888 insert, 3888 delete, 0 query
+
+CPU seconds
+client: 11.93 user, 4.86 system, 16.8 total
+dbms: 10.0

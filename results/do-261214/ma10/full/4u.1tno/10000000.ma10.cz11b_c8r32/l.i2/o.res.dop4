@@ -1,0 +1,77 @@
+4 processes, 250000 rows-per-process, 41 seconds, 24390.2 rows-per-second, 6097.5 rows-per-second-per-user, 0 queries, 0 queries-per-second, yes deletes
+
+iostat, vmstat normalized by insert rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/i	rKB/i	w/i	wKB/i	ips
+8	0.0	0.0	1622.1	79.6	0.000	0.000	0.067	3.342	24390.2
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+9	88564	74.1	3.631	0.003039
+
+iostat, vmstat normalized by query rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/q	rKB/q	w/q	wKB/q	qps
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+
+average values from iostat for vda
+r/s	rkB/s	rrqm/s	%rrqm	r_await	rareq-s	w/s	wkB/s	wrqm/s	%wrqm	w_await	wareq-s	d/s	dkB/s	drqm/s	%drqm	d_await	dareq-s	f/s	f_await	aqu-sz	%util	
+0.000	0.000	0.000	0.000	0.000	0.000	1732.6	84654.4	164.3	8.273	0.860	49.47	4.657	178648	0.000	0.000	0.024	28391.5	84.26	0.094	1.467	4.063	
+
+dbGB	2.172
+dbdirGB	33.000	/data/m/my
+
+bench      13132  367  9.3 25692128 3069724 ?    Sl   14:22   9:56 /usr/sbin/mariadbd --defaults-file=/opt/ma10/etc/my.cnf --basedir=/usr --datadir=/data/m/my/data --plugin-dir=/usr/lib/mysql/plugin --log-error=/data/m/my/data/ib-maria-261214.err --pid-file=ib-maria-261214.pid
+
+Max insert
+0.049
+0.045
+0.029
+Max delete
+0.050
+0.045
+0.026
+Max query
+
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:       157     43192      6523       128         0         0         0         0         0         0    0.013054
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:       106     43176      6578       136         4         0         0         0         0         0    0.044676
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:       185     42963      6740       106         6         0         0         0         0         0    0.029129
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:       264     43359      6266       106         5         0         0         0         0         0    0.049101
+
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:       222     43378      6300       100         0         0         0         0         0         0    0.014255
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:       248     43406      6224       117         5         0         0         0         0         0    0.044954
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:       168     43655      6070       104         3         0         0         0         0         0    0.025635
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:       677     43325      5882       111         5         0         0         0         0         0    0.050194
+
+
+insert, delete and query rate at nth percentile
+50th, 20 / 39 = 6157 insert, 6209 delete, 0 query
+75th, 29 / 39 = 5999 insert, 5954 delete, 0 query
+90th, 35 / 39 = 5854 insert, 5869 delete, 0 query
+95th, 37 / 39 = 5624 insert, 5614 delete, 0 query
+99th, 39 / 39 = 690 insert, 705 delete, 0 query
+50th, 20 / 39 = 6313 insert, 6314 delete, 0 query
+75th, 29 / 39 = 6107 insert, 6082 delete, 0 query
+90th, 35 / 39 = 5688 insert, 5738 delete, 0 query
+95th, 37 / 39 = 5619 insert, 5624 delete, 0 query
+99th, 39 / 39 = 690 insert, 655 delete, 0 query
+50th, 19 / 38 = 6408 insert, 6418 delete, 0 query
+75th, 28 / 38 = 6009 insert, 6014 delete, 0 query
+90th, 34 / 38 = 5717 insert, 5697 delete, 0 query
+95th, 36 / 38 = 5638 insert, 5604 delete, 0 query
+99th, 38 / 38 = 5459 insert, 5469 delete, 0 query
+50th, 19 / 38 = 6427 insert, 6412 delete, 0 query
+75th, 28 / 38 = 6097 insert, 6114 delete, 0 query
+90th, 34 / 38 = 5674 insert, 5669 delete, 0 query
+95th, 36 / 38 = 5432 insert, 5422 delete, 0 query
+99th, 38 / 38 = 1780 insert, 1740 delete, 0 query
+
+CPU seconds
+client: 12.90 user, 4.21 system, 17.1 total
+dbms: 149.0

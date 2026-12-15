@@ -1,0 +1,4 @@
+page_size=16384
+# sync is durable on commit. With async a crash of the OS can corrupt the database, there is no WAL.
+forced_writes=async
+sweep_interval=20000

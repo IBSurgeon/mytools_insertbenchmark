@@ -1,0 +1,107 @@
+
+Database "/data/m/fb/ib.fdb"
+Gstat execution time Mon Dec 14 15:34:56 2026
+
+Database header page information:
+	Flags			0
+	Generation		967478
+	System Change Number	0
+	Page size		16384
+	ODS version		13.1
+	Oldest transaction	967538
+	Oldest active		967539
+	Oldest snapshot		967539
+	Next transaction	967540
+	Sequence number		0
+	Next attachment ID	315
+	Implementation		HW=AMD/Intel/x64 little-endian OS=Linux CC=gcc
+	Shadow count		0
+	Page buffers		0
+	Next header page	0
+	Database dialect	3
+	Creation date		Dec 14, 2026 14:23:13
+	Attributes		
+
+    Variable header data:
+	Database GUID:	{C7688157-1CE1-4D44-91B1-38702380A211}
+	Sweep interval:		20000
+	*END*
+
+
+Database file sequence:
+File /data/m/fb/ib.fdb is the only file
+
+Analyzing database pages ...
+PI1 (128)
+    Primary pointer page: 186, Index root page: 187
+    Total formats: 1, used formats: 1
+    Average record length: 46.79, total records: 3100100
+    Average version length: 55.86, total versions: 600000, max versions: 1
+    Average fragment length: 0.00, total fragments: 0, max fragments: 0
+    Average unpacked length: 4042.00, compression ratio: 86.38
+    Pointer pages: 7, data page slots: 21976
+    Data pages: 19472, average fill: 76%
+    Primary pages: 19467, secondary pages: 5, swept pages: 3640
+    Empty pages: 7, full pages: 19455
+    Table size: 319143936 bytes
+    Fill distribution:
+	 0 - 19% = 8
+	20 - 39% = 4
+	40 - 59% = 3
+	60 - 79% = 15687
+	80 - 99% = 3770
+
+    Index PI1_MARKETSEGMENT (1)
+	Root page: 71193, depth: 3, leaf buckets: 3726, nodes: 3100100
+	Average node length: 12.01, total dup: 8, max dup: 1
+	Average key length: 9.04, compression ratio: 1.53
+	Average prefix length: 7.76, average data length: 6.04
+	Clustering factor: 3099917, ratio: 1.00
+	Fill distribution:
+	     0 - 19% = 0
+	    20 - 39% = 0
+	    40 - 59% = 1228
+	    60 - 79% = 2498
+	    80 - 99% = 0
+
+    Index PI1_PDC (3)
+	Root page: 81877, depth: 3, leaf buckets: 2898, nodes: 3100100
+	Average node length: 10.37, total dup: 57, max dup: 1
+	Average key length: 7.40, compression ratio: 2.67
+	Average prefix length: 15.37, average data length: 4.40
+	Clustering factor: 2861570, ratio: 0.92
+	Fill distribution:
+	     0 - 19% = 170
+	    20 - 39% = 210
+	    40 - 59% = 1119
+	    60 - 79% = 83
+	    80 - 99% = 1316
+
+    Index PI1_REGISTERSEGMENT (2)
+	Root page: 75009, depth: 3, leaf buckets: 3611, nodes: 3100100
+	Average node length: 11.65, total dup: 108, max dup: 1
+	Average key length: 8.68, compression ratio: 1.59
+	Average prefix length: 8.12, average data length: 5.68
+	Clustering factor: 3099921, ratio: 1.00
+	Fill distribution:
+	     0 - 19% = 0
+	    20 - 39% = 1
+	    40 - 59% = 1129
+	    60 - 79% = 2481
+	    80 - 99% = 0
+
+    Index RDB$PRIMARY1 (0)
+	Root page: 26804, depth: 3, leaf buckets: 3139, nodes: 3100100
+	Average node length: 11.35, total dup: 0, max dup: 0
+	Average key length: 8.38, compression ratio: 1.07
+	Average prefix length: 3.62, average data length: 5.38
+	Clustering factor: 19460, ratio: 0.01
+	Fill distribution:
+	     0 - 19% = 965
+	    20 - 39% = 0
+	    40 - 59% = 1
+	    60 - 79% = 0
+	    80 - 99% = 2173
+
+Gstat completion time Mon Dec 14 15:35:01 2026
+

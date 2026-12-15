@@ -1,0 +1,572 @@
+Mon Dec 14 14:37:34 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+324	root	localhost:41090	NULL	Query	0	starting	show processlist	0.000
+325	bench	localhost	NULL	Query	0	starting	show engine innodb status	0.000
+Mon Dec 14 14:37:54 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Sleep	0		NULL	0.000
+330	root	localhost	ib	Sleep	19		NULL	0.000
+332	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (2790192,3374868,1317854,23962	0.000
+333	root	localhost	ib	Sleep	18		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	17		NULL	0.000
+338	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (3395212,3689176,1788286,31250	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	16		NULL	0.000
+345	root	localhost	ib	Sleep	0		NULL	0.000
+346	root	localhost:54016	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:38:14 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	Statistics	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (2042115,3351283,3621397,30602	0.000
+330	root	localhost	ib	Sleep	39		NULL	0.000
+332	root	localhost	ib	Sleep	0		NULL	0.000
+333	root	localhost	ib	Sleep	38		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	37		NULL	0.000
+338	root	localhost	ib	Query	0	init	SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (1439583,2907275,2148085,33851	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	36		NULL	0.000
+345	root	localhost	ib	Query	0	init	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (2083824,2195260,2063093,25765	0.000
+348	root	localhost:54576	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:38:34 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Sleep	0		NULL	0.000
+330	root	localhost	ib	Sleep	59		NULL	0.000
+332	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (2668449,1550577,2326293,30433	0.000
+333	root	localhost	ib	Sleep	58		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	57		NULL	0.000
+338	root	localhost	ib	Sleep	0		NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	56		NULL	0.000
+345	root	localhost	ib	Query	0	Reset for next command	NULL	0.000
+350	root	localhost:54142	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:38:54 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Sleep	0		NULL	0.000
+330	root	localhost	ib	Sleep	79		NULL	0.000
+332	root	localhost	ib	Query	0	Statistics	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (2665497,3652106,1403772,30293	0.000
+333	root	localhost	ib	Sleep	78		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	77		NULL	0.000
+338	root	localhost	ib	Sleep	0		NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	76		NULL	0.000
+345	root	localhost	ib	Sleep	0		NULL	0.000
+351	root	localhost:47304	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:39:14 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	Reset for next command	NULL	0.000
+330	root	localhost	ib	Sleep	99		NULL	0.000
+332	root	localhost	ib	Query	0	starting	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (2641410,3275948,2224916,22861	0.000
+333	root	localhost	ib	Sleep	98		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	97		NULL	0.000
+338	root	localhost	ib	Sleep	0		NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	96		NULL	0.000
+345	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (1867427,1621991,1946385,15966	0.000
+353	root	localhost:60240	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:39:34 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	init	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (1391613,1894718,3295208,14152	0.000
+330	root	localhost	ib	Sleep	119		NULL	0.000
+332	root	localhost	ib	Query	0	init	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (2661918,3647820,3146062,22161	0.000
+333	root	localhost	ib	Sleep	118		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	117		NULL	0.000
+338	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (3037294,3643300,3770572,22164	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	116		NULL	0.000
+345	root	localhost	ib	Query	0	Preparing	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (1464605,3039395,3334891,19729	0.000
+355	root	localhost:34146	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:39:54 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Sleep	0		NULL	0.000
+330	root	localhost	ib	Sleep	139		NULL	0.000
+332	root	localhost	ib	Query	0	Statistics	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (2488476,2456589,2364555,14256	0.000
+333	root	localhost	ib	Sleep	138		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	137		NULL	0.000
+338	root	localhost	ib	Sleep	0		NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	136		NULL	0.000
+345	root	localhost	ib	Sleep	0		NULL	0.000
+356	root	localhost:59562	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:40:14 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (1754068,3490337,3643557,36422	0.000
+330	root	localhost	ib	Sleep	160		NULL	0.000
+332	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (1502281,2531936,2148096,18674	0.000
+333	root	localhost	ib	Sleep	158		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	157		NULL	0.000
+338	root	localhost	ib	Sleep	0	starting	NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	157		NULL	0.000
+345	root	localhost	ib	Query	0	Statistics	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (2862855,3318012,3754745,23446	0.000
+358	root	localhost:60656	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:40:34 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Query	0	Update	insert into pi1 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+329	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (3680860,2164814,1768452,21265	0.000
+330	root	localhost	ib	Sleep	180		NULL	0.000
+332	root	localhost	ib	Sleep	0		NULL	0.000
+333	root	localhost	ib	Sleep	179		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	177		NULL	0.000
+338	root	localhost	ib	Query	0	Updating status	SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (1501586,3567548,3635765,36735	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	177		NULL	0.000
+345	root	localhost	ib	Sleep	0		NULL	0.000
+360	root	localhost:49916	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:40:54 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	Opening tables	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (1932508,2309098,3525748,28419	0.000
+330	root	localhost	ib	Sleep	200		NULL	0.000
+332	root	localhost	ib	Sleep	0		NULL	0.000
+333	root	localhost	ib	Sleep	199		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	197		NULL	0.000
+338	root	localhost	ib	Query	0	Statistics	SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (3603606,3448838,2350047,17366	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Query	0	Update	insert into pi4 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	197		NULL	0.000
+345	root	localhost	ib	Query	0	Writing to net	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (2063508,2520977,3376963,16282	0.000
+361	root	localhost:45416	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:41:14 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	init	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (2963382,2418640,1510179,23893	0.000
+330	root	localhost	ib	Sleep	220		NULL	0.000
+332	root	localhost	ib	Query	0	Preparing	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (2199170,3360128,2701153,37314	0.000
+333	root	localhost	ib	Sleep	219		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	218		NULL	0.000
+338	root	localhost	ib	Sleep	0		NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	217		NULL	0.000
+345	root	localhost	ib	Sleep	0		NULL	0.000
+363	root	localhost:49584	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:41:34 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Sleep	0		NULL	0.000
+330	root	localhost	ib	Sleep	240		NULL	0.000
+332	root	localhost	ib	Sleep	0		NULL	0.000
+333	root	localhost	ib	Sleep	239		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	238		NULL	0.000
+338	root	localhost	ib	Query	0	Reset for next command	NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	237		NULL	0.000
+345	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (3753623,2133347,3143526,29048	0.000
+365	root	localhost:42406	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:41:54 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (2509137,2187626,1709025,32695	0.000
+330	root	localhost	ib	Sleep	260		NULL	0.000
+332	root	localhost	ib	Sleep	0		NULL	0.000
+333	root	localhost	ib	Sleep	259		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	258		NULL	0.000
+338	root	localhost	ib	Sleep	0		NULL	0.000
+339	root	localhost	ib	Query	0	Updating	delete from pi3 where transactionid >= 1335751 order by transactionid asc limit 50	0.000
+340	root	localhost	ib	Query	0	Freeing items	insert into pi3 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	257		NULL	0.000
+345	root	localhost	ib	Sleep	0		NULL	0.000
+366	root	localhost:49322	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:42:14 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	System lock	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (3163250,3239410,1739152,15532	0.000
+330	root	localhost	ib	Sleep	280		NULL	0.000
+332	root	localhost	ib	Query	0	Writing to net	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (3512282,3660163,1488628,29333	0.000
+333	root	localhost	ib	Sleep	279		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	278		NULL	0.000
+338	root	localhost	ib	Sleep	0		NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	277		NULL	0.000
+345	root	localhost	ib	Query	0	System lock	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (3702096,3499786,2207563,30418	0.000
+368	root	localhost:47610	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:42:34 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	Statistics	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (1580151,2239276,2936903,28779	0.000
+330	root	localhost	ib	Sleep	300		NULL	0.000
+332	root	localhost	ib	Query	0	Statistics	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (1753355,1475097,3427425,22581	0.000
+333	root	localhost	ib	Sleep	299		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	298		NULL	0.000
+338	root	localhost	ib	Query	0	End of update loop	select max(transactionid) from pi3	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	297		NULL	0.000
+345	root	localhost	ib	Query	0	Writing to net	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (3505046,1355035,3168120,29370	0.000
+370	root	localhost:36344	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:42:54 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Sleep	0		NULL	0.000
+330	root	localhost	ib	Sleep	320		NULL	0.000
+332	root	localhost	ib	Query	0	Preparing	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (2408177,1680560,3260451,23719	0.000
+333	root	localhost	ib	Sleep	319		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	318		NULL	0.000
+338	root	localhost	ib	Sleep	0		NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	317		NULL	0.000
+345	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (2125028,3215147,3812355,20252	0.000
+371	root	localhost:42612	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:43:14 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Sleep	0		NULL	0.000
+330	root	localhost	ib	Sleep	340		NULL	0.000
+332	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (1787913,2950273,3616090,22995	0.000
+333	root	localhost	ib	Sleep	339		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	338		NULL	0.000
+338	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (2688429,1644718,3407903,14901	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	337		NULL	0.000
+345	root	localhost	ib	Query	0	Statistics	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (3034566,2230629,3302474,32951	0.000
+373	root	localhost:49238	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:43:34 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (3719002,3461994,1686886,17329	0.000
+330	root	localhost	ib	Sleep	360		NULL	0.000
+332	root	localhost	ib	Query	0	init	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (2069876,2135847,2641661,14830	0.000
+333	root	localhost	ib	Sleep	359		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	358		NULL	0.000
+338	root	localhost	ib	Query	0	Reset for next command	NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	357		NULL	0.000
+345	root	localhost	ib	Sleep	0		NULL	0.000
+375	root	localhost:45082	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:43:54 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (2264987,3489256,1659443,19157	0.000
+330	root	localhost	ib	Sleep	380		NULL	0.000
+332	root	localhost	ib	Query	0	Statistics	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (1825518,1588769,3767760,16922	0.000
+333	root	localhost	ib	Sleep	379		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	378		NULL	0.000
+338	root	localhost	ib	Sleep	0		NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	377		NULL	0.000
+345	root	localhost	ib	Sleep	0		NULL	0.000
+376	root	localhost:50480	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:44:14 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (3268134,2566028,3750428,27055	0.000
+330	root	localhost	ib	Sleep	400		NULL	0.000
+332	root	localhost	ib	Sleep	0		NULL	0.000
+333	root	localhost	ib	Sleep	399		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	398		NULL	0.000
+338	root	localhost	ib	Sleep	0		NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	397		NULL	0.000
+345	root	localhost	ib	Query	0	Updating status	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (2140782,2769531,2074666,28697	0.000
+378	root	localhost:58354	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:44:34 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	starting	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (2573242,3064942,2233461,36842	0.000
+330	root	localhost	ib	Sleep	420		NULL	0.000
+332	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (2672984,3383337,2517895,32729	0.000
+333	root	localhost	ib	Sleep	419		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	418		NULL	0.000
+338	root	localhost	ib	Sleep	0		NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	417		NULL	0.000
+345	root	localhost	ib	Query	0	Statistics	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (1666311,1567304,1868355,18618	0.000
+380	root	localhost:45320	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:44:55 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Sleep	0		NULL	0.000
+330	root	localhost	ib	Sleep	440		NULL	0.000
+332	root	localhost	ib	Query	0	Preparing	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (1578315,3197639,2337746,18071	0.000
+333	root	localhost	ib	Sleep	439		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	438		NULL	0.000
+338	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (3079779,1824068,2367867,32230	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	437		NULL	0.000
+345	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (2932546,3324334,2960822,33904	0.000
+381	root	localhost:60094	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:45:15 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Sleep	0		NULL	0.000
+330	root	localhost	ib	Sleep	460		NULL	0.000
+332	root	localhost	ib	Sleep	0		NULL	0.000
+333	root	localhost	ib	Sleep	459		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	458		NULL	0.000
+338	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (2217508,1848166,3481310,32097	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	457		NULL	0.000
+345	root	localhost	ib	Query	0	Statistics	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (3230003,1712123,1674532,19441	0.000
+383	root	localhost:52292	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:45:35 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (1900201,2483158,2047412,15990	0.000
+330	root	localhost	ib	Sleep	480		NULL	0.000
+332	root	localhost	ib	Sleep	0		NULL	0.000
+333	root	localhost	ib	Sleep	479		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	478		NULL	0.000
+338	root	localhost	ib	Query	0	Writing to net	SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (2444680,1877666,3558855,22838	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	477		NULL	0.000
+345	root	localhost	ib	Sleep	0		NULL	0.000
+385	root	localhost:44670	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:45:55 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	Writing to net	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (2861595,2319639,1888948,15582	0.000
+330	root	localhost	ib	Sleep	500		NULL	0.000
+332	root	localhost	ib	Query	0	Preparing	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (3376567,2854301,2739403,14621	0.000
+333	root	localhost	ib	Sleep	499		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	498		NULL	0.000
+338	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (3852531,1777006,2997208,31505	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	497		NULL	0.000
+345	root	localhost	ib	Sleep	0		NULL	0.000
+386	root	localhost:56882	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:46:15 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	Writing to net	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (3412072,2526469,3544834,30236	0.000
+330	root	localhost	ib	Sleep	19		NULL	0.000
+332	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (1676721,1578941,3788166,20990	0.000
+333	root	localhost	ib	Sleep	18		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	17		NULL	0.000
+338	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (2199551,2654797,1865708,19344	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	16		NULL	0.000
+345	root	localhost	ib	Query	0	init	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (1911716,1471101,1727224,35752	0.000
+388	root	localhost:47406	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:46:35 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (1955908,1643667,2834641,23760	0.000
+330	root	localhost	ib	Sleep	39		NULL	0.000
+332	root	localhost	ib	Sleep	0		NULL	0.000
+333	root	localhost	ib	Sleep	38		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	37		NULL	0.000
+338	root	localhost	ib	Query	0	Writing to net	SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (2557757,3624303,3629766,37463	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	36		NULL	0.000
+345	root	localhost	ib	Query	0	Writing to net	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (3687735,1819300,3252632,15571	0.000
+389	unauthenticated user	106.55.93.42:52218	NULL	Connect	3	login	NULL	0.000
+391	root	localhost:36716	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:46:55 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Query	0	Statistics	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (2083901,2053335,3746068,38318	0.000
+330	root	localhost	ib	Sleep	59		NULL	0.000
+332	root	localhost	ib	Sleep	0		NULL	0.000
+333	root	localhost	ib	Sleep	58		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	57		NULL	0.000
+338	root	localhost	ib	Sleep	0		NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	56		NULL	0.000
+345	root	localhost	ib	Query	0		SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (1986208,2090027,2303582,21666	0.000
+394	unauthenticated user	106.55.93.42:57956	NULL	Connect	0	Reading from net	NULL	0.000
+395	root	localhost:60694	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:47:15 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+327	root	localhost	ib	Sleep	0		NULL	0.000
+328	root	localhost	ib	Sleep	0		NULL	0.000
+329	root	localhost	ib	Sleep	0		NULL	0.000
+330	root	localhost	ib	Sleep	79		NULL	0.000
+332	root	localhost	ib	Query	0	Optimizing	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (3327341,2146813,3507428,34357	0.000
+333	root	localhost	ib	Sleep	78		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	77		NULL	0.000
+338	root	localhost	ib	Sleep	0		NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	76		NULL	0.000
+345	root	localhost	ib	Sleep	0		NULL	0.000
+412	root	localhost:55374	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:47:35 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+332	root	localhost	ib	Query	0	Sending data	SELECT transactionid, productid, data FROM pi2 WHERE transactionid in (3680890,3016393,2597238,22024	0.000
+333	root	localhost	ib	Sleep	98		NULL	0.000
+334	root	localhost	ib	Sleep	0		NULL	0.000
+335	root	localhost	ib	Sleep	0		NULL	0.000
+337	root	localhost	ib	Sleep	97		NULL	0.000
+338	root	localhost	ib	Sleep	0		NULL	0.000
+339	root	localhost	ib	Sleep	0		NULL	0.000
+340	root	localhost	ib	Sleep	0		NULL	0.000
+342	root	localhost	ib	Sleep	0		NULL	0.000
+343	root	localhost	ib	Sleep	0		NULL	0.000
+344	root	localhost	ib	Sleep	96		NULL	0.000
+345	root	localhost	ib	Query	0	Statistics	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (1814882,2417441,3379117,17733	0.000
+427	root	localhost:50888	NULL	Query	0	starting	show processlist	0.000

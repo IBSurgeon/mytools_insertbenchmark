@@ -1,0 +1,45 @@
+Shutdown existing instance
+bin/mariadb-admin: connect to server at 'localhost' failed
+error: 'Can't connect to local server through socket '/run/mysqld/mysqld.sock' (2)'
+Check that mariadbd is running and that the socket: '/run/mysqld/mysqld.sock' exists!
+Cleanup and recreate directories
+mongod: no process found
+mysqld: no process found
+mariadbd: no process found
+install-db
+safe
+sleep 10s after safe
+wait for connection
+User	Host
+PUBLIC	
+	ib-maria-261214
+	localhost
+bench	localhost
+mariadb.sys	localhost
+root	localhost
+connected
+User	Host
+PUBLIC	
+root	%
+bench	localhost
+mariadb.sys	localhost
+User	Host
+PUBLIC	
+root	%
+bench	localhost
+mariadb.sys	localhost
+Database
+information_schema
+mysql
+performance_schema
+sys
+test
+Engine	Support	Comment	Transactions	XA	Savepoints
+CSV	YES	Stores tables as CSV files	NO	NO	NO
+MRG_MyISAM	YES	Collection of identical MyISAM tables	NO	NO	NO
+MEMORY	YES	Hash based, stored in memory, useful for temporary tables	NO	NO	NO
+Aria	YES	Crash-safe tables with MyISAM heritage. Used for internal temporary tables and privilege tables	NO	NO	NO
+MyISAM	YES	Non-transactional engine with good performance and small data footprint	NO	NO	NO
+SEQUENCE	YES	Generated tables filled with sequential values	YES	NO	YES
+InnoDB	DEFAULT	Supports transactions, row-level locking, foreign keys and encryption for tables	YES	YES	YES
+PERFORMANCE_SCHEMA	YES	Performance Schema	NO	NO	NO

@@ -1,0 +1,4 @@
+Mon Dec 14 14:24:05 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+64	bench	localhost	NULL	Query	0	starting	show engine innodb status	0.000
+65	root	localhost:49870	NULL	Query	0	starting	show processlist	0.000

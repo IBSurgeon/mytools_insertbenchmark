@@ -1,0 +1,3 @@
+average values from iostat for vda
+r/s	rkB/s	rrqm/s	%rrqm	r_await	rareq-s	w/s	wkB/s	wrqm/s	%wrqm	w_await	wareq-s	d/s	dkB/s	drqm/s	%drqm	d_await	dareq-s	f/s	f_await	aqu-sz	%util	
+0.000	0.000	0.000	0.000	0.000	0.000	1286.2	20573.8	1.355	0.106	0.046	16.00	0.034	433.9	0.000	0.000	0.008	721.5	0.074	0.021	0.061	4.720	

@@ -1,0 +1,24 @@
+Mon Dec 14 14:23:14 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+19	root	localhost:34630	NULL	Query	0	starting	show processlist	0.000
+20	bench	localhost	NULL	Query	0	starting	show engine innodb status	0.000
+Mon Dec 14 14:23:34 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+23	root	localhost	ib	Sleep	0		NULL	0.000
+24	root	localhost	ib	Sleep	14		NULL	0.000
+26	root	localhost	ib	Sleep	0		NULL	0.000
+27	root	localhost	ib	Sleep	4		NULL	0.000
+29	root	localhost	ib	Sleep	0		NULL	0.000
+30	root	localhost	ib	Sleep	3		NULL	0.000
+32	root	localhost	ib	Query	0	Query end	insert into pi4 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+33	root	localhost	ib	Sleep	2		NULL	0.000
+34	root	localhost:33452	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:23:54 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+26	root	localhost	ib	Query	0	Update	insert into pi2 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+27	root	localhost	ib	Sleep	24		NULL	0.000
+29	root	localhost	ib	Query	0	Update	insert into pi3 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+30	root	localhost	ib	Sleep	23		NULL	0.000
+32	root	localhost	ib	Query	0	Update	insert into pi4 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+33	root	localhost	ib	Sleep	22		NULL	0.000
+36	root	localhost:42470	NULL	Query	0	starting	show processlist	0.000

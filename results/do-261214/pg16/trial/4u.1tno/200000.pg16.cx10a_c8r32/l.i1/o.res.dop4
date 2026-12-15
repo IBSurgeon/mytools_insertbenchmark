@@ -1,0 +1,66 @@
+4 processes, 20000 rows-per-process, 5 seconds, 16000.0 rows-per-second, 4000.0 rows-per-second-per-user, 0 queries, 0 queries-per-second, yes deletes
+Cannot parse: 
+
+average values from iostat for vda
+
+
+
+dbGB	0.073
+dbdirGB	0.219	/data/m/pg
+
+bench       7045  0.0  0.0 24739260 9208 ?       Ss   11:33   0:00 postgres: autovacuum launcher 
+
+Max insert
+0.003
+0.003
+0.003
+Max delete
+0.002
+0.002
+0.002
+Max query
+
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0       300       100         0         0         0         0         0         0         0    0.003330
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0       131       269         0         0         0         0         0         0         0    0.003392
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0       308        92         0         0         0         0         0         0         0    0.003296
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0       307        93         0         0         0         0         0         0         0    0.002941
+
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0       399         1         0         0         0         0         0         0         0    0.002229
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0       394         6         0         0         0         0         0         0         0    0.002139
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0       399         1         0         0         0         0         0         0         0    0.001477
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0       399         1         0         0         0         0         0         0         0    0.001533
+
+
+insert, delete and query rate at nth percentile
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+50th, 0 / 1 = NA insert, NA delete, NA query
+75th, 0 / 1 = NA insert, NA delete, NA query
+90th, 0 / 1 = NA insert, NA delete, NA query
+95th, 0 / 1 = NA insert, NA delete, NA query
+99th, 0 / 1 = NA insert, NA delete, NA query
+
+CPU seconds
+client: 0.25 user, 0.08 system, 0.3 total
+dbms: 0.0

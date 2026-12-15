@@ -1,0 +1,31 @@
+
+MON$DATABASE_NAME               /data/m/fb/ib.fdb
+MON$PAGE_SIZE                   16384
+MON$ODS_MAJOR                   13
+MON$ODS_MINOR                   1
+MON$OLDEST_TRANSACTION          5276
+MON$OLDEST_ACTIVE               5277
+MON$OLDEST_SNAPSHOT             5277
+MON$NEXT_TRANSACTION            5278
+MON$PAGE_BUFFERS                1507328
+MON$SQL_DIALECT                 3
+MON$SHUTDOWN_MODE               0
+MON$SWEEP_INTERVAL              20000
+MON$READ_ONLY                   0
+MON$FORCED_WRITES               1
+MON$RESERVE_SPACE               1
+MON$CREATION_DATE               2026-12-14 11:33:47.0390 GMT
+MON$PAGES                       3062
+MON$STAT_ID                     1
+MON$BACKUP_STATE                0
+MON$CRYPT_PAGE                  0
+MON$OWNER                       ROOT                                                                                                                                                                                                                                                        
+MON$SEC_DATABASE                Default
+MON$CRYPT_STATE                 0
+MON$GUID                        {683721CC-0B4A-4B32-B9AE-9BD8B4CAAD72}
+MON$FILE_ID                     01fd0000000000000400480100000000
+MON$NEXT_ATTACHMENT             85
+MON$NEXT_STATEMENT              14649
+MON$REPLICA_MODE                0
+
+

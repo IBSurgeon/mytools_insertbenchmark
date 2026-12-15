@@ -1,0 +1,4 @@
+bench      11569  0.1  0.1 261264 34976 ?        Sl   14:22   0:00 /opt/fb50/bin/firebird
+bench      11569 70.8  2.6 25480968 856152 ?     Rl   14:22   0:31 /opt/fb50/bin/firebird
+bench      11569  126  3.9 25546440 1290096 ?    Rl   14:22   1:34 /opt/fb50/bin/firebird
+bench      11569  149  5.1 25543260 1681976 ?    Sl   14:22   2:37 /opt/fb50/bin/firebird

@@ -1,0 +1,3510 @@
+*************************** 1. row ***************************
+           NAME: metadata_table_handles_opened
+      SUBSYSTEM: metadata
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of table handles opened
+*************************** 2. row ***************************
+           NAME: lock_deadlocks
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: 0
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: 0
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: Number of deadlocks
+*************************** 3. row ***************************
+           NAME: lock_timeouts
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: 0
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: 0
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: Number of lock timeouts
+*************************** 4. row ***************************
+           NAME: lock_rec_lock_waits
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of times enqueued into record lock wait queue
+*************************** 5. row ***************************
+           NAME: lock_table_lock_waits
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of times enqueued into table lock wait queue
+*************************** 6. row ***************************
+           NAME: lock_rec_lock_requests
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of record locks requested
+*************************** 7. row ***************************
+           NAME: lock_rec_lock_created
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of record locks created
+*************************** 8. row ***************************
+           NAME: lock_rec_lock_removed
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of record locks removed from the lock queue
+*************************** 9. row ***************************
+           NAME: lock_rec_locks
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Current number of record locks on tables
+*************************** 10. row ***************************
+           NAME: lock_table_lock_created
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of table locks created
+*************************** 11. row ***************************
+           NAME: lock_table_lock_removed
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of table locks removed from the lock queue
+*************************** 12. row ***************************
+           NAME: lock_table_locks
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Current number of table locks on tables
+*************************** 13. row ***************************
+           NAME: lock_row_lock_current_waits
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: 0
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: 0
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: Number of row locks currently being waited for (innodb_row_lock_current_waits)
+*************************** 14. row ***************************
+           NAME: lock_row_lock_time
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Time spent in acquiring row locks, in milliseconds (innodb_row_lock_time)
+*************************** 15. row ***************************
+           NAME: lock_row_lock_time_max
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: 0
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: 0
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: The maximum time to acquire a row lock, in milliseconds (innodb_row_lock_time_max)
+*************************** 16. row ***************************
+           NAME: lock_row_lock_waits
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of times a row lock had to be waited for (innodb_row_lock_waits)
+*************************** 17. row ***************************
+           NAME: lock_row_lock_time_avg
+      SUBSYSTEM: lock
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: 0
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: 0
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: The average time to acquire a row lock, in milliseconds (innodb_row_lock_time_avg)
+*************************** 18. row ***************************
+           NAME: buffer_pool_size
+      SUBSYSTEM: server
+          COUNT: 1492608
+      MAX_COUNT: 1492608
+      MIN_COUNT: 1492608
+      AVG_COUNT: NULL
+    COUNT_RESET: 1492608
+MAX_COUNT_RESET: 1492608
+MIN_COUNT_RESET: 1492608
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: Server buffer pool size (all buffer pools) in bytes
+*************************** 19. row ***************************
+           NAME: buffer_pool_reads
+      SUBSYSTEM: buffer
+          COUNT: 219
+      MAX_COUNT: 219
+      MIN_COUNT: NULL
+      AVG_COUNT: 1.07882
+    COUNT_RESET: 219
+MAX_COUNT_RESET: 219
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of reads directly from disk (innodb_buffer_pool_reads)
+*************************** 20. row ***************************
+           NAME: buffer_pool_read_requests
+      SUBSYSTEM: buffer
+          COUNT: 334029396
+      MAX_COUNT: 334029396
+      MIN_COUNT: NULL
+      AVG_COUNT: 1645460
+    COUNT_RESET: 334029396
+MAX_COUNT_RESET: 334029396
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of logical read requests (innodb_buffer_pool_read_requests)
+*************************** 21. row ***************************
+           NAME: buffer_pool_write_requests
+      SUBSYSTEM: buffer
+          COUNT: 126138378
+      MAX_COUNT: 126138378
+      MIN_COUNT: NULL
+      AVG_COUNT: 621371
+    COUNT_RESET: 126138378
+MAX_COUNT_RESET: 126138378
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of write requests (innodb_buffer_pool_write_requests)
+*************************** 22. row ***************************
+           NAME: buffer_pool_wait_free
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of times waited for free buffer (innodb_buffer_pool_wait_free)
+*************************** 23. row ***************************
+           NAME: buffer_pool_read_ahead
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of pages read as read ahead (innodb_buffer_pool_read_ahead)
+*************************** 24. row ***************************
+           NAME: buffer_pool_read_ahead_evicted
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Read-ahead pages evicted without being accessed (innodb_buffer_pool_read_ahead_evicted)
+*************************** 25. row ***************************
+           NAME: buffer_pool_pages_total
+      SUBSYSTEM: buffer
+          COUNT: 1492608
+      MAX_COUNT: 1492608
+      MIN_COUNT: 1492608
+      AVG_COUNT: NULL
+    COUNT_RESET: 1492608
+MAX_COUNT_RESET: 1492608
+MIN_COUNT_RESET: 1492608
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: Total buffer pool size in pages (innodb_buffer_pool_pages_total)
+*************************** 26. row ***************************
+           NAME: buffer_pool_pages_misc
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: 0
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: 0
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: Buffer pages for misc use such as row locks or the adaptive hash index (innodb_buffer_pool_pages_misc)
+*************************** 27. row ***************************
+           NAME: buffer_pool_pages_data
+      SUBSYSTEM: buffer
+          COUNT: 136789
+      MAX_COUNT: 144102
+      MIN_COUNT: 42991
+      AVG_COUNT: NULL
+    COUNT_RESET: 136789
+MAX_COUNT_RESET: 144102
+MIN_COUNT_RESET: 42991
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: Buffer pages containing data (innodb_buffer_pool_pages_data)
+*************************** 28. row ***************************
+           NAME: buffer_pool_bytes_data
+      SUBSYSTEM: buffer
+          COUNT: 2241150976
+      MAX_COUNT: 2360967168
+      MIN_COUNT: 704364544
+      AVG_COUNT: NULL
+    COUNT_RESET: 2241150976
+MAX_COUNT_RESET: 2360967168
+MIN_COUNT_RESET: 704364544
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: Buffer bytes containing data (innodb_buffer_pool_bytes_data)
+*************************** 29. row ***************************
+           NAME: buffer_pool_pages_dirty
+      SUBSYSTEM: buffer
+          COUNT: 86892
+      MAX_COUNT: 106382
+      MIN_COUNT: 42845
+      AVG_COUNT: NULL
+    COUNT_RESET: 86892
+MAX_COUNT_RESET: 106382
+MIN_COUNT_RESET: 42845
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: Buffer pages currently dirty (innodb_buffer_pool_pages_dirty)
+*************************** 30. row ***************************
+           NAME: buffer_pool_bytes_dirty
+      SUBSYSTEM: buffer
+          COUNT: 1423638528
+      MAX_COUNT: 1742962688
+      MIN_COUNT: 701972480
+      AVG_COUNT: NULL
+    COUNT_RESET: 1423638528
+MAX_COUNT_RESET: 1742962688
+MIN_COUNT_RESET: 701972480
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: Buffer bytes currently dirty (innodb_buffer_pool_bytes_dirty)
+*************************** 31. row ***************************
+           NAME: buffer_pool_pages_free
+      SUBSYSTEM: buffer
+          COUNT: 1355819
+      MAX_COUNT: 1449617
+      MIN_COUNT: 1348506
+      AVG_COUNT: NULL
+    COUNT_RESET: 1355819
+MAX_COUNT_RESET: 1449617
+MIN_COUNT_RESET: 1348506
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: Buffer pages currently free (innodb_buffer_pool_pages_free)
+*************************** 32. row ***************************
+           NAME: buffer_pages_created
+      SUBSYSTEM: buffer
+          COUNT: 153372
+      MAX_COUNT: 153372
+      MIN_COUNT: NULL
+      AVG_COUNT: 755.527
+    COUNT_RESET: 153372
+MAX_COUNT_RESET: 153372
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of pages created (innodb_pages_created)
+*************************** 33. row ***************************
+           NAME: buffer_pages_written
+      SUBSYSTEM: buffer
+          COUNT: 191460
+      MAX_COUNT: 191460
+      MIN_COUNT: NULL
+      AVG_COUNT: 943.153
+    COUNT_RESET: 191460
+MAX_COUNT_RESET: 191460
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of pages written (innodb_pages_written)
+*************************** 34. row ***************************
+           NAME: buffer_pages_read
+      SUBSYSTEM: buffer
+          COUNT: 219
+      MAX_COUNT: 219
+      MIN_COUNT: NULL
+      AVG_COUNT: 1.07882
+    COUNT_RESET: 219
+MAX_COUNT_RESET: 219
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of pages read (innodb_pages_read)
+*************************** 35. row ***************************
+           NAME: buffer_data_reads
+      SUBSYSTEM: buffer
+          COUNT: 3588096
+      MAX_COUNT: 3588096
+      MIN_COUNT: NULL
+      AVG_COUNT: 17675.3
+    COUNT_RESET: 3588096
+MAX_COUNT_RESET: 3588096
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Amount of data read in bytes (innodb_data_reads)
+*************************** 36. row ***************************
+           NAME: buffer_data_written
+      SUBSYSTEM: buffer
+          COUNT: 3136864256
+      MAX_COUNT: 3136864256
+      MIN_COUNT: NULL
+      AVG_COUNT: 15452500
+    COUNT_RESET: 3136864256
+MAX_COUNT_RESET: 3136864256
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Amount of data written in bytes (innodb_data_written)
+*************************** 37. row ***************************
+           NAME: buffer_flush_batch_scanned
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_owner
+        COMMENT: Total pages scanned as part of flush batch
+*************************** 38. row ***************************
+           NAME: buffer_flush_batch_num_scan
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Number of times buffer flush list flush is called
+*************************** 39. row ***************************
+           NAME: buffer_flush_batch_scanned_per_call
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Pages scanned per flush batch scan
+*************************** 40. row ***************************
+           NAME: buffer_flush_batch_total_pages
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_owner
+        COMMENT: Total pages flushed as part of flush batch
+*************************** 41. row ***************************
+           NAME: buffer_flush_batches
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Number of flush batches
+*************************** 42. row ***************************
+           NAME: buffer_flush_batch_pages
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Pages queued as a flush batch
+*************************** 43. row ***************************
+           NAME: buffer_flush_neighbor_total_pages
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_owner
+        COMMENT: Total neighbors flushed as part of neighbor flush
+*************************** 44. row ***************************
+           NAME: buffer_flush_neighbor
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Number of times neighbors flushing is invoked
+*************************** 45. row ***************************
+           NAME: buffer_flush_neighbor_pages
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Pages queued as a neighbor batch
+*************************** 46. row ***************************
+           NAME: buffer_flush_n_to_flush_requested
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of pages requested for flushing.
+*************************** 47. row ***************************
+           NAME: buffer_flush_n_to_flush_by_age
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of pages target by LSN Age for flushing.
+*************************** 48. row ***************************
+           NAME: buffer_flush_adaptive_avg_time
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Avg time (ms) spent for adaptive flushing recently.
+*************************** 49. row ***************************
+           NAME: buffer_flush_adaptive_avg_pass
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of adaptive flushes passed during the recent Avg period.
+*************************** 50. row ***************************
+           NAME: buffer_LRU_get_free_loops
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Total loops in LRU get free.
+*************************** 51. row ***************************
+           NAME: buffer_flush_avg_page_rate
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Average number of pages at which flushing is happening
+*************************** 52. row ***************************
+           NAME: buffer_flush_lsn_avg_rate
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Average redo generation rate
+*************************** 53. row ***************************
+           NAME: buffer_flush_pct_for_dirty
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Percent of IO capacity used to avoid max dirty page limit
+*************************** 54. row ***************************
+           NAME: buffer_flush_pct_for_lsn
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Percent of IO capacity used to avoid reusable redo space limit
+*************************** 55. row ***************************
+           NAME: buffer_flush_sync_waits
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of times a wait happens due to sync flushing
+*************************** 56. row ***************************
+           NAME: buffer_flush_adaptive_total_pages
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_owner
+        COMMENT: Total pages flushed as part of adaptive flushing
+*************************** 57. row ***************************
+           NAME: buffer_flush_adaptive
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Number of adaptive batches
+*************************** 58. row ***************************
+           NAME: buffer_flush_adaptive_pages
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Pages queued as an adaptive batch
+*************************** 59. row ***************************
+           NAME: buffer_flush_sync_total_pages
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_owner
+        COMMENT: Total pages flushed as part of sync batches
+*************************** 60. row ***************************
+           NAME: buffer_flush_sync
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Number of sync batches
+*************************** 61. row ***************************
+           NAME: buffer_flush_sync_pages
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Pages queued as a sync batch
+*************************** 62. row ***************************
+           NAME: buffer_flush_background_total_pages
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_owner
+        COMMENT: Total pages flushed as part of background batches
+*************************** 63. row ***************************
+           NAME: buffer_flush_background
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Number of background batches
+*************************** 64. row ***************************
+           NAME: buffer_flush_background_pages
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Pages queued as a background batch
+*************************** 65. row ***************************
+           NAME: buffer_LRU_batch_scanned
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_owner
+        COMMENT: Total pages scanned as part of LRU batch
+*************************** 66. row ***************************
+           NAME: buffer_LRU_batch_num_scan
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Number of times LRU batch is called
+*************************** 67. row ***************************
+           NAME: buffer_LRU_batch_scanned_per_call
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Pages scanned per LRU batch call
+*************************** 68. row ***************************
+           NAME: buffer_LRU_batch_flush_total_pages
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Total pages flushed as part of LRU batches
+*************************** 69. row ***************************
+           NAME: buffer_LRU_batch_evict_total_pages
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Total pages evicted as part of LRU batches
+*************************** 70. row ***************************
+           NAME: buffer_LRU_get_free_search
+      SUBSYSTEM: Buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of searches performed for a clean page
+*************************** 71. row ***************************
+           NAME: buffer_LRU_search_scanned
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_owner
+        COMMENT: Total pages scanned as part of LRU search
+*************************** 72. row ***************************
+           NAME: buffer_LRU_search_num_scan
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Number of times LRU search is performed
+*************************** 73. row ***************************
+           NAME: buffer_LRU_search_scanned_per_call
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Page scanned per single LRU search
+*************************** 74. row ***************************
+           NAME: buffer_LRU_unzip_search_scanned
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_owner
+        COMMENT: Total pages scanned as part of LRU unzip search
+*************************** 75. row ***************************
+           NAME: buffer_LRU_unzip_search_num_scan
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Number of times LRU unzip search is performed
+*************************** 76. row ***************************
+           NAME: buffer_LRU_unzip_search_scanned_per_call
+      SUBSYSTEM: buffer
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: set_member
+        COMMENT: Page scanned per single LRU unzip search
+*************************** 77. row ***************************
+           NAME: buffer_page_read_index_leaf
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Index Leaf Pages read
+*************************** 78. row ***************************
+           NAME: buffer_page_read_index_non_leaf
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Index Non-leaf Pages read
+*************************** 79. row ***************************
+           NAME: buffer_page_read_index_ibuf_leaf
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Insert Buffer Index Leaf Pages read
+*************************** 80. row ***************************
+           NAME: buffer_page_read_index_ibuf_non_leaf
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Insert Buffer Index Non-Leaf Pages read
+*************************** 81. row ***************************
+           NAME: buffer_page_read_undo_log
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Undo Log Pages read
+*************************** 82. row ***************************
+           NAME: buffer_page_read_index_inode
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Index Inode Pages read
+*************************** 83. row ***************************
+           NAME: buffer_page_read_ibuf_free_list
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Insert Buffer Free List Pages read
+*************************** 84. row ***************************
+           NAME: buffer_page_read_ibuf_bitmap
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Insert Buffer Bitmap Pages read
+*************************** 85. row ***************************
+           NAME: buffer_page_read_system_page
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of System Pages read
+*************************** 86. row ***************************
+           NAME: buffer_page_read_trx_system
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Transaction System Pages read
+*************************** 87. row ***************************
+           NAME: buffer_page_read_fsp_hdr
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of File Space Header Pages read
+*************************** 88. row ***************************
+           NAME: buffer_page_read_xdes
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Extent Descriptor Pages read
+*************************** 89. row ***************************
+           NAME: buffer_page_read_blob
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Uncompressed BLOB Pages read
+*************************** 90. row ***************************
+           NAME: buffer_page_read_zblob
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of First Compressed BLOB Pages read
+*************************** 91. row ***************************
+           NAME: buffer_page_read_zblob2
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Subsequent Compressed BLOB Pages read
+*************************** 92. row ***************************
+           NAME: buffer_page_read_other
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of other/unknown (old version of InnoDB) Pages read
+*************************** 93. row ***************************
+           NAME: buffer_page_written_index_leaf
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Index Leaf Pages written
+*************************** 94. row ***************************
+           NAME: buffer_page_written_index_non_leaf
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Index Non-leaf Pages written
+*************************** 95. row ***************************
+           NAME: buffer_page_written_index_ibuf_leaf
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Insert Buffer Index Leaf Pages written
+*************************** 96. row ***************************
+           NAME: buffer_page_written_index_ibuf_non_leaf
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Insert Buffer Index Non-Leaf Pages written
+*************************** 97. row ***************************
+           NAME: buffer_page_written_undo_log
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Undo Log Pages written
+*************************** 98. row ***************************
+           NAME: buffer_page_written_index_inode
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Index Inode Pages written
+*************************** 99. row ***************************
+           NAME: buffer_page_written_ibuf_free_list
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Insert Buffer Free List Pages written
+*************************** 100. row ***************************
+           NAME: buffer_page_written_ibuf_bitmap
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Insert Buffer Bitmap Pages written
+*************************** 101. row ***************************
+           NAME: buffer_page_written_system_page
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of System Pages written
+*************************** 102. row ***************************
+           NAME: buffer_page_written_trx_system
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Transaction System Pages written
+*************************** 103. row ***************************
+           NAME: buffer_page_written_fsp_hdr
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of File Space Header Pages written
+*************************** 104. row ***************************
+           NAME: buffer_page_written_xdes
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Extent Descriptor Pages written
+*************************** 105. row ***************************
+           NAME: buffer_page_written_blob
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Uncompressed BLOB Pages written
+*************************** 106. row ***************************
+           NAME: buffer_page_written_zblob
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of First Compressed BLOB Pages written
+*************************** 107. row ***************************
+           NAME: buffer_page_written_zblob2
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Subsequent Compressed BLOB Pages written
+*************************** 108. row ***************************
+           NAME: buffer_page_written_other
+      SUBSYSTEM: buffer_page_io
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of other/unknown (old version InnoDB) Pages written
+*************************** 109. row ***************************
+           NAME: os_data_reads
+      SUBSYSTEM: os
+          COUNT: 4690
+      MAX_COUNT: 4690
+      MIN_COUNT: NULL
+      AVG_COUNT: 23.1034
+    COUNT_RESET: 4690
+MAX_COUNT_RESET: 4690
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of reads initiated (innodb_data_reads)
+*************************** 110. row ***************************
+           NAME: os_data_writes
+      SUBSYSTEM: os
+          COUNT: 196165
+      MAX_COUNT: 196165
+      MIN_COUNT: NULL
+      AVG_COUNT: 966.33
+    COUNT_RESET: 196165
+MAX_COUNT_RESET: 196165
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of writes initiated (innodb_data_writes)
+*************************** 111. row ***************************
+           NAME: os_data_fsyncs
+      SUBSYSTEM: os
+          COUNT: 5988
+      MAX_COUNT: 5988
+      MIN_COUNT: NULL
+      AVG_COUNT: 29.4975
+    COUNT_RESET: 5988
+MAX_COUNT_RESET: 5988
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of fsync() calls (innodb_data_fsyncs)
+*************************** 112. row ***************************
+           NAME: os_pending_reads
+      SUBSYSTEM: os
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: 0
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: 0
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: counter
+        COMMENT: Number of reads pending
+*************************** 113. row ***************************
+           NAME: os_pending_writes
+      SUBSYSTEM: os
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: 0
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: 0
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: counter
+        COMMENT: Number of writes pending
+*************************** 114. row ***************************
+           NAME: os_log_bytes_written
+      SUBSYSTEM: os
+          COUNT: 8726038171
+      MAX_COUNT: 8726038171
+      MIN_COUNT: NULL
+      AVG_COUNT: 42985400
+    COUNT_RESET: 8726038171
+MAX_COUNT_RESET: 8726038171
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Bytes of log written (innodb_os_log_written)
+*************************** 115. row ***************************
+           NAME: trx_rw_commits
+      SUBSYSTEM: transaction
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of read-write transactions  committed
+*************************** 116. row ***************************
+           NAME: trx_ro_commits
+      SUBSYSTEM: transaction
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of read-only transactions committed
+*************************** 117. row ***************************
+           NAME: trx_nl_ro_commits
+      SUBSYSTEM: transaction
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of non-locking auto-commit read-only transactions committed
+*************************** 118. row ***************************
+           NAME: trx_commits_insert_update
+      SUBSYSTEM: transaction
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of transactions committed with inserts and updates
+*************************** 119. row ***************************
+           NAME: trx_rollbacks
+      SUBSYSTEM: transaction
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of transactions rolled back
+*************************** 120. row ***************************
+           NAME: trx_rollbacks_savepoint
+      SUBSYSTEM: transaction
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of transactions rolled back to savepoint
+*************************** 121. row ***************************
+           NAME: trx_rseg_history_len
+      SUBSYSTEM: transaction
+          COUNT: 0
+      MAX_COUNT: 29480
+      MIN_COUNT: 0
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 29480
+MIN_COUNT_RESET: 0
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: Length of the TRX_RSEG_HISTORY list
+*************************** 122. row ***************************
+           NAME: trx_undo_slots_used
+      SUBSYSTEM: transaction
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: value
+        COMMENT: Number of undo slots used
+*************************** 123. row ***************************
+           NAME: trx_undo_slots_cached
+      SUBSYSTEM: transaction
+          COUNT: 0
+      MAX_COUNT: 99
+      MIN_COUNT: 0
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 99
+MIN_COUNT_RESET: 0
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: Number of undo slots cached
+*************************** 124. row ***************************
+           NAME: trx_rseg_current_size
+      SUBSYSTEM: transaction
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: value
+        COMMENT: Current rollback segment size in pages
+*************************** 125. row ***************************
+           NAME: purge_del_mark_records
+      SUBSYSTEM: purge
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of delete-marked rows purged
+*************************** 126. row ***************************
+           NAME: purge_upd_exist_or_extern_records
+      SUBSYSTEM: purge
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of purges on updates of existing records and updates on delete marked record with externally stored field
+*************************** 127. row ***************************
+           NAME: purge_invoked
+      SUBSYSTEM: purge
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of times purge was invoked
+*************************** 128. row ***************************
+           NAME: purge_undo_log_pages
+      SUBSYSTEM: purge
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of undo log pages handled by the purge
+*************************** 129. row ***************************
+           NAME: purge_dml_delay_usec
+      SUBSYSTEM: purge
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: value
+        COMMENT: Microseconds DML to be delayed due to purge lagging
+*************************** 130. row ***************************
+           NAME: purge_stop_count
+      SUBSYSTEM: purge
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: value
+        COMMENT: Number of times purge was stopped
+*************************** 131. row ***************************
+           NAME: purge_resume_count
+      SUBSYSTEM: purge
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: value
+        COMMENT: Number of times purge was resumed
+*************************** 132. row ***************************
+           NAME: log_checkpoints
+      SUBSYSTEM: recovery
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: value
+        COMMENT: Number of checkpoints
+*************************** 133. row ***************************
+           NAME: log_lsn_last_flush
+      SUBSYSTEM: recovery
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: value
+        COMMENT: LSN of Last flush
+*************************** 134. row ***************************
+           NAME: log_lsn_last_checkpoint
+      SUBSYSTEM: recovery
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: value
+        COMMENT: LSN at last checkpoint
+*************************** 135. row ***************************
+           NAME: log_lsn_current
+      SUBSYSTEM: recovery
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: value
+        COMMENT: Current LSN value
+*************************** 136. row ***************************
+           NAME: log_lsn_checkpoint_age
+      SUBSYSTEM: recovery
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: value
+        COMMENT: Current LSN value minus LSN at last checkpoint
+*************************** 137. row ***************************
+           NAME: log_lsn_buf_pool_oldest
+      SUBSYSTEM: recovery
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: value
+        COMMENT: The oldest modified block LSN in the buffer pool
+*************************** 138. row ***************************
+           NAME: log_max_modified_age_async
+      SUBSYSTEM: recovery
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: value
+        COMMENT: Maximum LSN difference; when exceeded, start asynchronous preflush
+*************************** 139. row ***************************
+           NAME: log_waits
+      SUBSYSTEM: recovery
+          COUNT: 56
+      MAX_COUNT: 56
+      MIN_COUNT: NULL
+      AVG_COUNT: 0.275862
+    COUNT_RESET: 56
+MAX_COUNT_RESET: 56
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of log waits due to small log buffer (innodb_log_waits)
+*************************** 140. row ***************************
+           NAME: log_write_requests
+      SUBSYSTEM: recovery
+          COUNT: 107437425
+      MAX_COUNT: 107437425
+      MIN_COUNT: NULL
+      AVG_COUNT: 529248
+    COUNT_RESET: 107437425
+MAX_COUNT_RESET: 107437425
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of log write requests (innodb_log_write_requests)
+*************************** 141. row ***************************
+           NAME: log_writes
+      SUBSYSTEM: recovery
+          COUNT: 1201404
+      MAX_COUNT: 1201404
+      MIN_COUNT: NULL
+      AVG_COUNT: 5918.25
+    COUNT_RESET: 1201404
+MAX_COUNT_RESET: 1201404
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of log writes (innodb_log_writes)
+*************************** 142. row ***************************
+           NAME: compress_pages_compressed
+      SUBSYSTEM: compression
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of pages compressed
+*************************** 143. row ***************************
+           NAME: compress_pages_decompressed
+      SUBSYSTEM: compression
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of pages decompressed
+*************************** 144. row ***************************
+           NAME: compression_pad_increments
+      SUBSYSTEM: compression
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of times padding is incremented to avoid compression failures
+*************************** 145. row ***************************
+           NAME: compression_pad_decrements
+      SUBSYSTEM: compression
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of times padding is decremented due to good compressibility
+*************************** 146. row ***************************
+           NAME: compress_saved
+      SUBSYSTEM: compression
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of bytes saved by page compression
+*************************** 147. row ***************************
+           NAME: compress_pages_page_compressed
+      SUBSYSTEM: compression
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of pages compressed by page compression
+*************************** 148. row ***************************
+           NAME: compress_page_compressed_trim_op
+      SUBSYSTEM: compression
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of TRIM operation performed by page compression
+*************************** 149. row ***************************
+           NAME: compress_pages_page_decompressed
+      SUBSYSTEM: compression
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of pages decompressed by page compression
+*************************** 150. row ***************************
+           NAME: compress_pages_page_compression_error
+      SUBSYSTEM: compression
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of page compression errors
+*************************** 151. row ***************************
+           NAME: compress_pages_encrypted
+      SUBSYSTEM: compression
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of pages encrypted
+*************************** 152. row ***************************
+           NAME: compress_pages_decrypted
+      SUBSYSTEM: compression
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of pages decrypted
+*************************** 153. row ***************************
+           NAME: index_page_splits
+      SUBSYSTEM: index
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: status_counter
+        COMMENT: Number of index page splits
+*************************** 154. row ***************************
+           NAME: index_page_merge_attempts
+      SUBSYSTEM: index
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of index page merge attempts
+*************************** 155. row ***************************
+           NAME: index_page_merge_successful
+      SUBSYSTEM: index
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of successful index page merges
+*************************** 156. row ***************************
+           NAME: index_page_reorg_attempts
+      SUBSYSTEM: index
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of index page reorganization attempts
+*************************** 157. row ***************************
+           NAME: index_page_reorg_successful
+      SUBSYSTEM: index
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of successful index page reorganizations
+*************************** 158. row ***************************
+           NAME: index_page_discards
+      SUBSYSTEM: index
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of index pages discarded
+*************************** 159. row ***************************
+           NAME: adaptive_hash_searches
+      SUBSYSTEM: adaptive_hash_index
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of successful searches using Adaptive Hash Index
+*************************** 160. row ***************************
+           NAME: adaptive_hash_searches_btree
+      SUBSYSTEM: adaptive_hash_index
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of searches using B-tree on an index search
+*************************** 161. row ***************************
+           NAME: adaptive_hash_pages_added
+      SUBSYSTEM: adaptive_hash_index
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of index pages on which the Adaptive Hash Index is built
+*************************** 162. row ***************************
+           NAME: adaptive_hash_pages_removed
+      SUBSYSTEM: adaptive_hash_index
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of index pages whose corresponding Adaptive Hash Index entries were removed
+*************************** 163. row ***************************
+           NAME: adaptive_hash_rows_added
+      SUBSYSTEM: adaptive_hash_index
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Adaptive Hash Index rows added
+*************************** 164. row ***************************
+           NAME: adaptive_hash_rows_removed
+      SUBSYSTEM: adaptive_hash_index
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Adaptive Hash Index rows removed
+*************************** 165. row ***************************
+           NAME: adaptive_hash_rows_deleted_no_hash_entry
+      SUBSYSTEM: adaptive_hash_index
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of rows deleted that did not have corresponding Adaptive Hash Index entries
+*************************** 166. row ***************************
+           NAME: adaptive_hash_rows_updated
+      SUBSYSTEM: adaptive_hash_index
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of Adaptive Hash Index rows updated
+*************************** 167. row ***************************
+           NAME: file_num_open_files
+      SUBSYSTEM: file_system
+          COUNT: 41
+      MAX_COUNT: 41
+      MIN_COUNT: 41
+      AVG_COUNT: NULL
+    COUNT_RESET: 41
+MAX_COUNT_RESET: 41
+MIN_COUNT_RESET: 41
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: Number of files currently open (innodb_num_open_files)
+*************************** 168. row ***************************
+           NAME: ibuf_merges_insert
+      SUBSYSTEM: change_buffer
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of inserted records merged by change buffering
+*************************** 169. row ***************************
+           NAME: ibuf_merges_delete_mark
+      SUBSYSTEM: change_buffer
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of deleted records merged by change buffering
+*************************** 170. row ***************************
+           NAME: ibuf_merges_delete
+      SUBSYSTEM: change_buffer
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of purge records merged by change buffering
+*************************** 171. row ***************************
+           NAME: ibuf_merges_discard_insert
+      SUBSYSTEM: change_buffer
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of insert merged operations discarded
+*************************** 172. row ***************************
+           NAME: ibuf_merges_discard_delete_mark
+      SUBSYSTEM: change_buffer
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of deleted merged operations discarded
+*************************** 173. row ***************************
+           NAME: ibuf_merges_discard_delete
+      SUBSYSTEM: change_buffer
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of purge merged  operations discarded
+*************************** 174. row ***************************
+           NAME: ibuf_merges
+      SUBSYSTEM: change_buffer
+          COUNT: 0
+      MAX_COUNT: 0
+      MIN_COUNT: NULL
+      AVG_COUNT: 0
+    COUNT_RESET: 0
+MAX_COUNT_RESET: 0
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of change buffer merges
+*************************** 175. row ***************************
+           NAME: ibuf_size
+      SUBSYSTEM: change_buffer
+          COUNT: 1
+      MAX_COUNT: 1
+      MIN_COUNT: NULL
+      AVG_COUNT: 0.00492611
+    COUNT_RESET: 1
+MAX_COUNT_RESET: 1
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Change buffer size in pages
+*************************** 176. row ***************************
+           NAME: innodb_master_thread_sleeps
+      SUBSYSTEM: server
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of times (seconds) master thread sleeps
+*************************** 177. row ***************************
+           NAME: innodb_activity_count
+      SUBSYSTEM: server
+          COUNT: 48339
+      MAX_COUNT: 48339
+      MIN_COUNT: NULL
+      AVG_COUNT: 238.123
+    COUNT_RESET: 48339
+MAX_COUNT_RESET: 48339
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Current server activity count
+*************************** 178. row ***************************
+           NAME: innodb_master_active_loops
+      SUBSYSTEM: server
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of times master thread performs its tasks when server is active
+*************************** 179. row ***************************
+           NAME: innodb_master_idle_loops
+      SUBSYSTEM: server
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of times master thread performs its tasks when server is idle
+*************************** 180. row ***************************
+           NAME: innodb_log_flush_usec
+      SUBSYSTEM: server
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Time (in microseconds) spent to flush log records
+*************************** 181. row ***************************
+           NAME: innodb_dict_lru_usec
+      SUBSYSTEM: server
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Time (in microseconds) spent to process DICT LRU list
+*************************** 182. row ***************************
+           NAME: innodb_dict_lru_count_active
+      SUBSYSTEM: server
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of tables evicted from DICT LRU list in the active loop
+*************************** 183. row ***************************
+           NAME: innodb_dict_lru_count_idle
+      SUBSYSTEM: server
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of tables evicted from DICT LRU list in the idle loop
+*************************** 184. row ***************************
+           NAME: innodb_dblwr_writes
+      SUBSYSTEM: server
+          COUNT: 309
+      MAX_COUNT: 309
+      MIN_COUNT: NULL
+      AVG_COUNT: 1.52217
+    COUNT_RESET: 309
+MAX_COUNT_RESET: 309
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of doublewrite operations that have been performed (innodb_dblwr_writes)
+*************************** 185. row ***************************
+           NAME: innodb_dblwr_pages_written
+      SUBSYSTEM: server
+          COUNT: 37098
+      MAX_COUNT: 37098
+      MIN_COUNT: NULL
+      AVG_COUNT: 182.749
+    COUNT_RESET: 37098
+MAX_COUNT_RESET: 37098
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: status_counter
+        COMMENT: Number of pages that have been written for doublewrite operations (innodb_dblwr_pages_written)
+*************************** 186. row ***************************
+           NAME: innodb_page_size
+      SUBSYSTEM: server
+          COUNT: 16384
+      MAX_COUNT: 16384
+      MIN_COUNT: 16384
+      AVG_COUNT: NULL
+    COUNT_RESET: 16384
+MAX_COUNT_RESET: 16384
+MIN_COUNT_RESET: 16384
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: 2026-12-14 14:22:55
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: 203
+     TIME_RESET: NULL
+        ENABLED: 1
+           TYPE: value
+        COMMENT: InnoDB page size in bytes (innodb_page_size)
+*************************** 187. row ***************************
+           NAME: ddl_background_drop_indexes
+      SUBSYSTEM: ddl
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of indexes waiting to be dropped after failed index creation
+*************************** 188. row ***************************
+           NAME: ddl_online_create_index
+      SUBSYSTEM: ddl
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of indexes being created online
+*************************** 189. row ***************************
+           NAME: ddl_pending_alter_table
+      SUBSYSTEM: ddl
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of ALTER TABLE, CREATE INDEX, DROP INDEX in progress
+*************************** 190. row ***************************
+           NAME: ddl_sort_file_alter_table
+      SUBSYSTEM: ddl
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of sort files created during alter table
+*************************** 191. row ***************************
+           NAME: ddl_log_file_alter_table
+      SUBSYSTEM: ddl
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of log files created during alter table
+*************************** 192. row ***************************
+           NAME: icp_attempts
+      SUBSYSTEM: icp
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Number of attempts for index push-down condition checks
+*************************** 193. row ***************************
+           NAME: icp_no_match
+      SUBSYSTEM: icp
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Index push-down condition does not match
+*************************** 194. row ***************************
+           NAME: icp_out_of_range
+      SUBSYSTEM: icp
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Index push-down condition out of range
+*************************** 195. row ***************************
+           NAME: icp_match
+      SUBSYSTEM: icp
+          COUNT: 0
+      MAX_COUNT: NULL
+      MIN_COUNT: NULL
+      AVG_COUNT: NULL
+    COUNT_RESET: 0
+MAX_COUNT_RESET: NULL
+MIN_COUNT_RESET: NULL
+AVG_COUNT_RESET: NULL
+   TIME_ENABLED: NULL
+  TIME_DISABLED: NULL
+   TIME_ELAPSED: NULL
+     TIME_RESET: NULL
+        ENABLED: 0
+           TYPE: counter
+        COMMENT: Index push-down condition matches

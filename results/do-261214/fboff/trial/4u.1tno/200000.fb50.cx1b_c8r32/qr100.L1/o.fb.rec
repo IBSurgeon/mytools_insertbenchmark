@@ -1,0 +1,20 @@
+
+MON$STAT_ID                     1
+MON$STAT_GROUP                  0
+MON$RECORD_SEQ_READS            14777
+MON$RECORD_IDX_READS            6981677
+MON$RECORD_INSERTS              308604
+MON$RECORD_UPDATES              173
+MON$RECORD_DELETES              108000
+MON$RECORD_BACKOUTS             0
+MON$RECORD_PURGES               56
+MON$RECORD_EXPUNGES             100000
+MON$RECORD_LOCKS                0
+MON$RECORD_WAITS                0
+MON$RECORD_CONFLICTS            0
+MON$BACKVERSION_READS           208089
+MON$FRAGMENT_READS              0
+MON$RECORD_RPT_READS            848
+MON$RECORD_IMGC                 5
+
+

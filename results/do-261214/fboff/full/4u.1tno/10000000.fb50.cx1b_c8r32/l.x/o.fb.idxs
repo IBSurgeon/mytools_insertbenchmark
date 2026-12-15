@@ -1,0 +1,66 @@
+
+RDB$RELATION_NAME               PI1                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  PI1_MARKETSEGMENT                                                                                                                                                                                                                                           
+RDB$STATISTICS                  3.999854527592106e-07
+
+RDB$RELATION_NAME               PI1                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  PI1_PDC                                                                                                                                                                                                                                                     
+RDB$STATISTICS                  4.001453248747566e-07
+
+RDB$RELATION_NAME               PI1                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  PI1_REGISTERSEGMENT                                                                                                                                                                                                                                         
+RDB$STATISTICS                  3.999919897523796e-07
+
+RDB$RELATION_NAME               PI1                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  RDB$PRIMARY1                                                                                                                                                                                                                                                
+RDB$STATISTICS                  0.000000000000000
+
+RDB$RELATION_NAME               PI2                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  PI2_MARKETSEGMENT                                                                                                                                                                                                                                           
+RDB$STATISTICS                  3.999852822289540e-07
+
+RDB$RELATION_NAME               PI2                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  PI2_PDC                                                                                                                                                                                                                                                     
+RDB$STATISTICS                  4.001197169145598e-07
+
+RDB$RELATION_NAME               PI2                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  PI2_REGISTERSEGMENT                                                                                                                                                                                                                                         
+RDB$STATISTICS                  3.999919897523796e-07
+
+RDB$RELATION_NAME               PI2                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  RDB$PRIMARY2                                                                                                                                                                                                                                                
+RDB$STATISTICS                  0.000000000000000
+
+RDB$RELATION_NAME               PI3                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  PI3_MARKETSEGMENT                                                                                                                                                                                                                                           
+RDB$STATISTICS                  3.999851116986974e-07
+
+RDB$RELATION_NAME               PI3                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  PI3_PDC                                                                                                                                                                                                                                                     
+RDB$STATISTICS                  4.001115598839533e-07
+
+RDB$RELATION_NAME               PI3                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  PI3_REGISTERSEGMENT                                                                                                                                                                                                                                         
+RDB$STATISTICS                  3.999948887667415e-07
+
+RDB$RELATION_NAME               PI3                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  RDB$PRIMARY3                                                                                                                                                                                                                                                
+RDB$STATISTICS                  0.000000000000000
+
+RDB$RELATION_NAME               PI4                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  PI4_MARKETSEGMENT                                                                                                                                                                                                                                           
+RDB$STATISTICS                  3.999849695901503e-07
+
+RDB$RELATION_NAME               PI4                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  PI4_PDC                                                                                                                                                                                                                                                     
+RDB$STATISTICS                  4.001085187610443e-07
+
+RDB$RELATION_NAME               PI4                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  PI4_REGISTERSEGMENT                                                                                                                                                                                                                                         
+RDB$STATISTICS                  3.999952014055452e-07
+
+RDB$RELATION_NAME               PI4                                                                                                                                                                                                                                                         
+RDB$INDEX_NAME                  RDB$PRIMARY4                                                                                                                                                                                                                                                
+RDB$STATISTICS                  0.000000000000000
+
+

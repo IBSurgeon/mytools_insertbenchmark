@@ -1,0 +1,33 @@
+INFO:  vacuuming "ib.public.pi4"
+INFO:  launched 0 parallel vacuum workers for index vacuuming (planned: 2)
+INFO:  finished vacuuming "ib.public.pi4": index scans: 1
+pages: 0 removed, 687 remain, 109 scanned (15.87% of total)
+tuples: 4370 removed, 48035 remain, 0 are dead but not yet removable
+removable cutoff: 13981, which was 0 XIDs old when operation ended
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+index scan needed: 50 pages from table (7.28% of total) had 5000 dead item identifiers removed
+index "pi4_pkey": pages: 208 in total, 14 newly deleted, 68 currently deleted, 54 reusable
+index "pi4_marketsegment": pages: 387 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+index "pi4_registersegment": pages: 387 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+index "pi4_pdc": pages: 498 in total, 0 newly deleted, 0 currently deleted, 0 reusable
+I/O timings: read: 0.000 ms, write: 0.035 ms
+avg read rate: 0.000 MB/s, avg write rate: 1.503 MB/s
+buffer usage: 2004 hits, 0 misses, 3 dirtied
+WAL usage: 1520 records, 3 full page images, 161650 bytes
+system usage: CPU: user: 0.01 s, system: 0.00 s, elapsed: 0.01 s
+INFO:  vacuuming "ib.pg_toast.pg_toast_16436"
+INFO:  finished vacuuming "ib.pg_toast.pg_toast_16436": index scans: 0
+pages: 0 removed, 0 remain, 0 scanned (100.00% of total)
+tuples: 0 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 13981, which was 0 XIDs old when operation ended
+new relfrozenxid: 13981, which is 11725 XIDs ahead of previous value
+frozen: 0 pages from table (100.00% of total) had 0 tuples frozen
+index scan not needed: 0 pages from table (100.00% of total) had 0 dead item identifiers removed
+I/O timings: read: 0.022 ms, write: 0.000 ms
+avg read rate: 47.063 MB/s, avg write rate: 0.000 MB/s
+buffer usage: 27 hits, 1 misses, 0 dirtied
+WAL usage: 1 records, 0 full page images, 188 bytes
+system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+INFO:  analyzing "public.pi4"
+INFO:  "pi4": scanned 687 of 687 pages, containing 50100 live rows and 0 dead rows; 30000 rows in sample, 50100 estimated total rows
+VACUUM

@@ -1,0 +1,83 @@
+Statement failed, SQLSTATE = 08001
+I/O error during "open" operation for file "ib"
+-Error while trying to open file
+-No such file or directory
+vmstat: no process found
+iostat: no process found
+top: no process found
+Before perf loops
+After perf loops
+Fork loops 1 of 4
+Fork loops 2 of 4
+Fork loops 3 of 4
+Fork loops 4 of 4
+rates
+per interval
+awk: cmd. line:1: (FILENAME=- FNR=17) fatal: division by zero attempted
+awk: cmd. line:1: (FILENAME=- FNR=19) fatal: division by zero attempted
+4 processes, 2500000 rows-per-process, 87 seconds, 114942.5 rows-per-second, 28735.6 rows-per-second-per-user, 0 queries, 0 queries-per-second, no deletes
+
+iostat, vmstat normalized by insert rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/i	rKB/i	w/i	wKB/i	ips
+17	0.8	0.0	8213.4	140.2	0.000	0.000	0.071	1.249	114942.5
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+18	89655	37.4	0.780	0.000326
+
+iostat, vmstat normalized by query rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/q	rKB/q	w/q	wKB/q	qps
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+
+average values from iostat for vda
+r/s	rkB/s	rrqm/s	%rrqm	r_await	rareq-s	w/s	wkB/s	wrqm/s	%wrqm	w_await	wareq-s	d/s	dkB/s	drqm/s	%drqm	d_await	dareq-s	f/s	f_await	aqu-sz	%util	
+0.300	3.000	0.000	0.000	0.003	0.625	8457.2	147846	1.312	0.014	0.050	17.48	0.075	155.4	0.000	0.000	0.013	155.6	0.075	0.031	0.406	29.69	
+
+dbGB	1.116
+dbdirGB	1.116	/data/m/fb
+
+bench      11569  149  5.1 25543260 1681976 ?    Sl   14:22   2:37 /opt/fb50/bin/firebird
+
+Max insert
+0.023
+0.020
+0.017
+Max delete
+Max query
+
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0     22773      2226         1         0         0         0         0         0    0.022696
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0     23162      1837         1         0         0         0         0         0    0.016540
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0     23396      1604         0         0         0         0         0         0    0.015244
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0     23530      1469         1         0         0         0         0         0    0.019882
+
+
+
+insert, delete and query rate at nth percentile
+50th, 36 / 71 = 30396 insert, 0 delete, 0 query
+75th, 53 / 71 = 29495 insert, 0 delete, 0 query
+90th, 64 / 71 = 28692 insert, 0 delete, 0 query
+95th, 67 / 71 = 28496 insert, 0 delete, 0 query
+99th, 70 / 71 = 27896 insert, 0 delete, 0 query
+50th, 38 / 76 = 32296 insert, 0 delete, 0 query
+75th, 57 / 76 = 31195 insert, 0 delete, 0 query
+90th, 68 / 76 = 29495 insert, 0 delete, 0 query
+95th, 72 / 76 = 29196 insert, 0 delete, 0 query
+99th, 75 / 76 = 28695 insert, 0 delete, 0 query
+50th, 38 / 76 = 32496 insert, 0 delete, 0 query
+75th, 57 / 76 = 31591 insert, 0 delete, 0 query
+90th, 68 / 76 = 29796 insert, 0 delete, 0 query
+95th, 72 / 76 = 29496 insert, 0 delete, 0 query
+99th, 75 / 76 = 28696 insert, 0 delete, 0 query
+50th, 38 / 75 = 33095 insert, 0 delete, 0 query
+75th, 56 / 75 = 32095 insert, 0 delete, 0 query
+90th, 68 / 75 = 30096 insert, 0 delete, 0 query
+95th, 71 / 75 = 29592 insert, 0 delete, 0 query
+99th, 74 / 75 = 29296 insert, 0 delete, 0 query
+
+CPU seconds
+client: 21.45 user, 3.13 system, 24.6 total
+dbms: 157.0

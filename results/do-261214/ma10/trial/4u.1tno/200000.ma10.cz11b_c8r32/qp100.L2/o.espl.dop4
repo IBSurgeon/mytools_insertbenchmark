@@ -1,0 +1,23 @@
+Mon Dec 14 11:35:49 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+264	root	localhost:60088	NULL	Query	0	starting	show processlist	0.000
+265	bench	localhost	NULL	Sleep	0		NULL	0.000
+Mon Dec 14 11:36:09 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+267	root	localhost	ib	Query	0	System lock	SELECT transactionid, productid, data FROM pi1 WHERE transactionid in (34389,67074,45706,43816,77707	0.000
+269	root	localhost	ib	Sleep	0		NULL	0.000
+268	root	localhost	ib	Sleep	0		NULL	0.000
+270	root	localhost	ib	Sleep	19		NULL	0.000
+272	root	localhost	ib	Sleep	0		NULL	0.000
+273	root	localhost	ib	Sleep	0		NULL	0.000
+274	root	localhost	ib	Sleep	0		NULL	0.000
+275	root	localhost	ib	Sleep	18		NULL	0.000
+277	root	localhost	ib	Query	0	starting	SELECT transactionid, productid, data FROM pi3 WHERE transactionid in (37577,77029,57605,57013,67470	0.000
+278	root	localhost	ib	Sleep	0		NULL	0.000
+279	root	localhost	ib	Sleep	0		NULL	0.000
+280	root	localhost	ib	Sleep	17		NULL	0.000
+283	root	localhost	ib	Query	0	Reset for next command	SELECT transactionid, productid, data FROM pi4 WHERE transactionid in (54139,53997,64456,78235,67627	0.000
+282	root	localhost	ib	Sleep	0		NULL	0.000
+284	root	localhost	ib	Sleep	0		NULL	0.000
+285	root	localhost	ib	Sleep	16		NULL	0.000
+286	root	localhost:42250	NULL	Query	0	starting	show processlist	0.000

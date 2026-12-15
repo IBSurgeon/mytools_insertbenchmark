@@ -1,0 +1,66 @@
+4 processes, 2500000 rows-per-process, 44 seconds, 227272.7 rows-per-second, 56818.1 rows-per-second-per-user, 0 queries, 0 queries-per-second, no deletes
+
+iostat, vmstat normalized by insert rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/i	rKB/i	w/i	wKB/i	ips
+8	0.7	0.0	83.6	44.5	0.000	0.000	0.000	0.200	227272.7
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+9	22668	54.8	0.100	0.000241
+
+iostat, vmstat normalized by query rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/q	rKB/q	w/q	wKB/q	qps
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+
+average values from iostat for vda
+r/s	rkB/s	rrqm/s	%rrqm	r_await	rareq-s	w/s	wkB/s	wrqm/s	%wrqm	w_await	wareq-s	d/s	dkB/s	drqm/s	%drqm	d_await	dareq-s	f/s	f_await	aqu-sz	%util	
+0.000	0.000	0.000	0.000	0.000	0.000	85.31	49726.2	54.09	37.34	14.74	620.8	0.171	0.686	0.000	0.000	0.071	1.714	31.57	0.073	1.530	2.523	
+
+dbGB	0.688
+dbdirGB	31.516	/data/m/my
+
+bench      13132  136  3.2 25351936 1062180 ?    Sl   14:22   1:08 /usr/sbin/mariadbd --defaults-file=/opt/ma10/etc/my.cnf --basedir=/usr --datadir=/data/m/my/data --plugin-dir=/usr/lib/mysql/plugin --log-error=/data/m/my/data/ib-maria-261214.err --pid-file=ib-maria-261214.pid
+
+Max insert
+0.167
+0.167
+0.166
+Max delete
+Max query
+
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0     14178     10687       133         0         2         0         0         0         0    0.166686
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0      6370     18471       154         1         4         0         0         0         0    0.166304
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0      5246     19631       118         1         4         0         0         0         0    0.166638
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0      6498     18363       134         1         4         0         0         0         0    0.166379
+
+
+
+insert, delete and query rate at nth percentile
+50th, 14 / 27 = 75082 insert, 0 delete, 0 query
+75th, 20 / 27 = 68590 insert, 0 delete, 0 query
+90th, 24 / 27 = 63591 insert, 0 delete, 0 query
+95th, 26 / 27 = 56489 insert, 0 delete, 0 query
+99th, 27 / 27 = 700 insert, 0 delete, 0 query
+50th, 16 / 32 = 76090 insert, 0 delete, 0 query
+75th, 24 / 32 = 69689 insert, 0 delete, 0 query
+90th, 29 / 32 = 65489 insert, 0 delete, 0 query
+95th, 30 / 32 = 63884 insert, 0 delete, 0 query
+99th, 32 / 32 = 47093 insert, 0 delete, 0 query
+50th, 16 / 32 = 76582 insert, 0 delete, 0 query
+75th, 24 / 32 = 73990 insert, 0 delete, 0 query
+90th, 29 / 32 = 67510 insert, 0 delete, 0 query
+95th, 30 / 32 = 66581 insert, 0 delete, 0 query
+99th, 32 / 32 = 62791 insert, 0 delete, 0 query
+50th, 16 / 32 = 77520 insert, 0 delete, 0 query
+75th, 24 / 32 = 70960 insert, 0 delete, 0 query
+90th, 29 / 32 = 64782 insert, 0 delete, 0 query
+95th, 30 / 32 = 63591 insert, 0 delete, 0 query
+99th, 32 / 32 = 59692 insert, 0 delete, 0 query
+
+CPU seconds
+client: 16.37 user, 1.25 system, 17.6 total
+dbms: 68.0

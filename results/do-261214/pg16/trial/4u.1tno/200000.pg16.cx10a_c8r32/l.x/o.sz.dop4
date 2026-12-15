@@ -1,0 +1,29 @@
+144M	/data/m/pg
+with apparent size 
+149M	/data/m/pg
+all
+4.0K	/data/m/pg/PG_VERSION
+79M	/data/m/pg/base
+600K	/data/m/pg/global
+4.0K	/data/m/pg/pg_commit_ts
+4.0K	/data/m/pg/pg_dynshmem
+8.0K	/data/m/pg/pg_hba.conf
+4.0K	/data/m/pg/pg_ident.conf
+16K	/data/m/pg/pg_logical
+28K	/data/m/pg/pg_multixact
+4.0K	/data/m/pg/pg_notify
+4.0K	/data/m/pg/pg_replslot
+4.0K	/data/m/pg/pg_serial
+4.0K	/data/m/pg/pg_snapshots
+4.0K	/data/m/pg/pg_stat
+4.0K	/data/m/pg/pg_stat_tmp
+12K	/data/m/pg/pg_subtrans
+4.0K	/data/m/pg/pg_tblspc
+4.0K	/data/m/pg/pg_twophase
+65M	/data/m/pg/pg_wal
+12K	/data/m/pg/pg_xact
+4.0K	/data/m/pg/postgresql.auto.conf
+32K	/data/m/pg/postgresql.conf
+32K	/data/m/pg/postgresql.conf.orig
+4.0K	/data/m/pg/postmaster.opts
+4.0K	/data/m/pg/postmaster.pid

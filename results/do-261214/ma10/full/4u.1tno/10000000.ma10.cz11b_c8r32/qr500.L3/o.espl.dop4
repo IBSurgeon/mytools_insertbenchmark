@@ -1,0 +1,570 @@
+Mon Dec 14 14:47:39 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+455	root	localhost:37728	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:47:59 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	19		NULL	0.000
+458	root	localhost	ib	Query	0	Preparing	SELECT productid, customerid, price FROM pi1 FORCE INDEX (pi1_marketsegment) WHERE (productid >= 124	0.000
+463	root	localhost	ib	Sleep	18		NULL	0.000
+464	root	localhost	ib	Query	0	Preparing	SELECT cashregisterid,customerid,price FROM pi2 FORCE INDEX (pi2_registersegment) WHERE (cashregiste	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Sleep	0		NULL	0.000
+470	root	localhost	ib	Sleep	17		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Sleep	0		NULL	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	16		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+477	root	localhost:49504	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:48:19 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	39		NULL	0.000
+458	root	localhost	ib	Sleep	0		NULL	0.000
+463	root	localhost	ib	Sleep	38		NULL	0.000
+464	root	localhost	ib	Sleep	0		NULL	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	starting	SELECT price,dateandtime,customerid FROM pi3 FORCE INDEX (pi3_pdc) WHERE (price >= 320) ORDER BY pri	0.000
+470	root	localhost	ib	Sleep	37		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	starting	SELECT productid, customerid, price FROM pi4 FORCE INDEX (pi4_marketsegment) WHERE (productid >= 900	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	36		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+479	root	localhost:35758	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:48:39 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	59		NULL	0.000
+458	root	localhost	ib	Sleep	0		NULL	0.000
+463	root	localhost	ib	Sleep	58		NULL	0.000
+464	root	localhost	ib	Sleep	0		NULL	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Statistics	SELECT price,dateandtime,customerid FROM pi3 FORCE INDEX (pi3_pdc) WHERE (price >= 163) ORDER BY pri	0.000
+470	root	localhost	ib	Sleep	57		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Sleep	0		NULL	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	56		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+481	root	localhost:44608	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:48:59 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	79		NULL	0.000
+458	root	localhost	ib	Query	0	starting	SELECT price,dateandtime,customerid FROM pi1 FORCE INDEX (pi1_pdc) WHERE (price >= 339) ORDER BY pri	0.000
+463	root	localhost	ib	Sleep	78		NULL	0.000
+464	root	localhost	ib	Query	0	Statistics	SELECT productid, customerid, price FROM pi2 FORCE INDEX (pi2_marketsegment) WHERE (productid >= 113	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Sleep	0		NULL	0.000
+470	root	localhost	ib	Sleep	77		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Sleep	0		NULL	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	76		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+482	root	localhost:37470	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:49:19 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	99		NULL	0.000
+458	root	localhost	ib	Sleep	0		NULL	0.000
+463	root	localhost	ib	Sleep	98		NULL	0.000
+464	root	localhost	ib	Query	0	Sending data	SELECT cashregisterid,customerid,price FROM pi2 FORCE INDEX (pi2_registersegment) WHERE (cashregiste	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Sleep	0		NULL	0.000
+470	root	localhost	ib	Sleep	97		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Statistics	SELECT cashregisterid,customerid,price FROM pi4 FORCE INDEX (pi4_registersegment) WHERE (cashregiste	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	96		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+484	root	localhost:53050	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:49:39 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	18		NULL	0.000
+458	root	localhost	ib	Query	0	starting	SELECT cashregisterid,customerid,price FROM pi1 FORCE INDEX (pi1_registersegment) WHERE (cashregiste	0.000
+463	root	localhost	ib	Sleep	17		NULL	0.000
+464	root	localhost	ib	Query	0	Preparing	SELECT price,dateandtime,customerid FROM pi2 FORCE INDEX (pi2_pdc) WHERE (price >= 0) ORDER BY price	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Reset for next command	NULL	0.000
+470	root	localhost	ib	Sleep	16		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Sleep	0		NULL	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	15		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+485	unauthenticated user	20.106.196.4:39236	NULL	Connect	1	login	NULL	0.000
+487	root	localhost:39874	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:49:59 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	38		NULL	0.000
+458	root	localhost	ib	Query	0	init	SELECT productid, customerid, price FROM pi1 FORCE INDEX (pi1_marketsegment) WHERE (productid >= 726	0.000
+463	root	localhost	ib	Sleep	37		NULL	0.000
+464	root	localhost	ib	Query	0	Statistics	SELECT price,dateandtime,customerid FROM pi2 FORCE INDEX (pi2_pdc) WHERE (price >= 371) ORDER BY pri	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Sending data	SELECT productid, customerid, price FROM pi3 FORCE INDEX (pi3_marketsegment) WHERE (productid >= 786	0.000
+470	root	localhost	ib	Sleep	36		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Sleep	0		NULL	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	35		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+488	root	localhost:43220	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:50:19 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Query	0	Updating	delete from pi1 where transactionid >= 1449851 order by transactionid asc limit 50	0.000
+460	root	localhost	ib	Query	0	starting	insert into pi1 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+459	root	localhost	ib	Sleep	59		NULL	0.000
+458	root	localhost	ib	Sleep	0		NULL	0.000
+463	root	localhost	ib	Sleep	58		NULL	0.000
+464	root	localhost	ib	Sleep	0		NULL	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	init	SELECT productid, customerid, price FROM pi3 FORCE INDEX (pi3_marketsegment) WHERE (productid >= 294	0.000
+470	root	localhost	ib	Sleep	57		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Preparing	SELECT cashregisterid,customerid,price FROM pi4 FORCE INDEX (pi4_registersegment) WHERE (cashregiste	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	55		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+490	root	localhost:42474	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:50:39 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	79		NULL	0.000
+458	root	localhost	ib	Query	0	Sorting result	SELECT productid, customerid, price FROM pi1 FORCE INDEX (pi1_marketsegment) WHERE (productid >= 553	0.000
+463	root	localhost	ib	Sleep	78		NULL	0.000
+464	root	localhost	ib	Query	0	Statistics	SELECT cashregisterid,customerid,price FROM pi2 FORCE INDEX (pi2_registersegment) WHERE (cashregiste	0.000
+465	root	localhost	ib	Query	0	Commit	insert into pi2 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+466	root	localhost	ib	Query	0	Writing to net	delete from pi2 where transactionid >= 1459101 order by transactionid asc limit 50	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Statistics	SELECT price,dateandtime,customerid FROM pi3 FORCE INDEX (pi3_pdc) WHERE (price >= 231) ORDER BY pri	0.000
+470	root	localhost	ib	Sleep	77		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Preparing	SELECT price,dateandtime,customerid FROM pi4 FORCE INDEX (pi4_pdc) WHERE (price >= 127) ORDER BY pri	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	76		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+492	root	localhost:34470	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:50:59 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	99		NULL	0.000
+458	root	localhost	ib	Sleep	0		NULL	0.000
+463	root	localhost	ib	Sleep	98		NULL	0.000
+464	root	localhost	ib	Query	0	Statistics	SELECT cashregisterid,customerid,price FROM pi2 FORCE INDEX (pi2_registersegment) WHERE (cashregiste	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Sleep	0		NULL	0.000
+470	root	localhost	ib	Sleep	97		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	init	SELECT price,dateandtime,customerid FROM pi4 FORCE INDEX (pi4_pdc) WHERE (price >= 333) ORDER BY pri	0.000
+474	root	localhost	ib	Query	0	Update	insert into pi4 (dateandtime,cashregisterid,customerid,productid,price,data) values ('2026-12-14 14:	0.000
+475	root	localhost	ib	Sleep	96		NULL	0.000
+476	root	localhost	ib	Query	0	Updating	delete from pi4 where transactionid >= 1468101 order by transactionid asc limit 50	0.000
+493	root	localhost:58138	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:51:19 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	19		NULL	0.000
+458	root	localhost	ib	Sleep	0		NULL	0.000
+463	root	localhost	ib	Sleep	18		NULL	0.000
+464	root	localhost	ib	Query	0	Statistics	SELECT cashregisterid,customerid,price FROM pi2 FORCE INDEX (pi2_registersegment) WHERE (cashregiste	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Reset for next command	NULL	0.000
+470	root	localhost	ib	Sleep	17		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Reset for next command	NULL	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	16		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+495	root	localhost:50592	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:51:39 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	39		NULL	0.000
+458	root	localhost	ib	Query	0	Sending data	SELECT cashregisterid,customerid,price FROM pi1 FORCE INDEX (pi1_registersegment) WHERE (cashregiste	0.000
+463	root	localhost	ib	Sleep	38		NULL	0.000
+464	root	localhost	ib	Query	0	Reset for next command	NULL	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Preparing	SELECT price,dateandtime,customerid FROM pi3 FORCE INDEX (pi3_pdc) WHERE (price >= 41) ORDER BY pric	0.000
+470	root	localhost	ib	Sleep	37		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Statistics	SELECT productid, customerid, price FROM pi4 FORCE INDEX (pi4_marketsegment) WHERE (productid >= 134	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	36		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+497	root	localhost:55082	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:51:59 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	59		NULL	0.000
+458	root	localhost	ib	Query	0	Writing to net	SELECT cashregisterid,customerid,price FROM pi1 FORCE INDEX (pi1_registersegment) WHERE (cashregiste	0.000
+463	root	localhost	ib	Sleep	58		NULL	0.000
+464	root	localhost	ib	Query	0	starting	SELECT productid, customerid, price FROM pi2 FORCE INDEX (pi2_marketsegment) WHERE (productid >= 274	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Sleep	0		NULL	0.000
+470	root	localhost	ib	Sleep	57		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Sleep	0		NULL	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	56		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+498	root	localhost:36630	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:52:19 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	79		NULL	0.000
+458	root	localhost	ib	Sleep	0		NULL	0.000
+463	root	localhost	ib	Sleep	78		NULL	0.000
+464	root	localhost	ib	Query	0	Sending data	SELECT cashregisterid,customerid,price FROM pi2 FORCE INDEX (pi2_registersegment) WHERE (cashregiste	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Reset for next command	NULL	0.000
+470	root	localhost	ib	Sleep	77		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Writing to net	SELECT price,dateandtime,customerid FROM pi4 FORCE INDEX (pi4_pdc) WHERE (price >= 398) ORDER BY pri	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	76		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+500	root	localhost:55476	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:52:39 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	99		NULL	0.000
+458	root	localhost	ib	Query	0	Reset for next command	NULL	0.000
+463	root	localhost	ib	Sleep	98		NULL	0.000
+464	root	localhost	ib	Sleep	0	starting	NULL	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Freeing items	SELECT price,dateandtime,customerid FROM pi3 FORCE INDEX (pi3_pdc) WHERE (price >= 396) ORDER BY pri	0.000
+470	root	localhost	ib	Sleep	97		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Opening tables	SELECT productid, customerid, price FROM pi4 FORCE INDEX (pi4_marketsegment) WHERE (productid >= 102	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	96		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+502	root	localhost:44960	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:52:59 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	19		NULL	0.000
+458	root	localhost	ib	Sleep	0		NULL	0.000
+463	root	localhost	ib	Sleep	18		NULL	0.000
+464	root	localhost	ib	Query	0	init	SELECT cashregisterid,customerid,price FROM pi2 FORCE INDEX (pi2_registersegment) WHERE (cashregiste	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Sleep	0		NULL	0.000
+470	root	localhost	ib	Sleep	17		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Statistics	SELECT cashregisterid,customerid,price FROM pi4 FORCE INDEX (pi4_registersegment) WHERE (cashregiste	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	16		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+503	root	localhost:58788	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:53:19 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	39		NULL	0.000
+458	root	localhost	ib	Sleep	0		NULL	0.000
+463	root	localhost	ib	Sleep	38		NULL	0.000
+464	root	localhost	ib	Sleep	0		NULL	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Preparing	SELECT cashregisterid,customerid,price FROM pi3 FORCE INDEX (pi3_registersegment) WHERE (cashregiste	0.000
+470	root	localhost	ib	Sleep	37		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Sleep	0		NULL	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	36		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+505	root	localhost:57856	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:53:39 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	59		NULL	0.000
+458	root	localhost	ib	Sleep	0		NULL	0.000
+463	root	localhost	ib	Sleep	58		NULL	0.000
+464	root	localhost	ib	Sleep	0		NULL	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0		SELECT price,dateandtime,customerid FROM pi3 FORCE INDEX (pi3_pdc) WHERE (price >= 328) ORDER BY pri	0.000
+470	root	localhost	ib	Sleep	57		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Sleep	0		NULL	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	56		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+507	root	localhost:53418	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:53:59 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	79		NULL	0.000
+458	root	localhost	ib	Query	0	starting	SELECT price,dateandtime,customerid FROM pi1 FORCE INDEX (pi1_pdc) WHERE (price >= 303) ORDER BY pri	0.000
+463	root	localhost	ib	Sleep	78		NULL	0.000
+464	root	localhost	ib	Sleep	0		NULL	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	starting	SELECT cashregisterid,customerid,price FROM pi3 FORCE INDEX (pi3_registersegment) WHERE (cashregiste	0.000
+470	root	localhost	ib	Sleep	77		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Statistics	SELECT cashregisterid,customerid,price FROM pi4 FORCE INDEX (pi4_registersegment) WHERE (cashregiste	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	76		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+508	root	localhost:38726	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:54:19 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	99		NULL	0.000
+458	root	localhost	ib	Sleep	0		NULL	0.000
+463	root	localhost	ib	Sleep	98		NULL	0.000
+464	root	localhost	ib	Query	0	Statistics	SELECT productid, customerid, price FROM pi2 FORCE INDEX (pi2_marketsegment) WHERE (productid >= 784	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Statistics	SELECT cashregisterid,customerid,price FROM pi3 FORCE INDEX (pi3_registersegment) WHERE (cashregiste	0.000
+470	root	localhost	ib	Sleep	97		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0		SELECT price,dateandtime,customerid FROM pi4 FORCE INDEX (pi4_pdc) WHERE (price >= 67) ORDER BY pric	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	96		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+510	root	localhost:54728	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:54:39 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	19		NULL	0.000
+458	root	localhost	ib	Query	0	init	SELECT productid, customerid, price FROM pi1 FORCE INDEX (pi1_marketsegment) WHERE (productid >= 608	0.000
+463	root	localhost	ib	Sleep	18		NULL	0.000
+464	root	localhost	ib	Query	0	starting	SELECT productid, customerid, price FROM pi2 FORCE INDEX (pi2_marketsegment) WHERE (productid >= 318	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Sleep	0		NULL	0.000
+470	root	localhost	ib	Sleep	17		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Statistics	SELECT price,dateandtime,customerid FROM pi4 FORCE INDEX (pi4_pdc) WHERE (price >= 384) ORDER BY pri	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	16		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+512	root	localhost:47924	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:54:59 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	39		NULL	0.000
+458	root	localhost	ib	Query	0	Statistics	SELECT price,dateandtime,customerid FROM pi1 FORCE INDEX (pi1_pdc) WHERE (price >= 168) ORDER BY pri	0.000
+463	root	localhost	ib	Sleep	38		NULL	0.000
+464	root	localhost	ib	Query	0	Optimizing	SELECT cashregisterid,customerid,price FROM pi2 FORCE INDEX (pi2_registersegment) WHERE (cashregiste	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Sleep	0		NULL	0.000
+470	root	localhost	ib	Sleep	37		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Preparing	SELECT productid, customerid, price FROM pi4 FORCE INDEX (pi4_marketsegment) WHERE (productid >= 971	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	36		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+513	root	localhost:52132	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:55:19 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	59		NULL	0.000
+458	root	localhost	ib	Sleep	0		NULL	0.000
+463	root	localhost	ib	Sleep	58		NULL	0.000
+464	root	localhost	ib	Sleep	0		NULL	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	closing tables	SELECT productid, customerid, price FROM pi3 FORCE INDEX (pi3_marketsegment) WHERE (productid >= 906	0.000
+470	root	localhost	ib	Sleep	57		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Writing to net	SELECT price,dateandtime,customerid FROM pi4 FORCE INDEX (pi4_pdc) WHERE (price >= 42) ORDER BY pric	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	56		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+515	root	localhost:37538	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:55:39 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	79		NULL	0.000
+458	root	localhost	ib	Query	0	Statistics	SELECT price,dateandtime,customerid FROM pi1 FORCE INDEX (pi1_pdc) WHERE (price >= 444) ORDER BY pri	0.000
+463	root	localhost	ib	Sleep	78		NULL	0.000
+464	root	localhost	ib	Query	0	Sorting result	SELECT price,dateandtime,customerid FROM pi2 FORCE INDEX (pi2_pdc) WHERE (price >= 322) ORDER BY pri	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Sleep	0		NULL	0.000
+470	root	localhost	ib	Sleep	77		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Sending data	SELECT price,dateandtime,customerid FROM pi4 FORCE INDEX (pi4_pdc) WHERE (price >= 318) ORDER BY pri	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	76		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+517	root	localhost:52566	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:55:59 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	99		NULL	0.000
+458	root	localhost	ib	Query	0	Preparing	SELECT cashregisterid,customerid,price FROM pi1 FORCE INDEX (pi1_registersegment) WHERE (cashregiste	0.000
+463	root	localhost	ib	Sleep	98		NULL	0.000
+464	root	localhost	ib	Sleep	0		NULL	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Preparing	SELECT productid, customerid, price FROM pi3 FORCE INDEX (pi3_marketsegment) WHERE (productid >= 472	0.000
+470	root	localhost	ib	Sleep	97		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Writing to net	SELECT price,dateandtime,customerid FROM pi4 FORCE INDEX (pi4_pdc) WHERE (price >= 278) ORDER BY pri	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	96		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+518	root	localhost:41282	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:56:19 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	19		NULL	0.000
+458	root	localhost	ib	Sleep	0		NULL	0.000
+463	root	localhost	ib	Sleep	18		NULL	0.000
+464	root	localhost	ib	Query	0	Statistics	SELECT price,dateandtime,customerid FROM pi2 FORCE INDEX (pi2_pdc) WHERE (price >= 106) ORDER BY pri	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Sending data	SELECT cashregisterid,customerid,price FROM pi3 FORCE INDEX (pi3_registersegment) WHERE (cashregiste	0.000
+470	root	localhost	ib	Sleep	17		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Query	0	Sending data	SELECT cashregisterid,customerid,price FROM pi4 FORCE INDEX (pi4_registersegment) WHERE (cashregiste	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	16		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+520	root	localhost:36208	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:56:39 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	39		NULL	0.000
+458	root	localhost	ib	Query	0	closing tables	SELECT productid, customerid, price FROM pi1 FORCE INDEX (pi1_marketsegment) WHERE (productid >= 558	0.000
+463	root	localhost	ib	Sleep	38		NULL	0.000
+464	root	localhost	ib	Query	0	Statistics	SELECT cashregisterid,customerid,price FROM pi2 FORCE INDEX (pi2_registersegment) WHERE (cashregiste	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	closing tables	SELECT cashregisterid,customerid,price FROM pi3 FORCE INDEX (pi3_registersegment) WHERE (cashregiste	0.000
+470	root	localhost	ib	Sleep	37		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Sleep	0		NULL	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	36		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+522	root	localhost:45024	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:56:59 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	59		NULL	0.000
+458	root	localhost	ib	Sleep	0		NULL	0.000
+463	root	localhost	ib	Sleep	58		NULL	0.000
+464	root	localhost	ib	Sleep	0		NULL	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Sending data	SELECT price,dateandtime,customerid FROM pi3 FORCE INDEX (pi3_pdc) WHERE (price >= 120) ORDER BY pri	0.000
+470	root	localhost	ib	Sleep	57		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Sleep	0		NULL	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	56		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+523	root	localhost:35082	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:57:19 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+461	root	localhost	ib	Sleep	0		NULL	0.000
+460	root	localhost	ib	Sleep	0		NULL	0.000
+459	root	localhost	ib	Sleep	79		NULL	0.000
+458	root	localhost	ib	Query	0	Opening tables	SELECT productid, customerid, price FROM pi1 FORCE INDEX (pi1_marketsegment) WHERE (productid >= 268	0.000
+463	root	localhost	ib	Sleep	78		NULL	0.000
+464	root	localhost	ib	Query	0	init	SELECT price,dateandtime,customerid FROM pi2 FORCE INDEX (pi2_pdc) WHERE (price >= 233) ORDER BY pri	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Preparing	SELECT price,dateandtime,customerid FROM pi3 FORCE INDEX (pi3_pdc) WHERE (price >= 214) ORDER BY pri	0.000
+470	root	localhost	ib	Sleep	77		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Sleep	0		NULL	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	76		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+525	root	localhost:47988	NULL	Query	0	starting	show processlist	0.000
+Mon Dec 14 14:57:39 UTC 2026
+Id	User	Host	db	Command	Time	State	Info	Progress
+463	root	localhost	ib	Sleep	98		NULL	0.000
+464	root	localhost	ib	Query	0	Statistics	SELECT price,dateandtime,customerid FROM pi2 FORCE INDEX (pi2_pdc) WHERE (price >= 164) ORDER BY pri	0.000
+465	root	localhost	ib	Sleep	0		NULL	0.000
+466	root	localhost	ib	Sleep	0		NULL	0.000
+468	root	localhost	ib	Sleep	0		NULL	0.000
+469	root	localhost	ib	Query	0	Statistics	SELECT price,dateandtime,customerid FROM pi3 FORCE INDEX (pi3_pdc) WHERE (price >= 18) ORDER BY pric	0.000
+470	root	localhost	ib	Sleep	97		NULL	0.000
+471	root	localhost	ib	Sleep	0		NULL	0.000
+473	root	localhost	ib	Sleep	0		NULL	0.000
+474	root	localhost	ib	Sleep	0		NULL	0.000
+475	root	localhost	ib	Sleep	96		NULL	0.000
+476	root	localhost	ib	Sleep	0		NULL	0.000
+527	root	localhost:34470	NULL	Query	0	starting	show processlist	0.000

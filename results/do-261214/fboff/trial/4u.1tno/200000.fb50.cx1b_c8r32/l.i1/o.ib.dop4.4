@@ -1,0 +1,16 @@
+python3 iibench.py --dbms=firebird --db_name=ib --secs_per_report=1 --db_host=127.0.0.1 --db_user=root --db_password=pw --fb_client_library=/opt/fb50/lib/libfbclient.so --use_prepared_insert --delete_per_insert --max_rows=20000 --table_name=pi4 --num_secondary_indexes=3 --data_length_min=10 --data_length_max=20 --rows_per_commit=50 --inserts_per_second=0 --query_threads=0 --seed=1797248057 --dbopt=none --my_id=4 --use_prepared_query
+i_sec	t_sec	i_ips	t_ips	i_dps	t_dps	i_qps	t_qps	max_i	max_d	max_q	t_ins	t_del	t_query	retry_i	retry_d	retry_q
+get_min_trxid = 1 in 0.006 seconds
+
+1.0	1.0	5249	5249	5699	5699	0	0	34318	6895	0	5250	5700	0	0	0	0
+1.0	2.0	6249	5749	6249	5974	0	0	12763	3091	0	11500	11950	0	0	0	0
+1.0	3.0	7449	6316	7449	6466	0	0	9378	2311	0	18950	19400	0	0	0	0
+1.0	4.0	1050	4999	600	4999	0	0	8040	1656	0	20000	20000	0	0	0	0
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0         0         0       399         1         0         0         0         0         0    0.034319
+Delete rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Delete rt:         0         0       397         3         0         0         0         0         0         0    0.006895
+getmin 1 queries, 0.006 total secs, 0.005856 secs/query
+
+Totals: 4.0 secs, 4998.6 rows/sec, 20000 rows, 0 0 0 insert-delete-query retry
+Done

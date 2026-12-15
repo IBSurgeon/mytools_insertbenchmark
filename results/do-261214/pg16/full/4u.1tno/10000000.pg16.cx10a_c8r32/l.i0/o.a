@@ -1,0 +1,83 @@
+TODO: reset Postgres replication
+DROP DATABASE
+CREATE DATABASE
+vmstat: no process found
+iostat: no process found
+top: no process found
+Before perf loops
+After perf loops
+Fork loops 1 of 4
+Fork loops 2 of 4
+Fork loops 3 of 4
+Fork loops 4 of 4
+rates
+per interval
+TODO reset replication state
+awk: cmd. line:1: (FILENAME=- FNR=8) fatal: division by zero attempted
+awk: cmd. line:1: (FILENAME=- FNR=10) fatal: division by zero attempted
+4 processes, 2500000 rows-per-process, 43 seconds, 232558.1 rows-per-second, 58139.5 rows-per-second-per-user, 0 queries, 0 queries-per-second, no deletes
+
+iostat, vmstat normalized by insert rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/i	rKB/i	w/i	wKB/i	ips
+8	0.0	0.0	141.9	86.8	0.000	0.000	0.001	0.382	232558.1
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+9	21691	52.7	0.093	0.000226
+
+iostat, vmstat normalized by query rate
+nsamp	r/s	rMB/s	w/s	wMB/s	r/q	rKB/q	w/q	wKB/q	qps
+
+nsamp	cs/s	cpu/s	cs/q	cpu/q
+
+average values from iostat for vda
+r/s	rkB/s	rrqm/s	%rrqm	r_await	rareq-s	w/s	wkB/s	wrqm/s	%wrqm	w_await	wareq-s	d/s	dkB/s	drqm/s	%drqm	d_await	dareq-s	f/s	f_await	aqu-sz	%util	
+0.000	0.000	0.000	0.000	0.000	0.000	152.5	95611.4	61.54	28.69	1.941	619.8	0.143	2385.5	0.000	0.000	0.000	3977.3	58.89	0.077	0.343	3.831	
+
+dbGB	0.964
+dbdirGB	2.642	/data/m/pg
+
+bench      14732 88.8  0.5 24740316 173168 ?     Rs   14:23   0:11 postgres: root ib 127.0.0.1(53390) INSERT
+
+Max insert
+0.008
+0.008
+0.006
+Max delete
+Max query
+
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0     15019      9973         8         0         0         0         0         0         0    0.005051
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0      6182     18808        10         0         0         0         0         0         0    0.007572
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0      5970     19018        12         0         0         0         0         0         0    0.006157
+Insert rt:     256us       1ms       4ms      16ms      64ms     256ms        1s        4s       16s        gt         max
+Insert rt:         0      4764     20219        17         0         0         0         0         0         0    0.007582
+
+
+
+insert, delete and query rate at nth percentile
+50th, 12 / 25 = 90185 insert, 0 delete, 0 query
+75th, 19 / 25 = 78169 insert, 0 delete, 0 query
+90th, 22 / 25 = 73434 insert, 0 delete, 0 query
+95th, 24 / 25 = 72090 insert, 0 delete, 0 query
+99th, 25 / 25 = 39895 insert, 0 delete, 0 query
+50th, 15 / 30 = 82475 insert, 0 delete, 0 query
+75th, 22 / 30 = 77290 insert, 0 delete, 0 query
+90th, 27 / 30 = 74883 insert, 0 delete, 0 query
+95th, 28 / 30 = 74335 insert, 0 delete, 0 query
+99th, 30 / 30 = 48388 insert, 0 delete, 0 query
+50th, 15 / 30 = 80944 insert, 0 delete, 0 query
+75th, 22 / 30 = 76853 insert, 0 delete, 0 query
+90th, 27 / 30 = 74484 insert, 0 delete, 0 query
+95th, 28 / 30 = 74437 insert, 0 delete, 0 query
+99th, 30 / 30 = 43195 insert, 0 delete, 0 query
+50th, 15 / 30 = 82424 insert, 0 delete, 0 query
+75th, 22 / 30 = 77246 insert, 0 delete, 0 query
+90th, 27 / 30 = 76335 insert, 0 delete, 0 query
+95th, 28 / 30 = 75990 insert, 0 delete, 0 query
+99th, 30 / 30 = 65163 insert, 0 delete, 0 query
+
+CPU seconds
+client: 15.65 user, 1.29 system, 16.9 total
+dbms: 11.0
